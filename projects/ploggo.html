@@ -210,7 +210,9 @@ h3 { font-size: clamp(25px, 2.6vw, 34px); line-height: 1.32; letter-spacing: -0.
 /* Four achievements share the same laurel treatment and visual weight. */
 .honors { max-width: 620px; margin-top: clamp(24px, 3.5svh, 40px); }
 .honor-top { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
-.award { display:grid; grid-template-columns:28px minmax(0,1fr) 28px; gap:4px; align-items:center; min-height:100px; text-align:center; }
+.award { display:flex; justify-content:center; gap:2px; align-items:center; min-height:100px; text-align:center; }
+.award > div { flex:0 1 auto; min-width:0; }
+.award .laurel { flex:none; }
 .award .laurel { width:28px; height:auto; color:var(--fg); }
 .award span { display:block; font-size:12px; font-weight:700; color:var(--fg-3); }
 .award b { display:block; margin-top:5px; font-size:16px; font-weight:800; line-height:1.4; letter-spacing:-.025em; word-break:keep-all; }
@@ -711,13 +713,12 @@ footer { border-top: 1px solid var(--line); }
 
 @media (max-width: 1100px) {
   .honor-top { column-gap: 12px; }
-  .award { grid-template-columns: 24px minmax(0,1fr) 24px; }
   .award .laurel { width: 24px; }
   .award b { font-size: 15px; }
   .award em { font-size: 12.5px; }
 }
 @media (max-width: 900px) {
-  .award { min-width:0; grid-template-columns:24px minmax(0,1fr) 24px; }
+  .award { min-width:0; }
   .award .laurel { width:24px; }
   .award b { font-size: 16px; }
   .award em { font-size: 13.5px; }
