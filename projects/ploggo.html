@@ -33,6 +33,7 @@
 <link rel="stylesheet" href="icons.css">
 <link rel="stylesheet" href="screen-definitions.css">
 <script src="screen-definitions.js" defer></script>
+<script src="connected-flowcharts.js" defer></script>
 </head>
 <body>
 <style>
@@ -1283,1248 +1284,1247 @@ footer { border-top: 1px solid var(--line); }
       </div>
 <!-- screen-definition:start -->
 <section class="screen-definition ux-evidence" id="screen-definition" data-project="ploggo" style="--ux-accent:#617C29;--ux-soft:#F2F6E8" aria-labelledby="ux-evidence-title"><header class="screen-definition__head"><div><h3 class="screen-definition__title" id="ux-evidence-title">화면 구조와 UX 흐름</h3><p class="screen-definition__intro">서비스의 화면 구성과 이용 흐름을 Figma로 정리했습니다.</p></div><a class="screen-definition__link" data-figma-evidence href="https://www.figma.com/design/KFfm5vpxTrxzYSmCDLmoAP?node-id=21-3162" target="_blank" rel="noopener noreferrer"><svg class="figma-link-icon" width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M4 24a4 4 0 0 0 4-4v-4H4a4 4 0 0 0 0 8Z" fill="#0ACF83"/><path d="M0 12a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#A259FF"/><path d="M0 4a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#F24E1E"/><path d="M8 0h4a4 4 0 1 1 0 8H8V0Z" fill="#FF7262"/><circle cx="12" cy="12" r="4" fill="#1ABCFE"/></svg><span>Figma 설계 자료 보기</span></a></header>
-<div class="ux-flow"><div class="ux-block-head"><div><h4>전체 이용 흐름</h4></div></div><nav class="ux-flow-index" aria-label="기능별 흐름"><a href="#flow-ploggo-0">가입·로그인</a><a href="#flow-ploggo-1">플로깅</a><a href="#flow-ploggo-2">내 활동</a><a href="#flow-ploggo-3">그룹 가입</a><a href="#flow-ploggo-4">그룹 활동</a><a href="#flow-ploggo-5">그룹 관리</a><a href="#flow-ploggo-6">포인트 샵</a><a href="#flow-ploggo-7">메뉴·설정</a></nav><div class="ux-flow-modules"><article class="ux-flow-module" id="flow-ploggo-0"><h5>시작 · 로그인 · 가입</h5><div class="ux-flowchart" style="--flow-natural-width:595px"><svg role="img" aria-labelledby="ploggo-flow-0-title" width="595pt" height="706pt"
- viewBox="0.00 0.00 595.00 706.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="ploggo-0-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 689.88)">
-<title id="ploggo-flow-0-title">시작 · 로그인 · 가입</title>
-<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-689.88 579.36,-689.88 579.36,15.84 -15.84,15.84"/>
+<div class="ux-flow ux-connected-flow"><div class="ux-block-head"><div><h4>전체 이용 흐름</h4></div></div><div class="ux-chart-board" data-connected-chart><div class="ux-chart-tools" aria-label="플로우차트 보기 설정"><button type="button" data-chart-action="out" aria-label="플로우차트 축소">−</button><output data-chart-scale aria-live="polite">100%</output><button type="button" data-chart-action="in" aria-label="플로우차트 확대">+</button><button type="button" data-chart-action="fit">전체 보기</button></div><div class="ux-unified-chart" tabindex="0" aria-label="ploggo 전체 연결 흐름." data-chart-width="4624" data-chart-height="2536" style="--chart-width:100%"><svg role="img" aria-labelledby="ploggo-unified-title" width="4624pt" height="2536pt"
+ viewBox="0.00 0.00 4624.00 2536.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="ploggo-unified-graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 2507.2)">
+<title id="ploggo-unified-title">ploggo 전체 앱 이용 흐름</title>
+<polygon fill="white" stroke="none" points="-28.8,28.8 -28.8,-2507.2 4594.88,-2507.2 4594.88,28.8 -28.8,28.8"/>
 
-<g id="ploggo-0-edge1" class="edge">
-<title>start&#45;&gt;session</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M414.84,-632.92C414.84,-623.11 414.84,-610.9 414.84,-599.27"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="416.77,-599.37 414.84,-593.87 412.92,-599.37 416.77,-599.37"/>
+<g id="ploggo-unified-edge1" class="edge">
+<title>m0_start&#45;&gt;m0_session</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3568.92,-2437.14C3568.92,-2424.77 3568.92,-2408.43 3568.92,-2393.5"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3570.85,-2393.63 3568.92,-2388.13 3567,-2393.63 3570.85,-2393.63"/>
 </g>
 
-<g id="ploggo-0-edge3" class="edge">
-<title>session&#45;&gt;login</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M387.54,-530.95C367.23,-511.1 339.62,-484.11 319.28,-464.22"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="320.78,-463 315.5,-460.53 318.09,-465.75 320.78,-463"/>
-<text xml:space="preserve" text-anchor="start" x="377.58" y="-487.04" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
+<g id="ploggo-unified-edge3" class="edge">
+<title>m0_session&#45;&gt;m0_login</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3625.24,-2331.79C3689.42,-2308.77 3794.31,-2271.13 3863.23,-2246.4"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3863.56,-2248.33 3868.09,-2244.66 3862.26,-2244.71 3863.56,-2248.33"/>
+<text xml:space="preserve" text-anchor="start" x="3810.48" y="-2276.4" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
 </g>
 
-<g id="ploggo-0-edge2" class="edge">
-<title>session&#45;&gt;profile</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M425.6,-527.12C446.12,-468.91 488.84,-347.76 488.84,-347.76 488.84,-347.76 488.84,-301.68 488.84,-301.68 488.84,-301.68 461.68,-278.16 438.07,-257.72"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="439.54,-256.45 434.12,-254.3 437.02,-259.36 439.54,-256.45"/>
-<text xml:space="preserve" text-anchor="start" x="495.31" y="-375.36" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
+<g id="ploggo-unified-edge2" class="edge">
+<title>m0_session&#45;&gt;m0_profile</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3566.23,-2319.78C3560.71,-2253.65 3548.13,-2102.85 3542.17,-2031.38"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3544.1,-2031.4 3541.73,-2026.08 3540.27,-2031.72 3544.1,-2031.4"/>
+<text xml:space="preserve" text-anchor="start" x="3567.55" y="-2154.72" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
 </g>
 
-<g id="ploggo-0-edge4" class="edge">
-<title>login&#45;&gt;signup</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M185.6,-415.55C127.34,-404.66 66.84,-393.36 66.84,-393.36 66.84,-393.36 62.36,-373.18 58.3,-354.87"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="60.2,-354.53 57.13,-349.57 56.44,-355.36 60.2,-354.53"/>
-<text xml:space="preserve" text-anchor="start" x="85.72" y="-375.36" font-family="Pretendard" font-size="13.00" fill="#626d65">계정 없음</text>
+<g id="ploggo-unified-edge4" class="edge">
+<title>m0_login&#45;&gt;m0_signup</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3887.6,-2197.34C3863.65,-2185.23 3838.92,-2172.72 3838.92,-2172.72 3838.92,-2172.72 3829.71,-2148.83 3821.86,-2128.45"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3823.74,-2127.98 3819.96,-2123.54 3820.15,-2129.36 3823.74,-2127.98"/>
+<text xml:space="preserve" text-anchor="start" x="3857.8" y="-2154.72" font-family="Pretendard" font-size="13.00" fill="#626d65">계정 없음</text>
 </g>
 
-<g id="ploggo-0-edge6" class="edge">
-<title>login&#45;&gt;reset</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M217.46,-412.9C184.41,-402.91 152.84,-393.36 152.84,-393.36 152.84,-393.36 152.84,-367.76 152.84,-367.76 152.84,-367.76 170,-359.92 189.5,-351.01"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="190.17,-352.82 194.37,-348.78 188.57,-349.32 190.17,-352.82"/>
-<text xml:space="preserve" text-anchor="start" x="174.97" y="-375.36" font-family="Pretendard" font-size="13.00" fill="#626d65">비밀번호 찾기</text>
+<g id="ploggo-unified-edge6" class="edge">
+<title>m0_login&#45;&gt;m0_reset</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3930.01,-2197.34C3928.98,-2185.23 3927.92,-2172.72 3927.92,-2172.72 3927.92,-2172.72 3927.92,-2147.12 3927.92,-2147.12 3927.92,-2147.12 3950.74,-2136.49 3974.69,-2125.34"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3975.38,-2127.14 3979.55,-2123.07 3973.75,-2123.65 3975.38,-2127.14"/>
+<text xml:space="preserve" text-anchor="start" x="3950.05" y="-2154.72" font-family="Pretendard" font-size="13.00" fill="#626d65">비밀번호 찾기</text>
 </g>
 
-<g id="ploggo-0-edge8" class="edge">
-<title>login&#45;&gt;profile</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M334.65,-412.9C353.67,-402.91 371.84,-393.36 371.84,-393.36 371.84,-393.36 387,-315.05 396.45,-266.24"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="398.33,-266.66 397.49,-260.89 394.55,-265.93 398.33,-266.66"/>
-<text xml:space="preserve" text-anchor="start" x="409.94" y="-319.52" font-family="Pretendard" font-size="13.00" fill="#626d65">로그인 성공</text>
+<g id="ploggo-unified-edge8" class="edge">
+<title>m0_login&#45;&gt;m0_profile</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3866.41,-2197.24C3782.54,-2168.4 3647.92,-2122.12 3647.92,-2122.12 3647.92,-2122.12 3598.29,-2063.07 3566.01,-2024.67"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3567.66,-2023.64 3562.65,-2020.67 3564.71,-2026.12 3567.66,-2023.64"/>
+<text xml:space="preserve" text-anchor="start" x="3668.42" y="-2093.88" font-family="Pretendard" font-size="13.00" fill="#626d65">로그인 성공</text>
 </g>
 
-<g id="ploggo-0-edge5" class="edge">
-<title>signup&#45;&gt;profile</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M104.16,-309.5C165.1,-292.95 266.06,-265.51 333.75,-247.12"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="334.08,-249.03 338.88,-245.73 333.07,-245.31 334.08,-249.03"/>
+<g id="ploggo-unified-edge5" class="edge">
+<title>m0_signup&#45;&gt;m0_profile</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3758.8,-2077.84C3712.59,-2059.89 3645.19,-2033.71 3597.21,-2015.08"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3597.96,-2013.3 3592.14,-2013.11 3596.57,-2016.89 3597.96,-2013.3"/>
 </g>
 
-<g id="ploggo-0-edge7" class="edge">
-<title>reset&#45;&gt;login</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M254.45,-348.15C261.74,-365.15 271.79,-388.62 279.65,-406.94"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="277.74,-407.39 281.68,-411.69 281.28,-405.87 277.74,-407.39"/>
-<text xml:space="preserve" text-anchor="start" x="293.05" y="-375.36" font-family="Pretendard" font-size="13.00" fill="#626d65">다시 로그인</text>
+<g id="ploggo-unified-edge7" class="edge">
+<title>m0_reset&#45;&gt;m0_login</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M4033.69,-2122.5C4036.26,-2134.61 4038.92,-2147.12 4038.92,-2147.12 4038.92,-2147.12 4038.92,-2172.72 4038.92,-2172.72 4038.92,-2172.72 4014.54,-2183.44 3989.05,-2194.64"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3988.42,-2192.82 3984.16,-2196.79 3989.97,-2196.34 3988.42,-2192.82"/>
+<text xml:space="preserve" text-anchor="start" x="4059.42" y="-2154.72" font-family="Pretendard" font-size="13.00" fill="#626d65">다시 로그인</text>
 </g>
 
-<g id="ploggo-0-edge10" class="edge">
-<title>profile&#45;&gt;nickname</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M389.65,-196.67C380.49,-177.68 368.64,-153.1 359.57,-134.3"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="361.32,-133.51 357.2,-129.39 357.86,-135.18 361.32,-133.51"/>
-<text xml:space="preserve" text-anchor="start" x="395.19" y="-155.48" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
+<g id="ploggo-unified-edge10" class="edge">
+<title>m0_profile&#45;&gt;m0_nickname</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3460.68,-1976.87C3313.21,-1951.3 2996.45,-1896.36 2856.64,-1872.12"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2857.21,-1870.26 2851.46,-1871.22 2856.55,-1874.06 2857.21,-1870.26"/>
+<text xml:space="preserve" text-anchor="start" x="3202.81" y="-1914.84" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
 </g>
 
-<g id="ploggo-0-edge9" class="edge">
-<title>profile&#45;&gt;home</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M425.01,-198.24C434.61,-185.62 443.84,-173.48 443.84,-173.48 443.84,-173.48 443.84,-147.88 443.84,-147.88 443.84,-147.88 423.73,-84.3 412.03,-47.3"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="413.99,-47.12 410.5,-42.46 410.32,-48.29 413.99,-47.12"/>
-<text xml:space="preserve" text-anchor="start" x="450.96" y="-99.64" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
+<g id="ploggo-unified-edge9" class="edge">
+<title>m0_profile&#45;&gt;home</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3449.49,-1979.57C3312.12,-1962.88 3064.92,-1932.84 3064.92,-1932.84 3064.92,-1932.84 2670.92,-1882.24 2670.92,-1882.24 2670.92,-1882.24 2302.58,-1797.86 2185.91,-1771.14"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2186.37,-1769.26 2180.57,-1769.91 2185.51,-1773.02 2186.37,-1769.26"/>
+<text xml:space="preserve" text-anchor="start" x="2684.55" y="-1854" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
 </g>
 
-<g id="ploggo-0-edge11" class="edge">
-<title>nickname&#45;&gt;home</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M361.69,-81.31C369.23,-70.6 378.27,-57.74 386.05,-46.69"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="387.61,-47.81 389.2,-42.21 384.46,-45.6 387.61,-47.81"/>
+<g id="ploggo-unified-edge11" class="edge">
+<title>m0_nickname&#45;&gt;home</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2725.68,-1848.91C2593.65,-1829.2 2289.16,-1783.75 2185.9,-1768.34"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2186.46,-1766.48 2180.74,-1767.57 2185.9,-1770.29 2186.46,-1766.48"/>
 </g>
 
-<g id="ploggo-0-node1" class="node">
-<title>start</title>
-<path fill="none" stroke="#8c948e" d="M448.92,-674.04C448.92,-674.04 380.76,-674.04 380.76,-674.04 374.76,-674.04 368.76,-668.04 368.76,-662.04 368.76,-662.04 368.76,-645.24 368.76,-645.24 368.76,-639.24 374.76,-633.24 380.76,-633.24 380.76,-633.24 448.92,-633.24 448.92,-633.24 454.92,-633.24 460.92,-639.24 460.92,-645.24 460.92,-645.24 460.92,-662.04 460.92,-662.04 460.92,-668.04 454.92,-674.04 448.92,-674.04"/>
-<text xml:space="preserve" text-anchor="middle" x="414.84" y="-648.84" font-family="Pretendard" font-size="16.00" fill="#303833">앱 실행</text>
+<g id="ploggo-unified-edge12" class="edge">
+<title>home&#45;&gt;m1_course</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2122.54,-1760.15C1926.14,-1753.42 776.92,-1714.08 776.92,-1714.08 776.92,-1714.08 705.82,-1680.66 653.75,-1656.18"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="654.85,-1654.57 649.05,-1653.97 653.21,-1658.06 654.85,-1654.57"/>
 </g>
 
-<g id="ploggo-0-node2" class="node">
-<title>session</title>
-<polygon fill="none" stroke="#8c948e" points="414.84,-592.24 266.16,-558.64 414.84,-525.04 563.52,-558.64 414.84,-592.24"/>
-<text xml:space="preserve" text-anchor="middle" x="414.84" y="-553.84" font-family="Pretendard" font-size="16.00" fill="#303833">로그인 상태인가요?</text>
+<g id="ploggo-unified-edge102" class="edge">
+<title>home&#45;&gt;m2_impact</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2179.47,-1739.8C2196.14,-1727.36 2213.92,-1714.08 2213.92,-1714.08 2213.92,-1714.08 2243.41,-1682.21 2265.89,-1657.92"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2267.04,-1659.52 2269.36,-1654.18 2264.21,-1656.9 2267.04,-1659.52"/>
+<text xml:space="preserve" text-anchor="start" x="2257.17" y="-1696.08" font-family="Pretendard" font-size="13.00" fill="#626d65">환경 영향력</text>
 </g>
 
-<g id="ploggo-0-node3" class="node">
-<title>login</title>
-<polygon fill="none" stroke="#8c948e" points="397.68,-459.44 186,-459.44 186,-413.36 397.68,-413.36 397.68,-459.44"/>
-<text xml:space="preserve" text-anchor="middle" x="291.84" y="-431.6" font-family="Pretendard" font-size="16.00" fill="#303833">이메일·비밀번호 로그인</text>
+<g id="ploggo-unified-edge95" class="edge">
+<title>home&#45;&gt;navigation</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2138.7,-1738.93C2126.94,-1717.57 2110.92,-1688.48 2110.92,-1688.48 2110.92,-1688.48 2103.07,-1676.58 2094.5,-1663.59"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2096.19,-1662.66 2091.56,-1659.13 2092.98,-1664.78 2096.19,-1662.66"/>
+<text xml:space="preserve" text-anchor="start" x="2143.88" y="-1696.08" font-family="Pretendard" font-size="13.00" fill="#626d65">하단 메뉴</text>
 </g>
 
-<g id="ploggo-0-node4" class="node">
-<title>signup</title>
-<polygon fill="none" stroke="#8c948e" points="103.68,-347.76 0,-347.76 0,-301.68 103.68,-301.68 103.68,-347.76"/>
-<text xml:space="preserve" text-anchor="middle" x="51.84" y="-319.92" font-family="Pretendard" font-size="16.00" fill="#303833">회원가입</text>
+<g id="ploggo-unified-edge13" class="edge">
+<title>m1_course&#45;&gt;m1_track</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M574.13,-1606.49C548.27,-1584.03 508.42,-1549.44 480.87,-1525.51"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="482.32,-1524.22 476.9,-1522.07 479.79,-1527.13 482.32,-1524.22"/>
 </g>
 
-<g id="ploggo-0-node5" class="node">
-<title>reset</title>
-<polygon fill="none" stroke="#8c948e" points="340.96,-347.76 148.72,-347.76 148.72,-301.68 340.96,-301.68 340.96,-347.76"/>
-<text xml:space="preserve" text-anchor="middle" x="244.84" y="-319.92" font-family="Pretendard" font-size="16.00" fill="#303833">비밀번호 재설정 메일</text>
+<g id="ploggo-unified-edge14" class="edge">
+<title>m1_track&#45;&gt;m1_act</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M449.92,-1474.24C449.92,-1461.53 449.92,-1445.25 449.92,-1430.47"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="451.85,-1430.66 449.92,-1425.16 448,-1430.66 451.85,-1430.66"/>
 </g>
 
-<g id="ploggo-0-node6" class="node">
-<title>profile</title>
-<polygon fill="none" stroke="#8c948e" points="403.84,-260.68 268.48,-227.08 403.84,-193.48 539.2,-227.08 403.84,-260.68"/>
-<text xml:space="preserve" text-anchor="middle" x="403.84" y="-222.28" font-family="Pretendard" font-size="16.00" fill="#303833">닉네임이 있나요?</text>
+<g id="ploggo-unified-edge15" class="edge">
+<title>m1_act&#45;&gt;m1_camera</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M449.92,-1355.99C449.92,-1332.12 449.92,-1300.18 449.92,-1277.27"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="451.85,-1277.34 449.92,-1271.84 448,-1277.34 451.85,-1277.34"/>
+<text xml:space="preserve" text-anchor="start" x="465.17" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">수거</text>
 </g>
 
-<g id="ploggo-0-node7" class="node">
-<title>nickname</title>
-<polygon fill="none" stroke="#8c948e" points="407.76,-127.88 283.92,-127.88 283.92,-81.8 407.76,-81.8 407.76,-127.88"/>
-<text xml:space="preserve" text-anchor="middle" x="345.84" y="-100.04" font-family="Pretendard" font-size="16.00" fill="#303833">닉네임 설정</text>
+<g id="ploggo-unified-edge22" class="edge">
+<title>m1_act&#45;&gt;m1_pause</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M415.76,-1366.9C390.67,-1350.65 360.92,-1331.4 360.92,-1331.4 360.92,-1331.4 316.81,-1298.92 283.71,-1274.55"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="285.17,-1273.23 279.6,-1271.52 282.88,-1276.33 285.17,-1273.23"/>
+<text xml:space="preserve" text-anchor="start" x="379.8" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">잠시 멈춤</text>
 </g>
 
-<g id="ploggo-0-node8" class="node">
+<g id="ploggo-unified-edge24" class="edge">
+<title>m1_act&#45;&gt;m1_finish</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M480.56,-1365.82C513.11,-1341.21 559.92,-1305.8 559.92,-1305.8 559.92,-1305.8 585.35,-1289.52 609.18,-1274.27"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="610.12,-1275.96 613.72,-1271.37 608.05,-1272.71 610.12,-1275.96"/>
+<text xml:space="preserve" text-anchor="start" x="575.17" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">종료</text>
+</g>
+
+<g id="ploggo-unified-edge16" class="edge">
+<title>m1_camera&#45;&gt;m1_check</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M413.86,-1223.73C374.5,-1199.21 311.43,-1159.92 268.87,-1133.41"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="270.11,-1131.91 264.43,-1130.64 268.08,-1135.18 270.11,-1131.91"/>
+</g>
+
+<g id="ploggo-unified-edge18" class="edge">
+<title>m1_check&#45;&gt;m1_edit</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M264.78,-1079.14C291.29,-1063.4 320.92,-1045.8 320.92,-1045.8 320.92,-1045.8 337.97,-1001.62 349.8,-970.94"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="351.57,-971.71 351.75,-965.89 347.97,-970.33 351.57,-971.71"/>
+<text xml:space="preserve" text-anchor="start" x="355.4" y="-1017.56" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
+</g>
+
+<g id="ploggo-unified-edge17" class="edge">
+<title>m1_check&#45;&gt;m1_add</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M198.19,-1075.95C184.28,-1061.11 169.92,-1045.8 169.92,-1045.8 169.92,-1045.8 130.6,-1000.5 103.94,-969.79"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="105.4,-968.54 100.34,-965.65 102.49,-971.06 105.4,-968.54"/>
+<text xml:space="preserve" text-anchor="start" x="183.55" y="-1017.56" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
+</g>
+
+<g id="ploggo-unified-edge20" class="edge">
+<title>m1_edit&#45;&gt;m1_camera</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M380.39,-964.55C394.43,-980.73 410.92,-999.72 410.92,-999.72 410.92,-999.72 435,-1151.92 445.32,-1217.12"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="443.42,-1217.41 446.18,-1222.55 447.22,-1216.81 443.42,-1217.41"/>
+<text xml:space="preserve" text-anchor="start" x="449.24" y="-1099.2" font-family="Pretendard" font-size="13.00" fill="#626d65">재촬영</text>
+</g>
+
+<g id="ploggo-unified-edge19" class="edge">
+<title>m1_edit&#45;&gt;m1_check</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M304.44,-964.55C263.73,-980.73 215.92,-999.72 215.92,-999.72 215.92,-999.72 215.92,-1045.8 215.92,-1045.8 215.92,-1045.8 217.11,-1054.34 218.56,-1064.84"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="216.65,-1065.04 219.31,-1070.22 220.46,-1064.51 216.65,-1065.04"/>
+<text xml:space="preserve" text-anchor="start" x="236.3" y="-1017.56" font-family="Pretendard" font-size="13.00" fill="#626d65">수정 후 확인</text>
+</g>
+
+<g id="ploggo-unified-edge21" class="edge">
+<title>m1_add&#45;&gt;m1_track</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M70.74,-964.55C52.61,-1008.86 13.92,-1103.4 13.92,-1103.4 13.92,-1391 13.92,-1391 13.92,-1391 13.92,-1391 221.8,-1441.37 350.47,-1472.54"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="349.8,-1474.36 355.6,-1473.79 350.71,-1470.62 349.8,-1474.36"/>
+<text xml:space="preserve" text-anchor="start" x="32.8" y="-1242" font-family="Pretendard" font-size="13.00" fill="#626d65">계속 활동</text>
+</g>
+
+<g id="ploggo-unified-edge23" class="edge">
+<title>m1_pause&#45;&gt;m1_track</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M251.59,-1270.41C259.4,-1317.61 276.92,-1423.6 276.92,-1423.6 276.92,-1423.6 340.5,-1450.44 390.57,-1471.58"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="389.53,-1473.23 395.35,-1473.6 391.03,-1469.69 389.53,-1473.23"/>
+<text xml:space="preserve" text-anchor="start" x="292.17" y="-1384.8" font-family="Pretendard" font-size="13.00" fill="#626d65">재개</text>
+</g>
+
+<g id="ploggo-unified-edge25" class="edge">
+<title>m1_finish&#45;&gt;m1_track</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M640.54,-1270.5C630.17,-1295.14 614.92,-1331.4 614.92,-1331.4 614.92,-1331.4 572.92,-1423.6 572.92,-1423.6 572.92,-1423.6 528.81,-1449.79 493.42,-1470.81"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="492.75,-1468.97 489,-1473.43 494.71,-1472.28 492.75,-1468.97"/>
+<text xml:space="preserve" text-anchor="start" x="618.65" y="-1384.8" font-family="Pretendard" font-size="13.00" fill="#626d65">취소</text>
+</g>
+
+<g id="ploggo-unified-edge26" class="edge">
+<title>m1_finish&#45;&gt;m1_result</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M649.92,-1223.89C649.92,-1199.69 649.92,-1160.96 649.92,-1134.41"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="651.85,-1134.47 649.92,-1128.97 648,-1134.47 651.85,-1134.47"/>
+<text xml:space="preserve" text-anchor="start" x="665.17" y="-1170.6" font-family="Pretendard" font-size="13.00" fill="#626d65">확인</text>
+</g>
+
+<g id="ploggo-unified-edge27" class="edge">
+<title>m1_result&#45;&gt;m1_save</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M668.55,-1080.97C692.69,-1051.93 734.75,-1001.31 760.86,-969.87"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="762.33,-971.12 764.36,-965.66 759.36,-968.66 762.33,-971.12"/>
+</g>
+
+<g id="ploggo-unified-edge104" class="edge">
+<title>m1_save&#45;&gt;home</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M786.84,-964.55C792.61,-1008.86 804.92,-1103.4 804.92,-1103.4 804.92,-1630.88 804.92,-1630.88 804.92,-1630.88 804.92,-1630.88 1904.31,-1737.26 2115.92,-1757.73"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2115.48,-1759.62 2121.14,-1758.24 2115.85,-1755.79 2115.48,-1759.62"/>
+<text xml:space="preserve" text-anchor="start" x="820.17" y="-1384.8" font-family="Pretendard" font-size="13.00" fill="#626d65">확인</text>
+</g>
+
+<g id="ploggo-unified-edge28" class="edge">
+<title>activity&#45;&gt;m2_choose</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1390.41,-1474.24C1387.09,-1460.78 1382.8,-1443.32 1378.99,-1427.87"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1380.91,-1427.59 1377.72,-1422.71 1377.17,-1428.51 1380.91,-1427.59"/>
+</g>
+
+<g id="ploggo-unified-edge106" class="edge">
+<title>activity&#45;&gt;navigation</title>
+<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M1442.27,-1504.41C1543.21,-1516.97 1773.92,-1545.68 1773.92,-1545.68 1773.92,-1545.68 1924.55,-1587.59 2011.98,-1611.92"/>
+<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="2011.3,-1613.73 2017.11,-1613.35 2012.33,-1610.02 2011.3,-1613.73"/>
+<text xml:space="preserve" text-anchor="start" x="1881.15" y="-1553.28" font-family="Pretendard" font-size="13.00" fill="#626d65">메뉴 이동</text>
+</g>
+
+<g id="ploggo-unified-edge29" class="edge">
+<title>m2_choose&#45;&gt;m2_period</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1399.89,-1366.06C1432.56,-1341.06 1484.77,-1301.11 1519.2,-1274.77"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1520.29,-1276.36 1523.49,-1271.49 1517.95,-1273.3 1520.29,-1276.36"/>
+<text xml:space="preserve" text-anchor="start" x="1493.65" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">통계</text>
+</g>
+
+<g id="ploggo-unified-edge30" class="edge">
+<title>m2_choose&#45;&gt;m2_records</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1340.27,-1366.06C1307.96,-1341.06 1256.32,-1301.11 1222.26,-1274.77"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1223.56,-1273.34 1218.03,-1271.49 1221.2,-1276.38 1223.56,-1273.34"/>
+<text xml:space="preserve" text-anchor="start" x="1310.47" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">기록</text>
+</g>
+
+<g id="ploggo-unified-edge32" class="edge">
+<title>m2_choose&#45;&gt;m2_badges</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1369.92,-1355.99C1369.92,-1332.12 1369.92,-1300.18 1369.92,-1277.27"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1371.85,-1277.34 1369.92,-1271.84 1368,-1277.34 1371.85,-1277.34"/>
+<text xml:space="preserve" text-anchor="start" x="1385.17" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">뱃지</text>
+</g>
+
+<g id="ploggo-unified-edge34" class="edge">
+<title>m2_choose&#45;&gt;m2_quests</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1319.1,-1372.65C1266.18,-1355.62 1190.92,-1331.4 1190.92,-1331.4 1190.92,-1331.4 1096.62,-1297.44 1028.52,-1272.91"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1029.54,-1271.23 1023.71,-1271.18 1028.24,-1274.85 1029.54,-1271.23"/>
+<text xml:space="preserve" text-anchor="start" x="1207.8" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">챌린지</text>
+</g>
+
+<g id="ploggo-unified-edge31" class="edge">
+<title>m2_records&#45;&gt;m2_record</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1182.69,-1223.89C1176.99,-1199.59 1167.87,-1160.63 1161.64,-1134.07"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1163.56,-1133.85 1160.44,-1128.93 1159.82,-1134.73 1163.56,-1133.85"/>
+</g>
+
+<g id="ploggo-unified-edge33" class="edge">
+<title>m2_badges&#45;&gt;m2_badge</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1375.15,-1223.89C1380.85,-1199.59 1389.97,-1160.63 1396.2,-1134.07"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1398.02,-1134.73 1397.4,-1128.93 1394.28,-1133.85 1398.02,-1134.73"/>
+</g>
+
+<g id="ploggo-unified-edge35" class="edge">
+<title>m2_photos&#45;&gt;m2_photo</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3506.36,-1223.89C3511.19,-1199.59 3518.94,-1160.63 3524.22,-1134.07"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3526.05,-1134.71 3525.24,-1128.94 3522.28,-1133.96 3526.05,-1134.71"/>
+</g>
+
+<g id="ploggo-unified-edge36" class="edge">
+<title>groups&#45;&gt;m3_list</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2072.92,-1474.24C2072.92,-1458.41 2072.92,-1437.06 2072.92,-1419.94"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2074.85,-1420.23 2072.92,-1414.73 2071,-1420.23 2074.85,-1420.23"/>
+</g>
+
+<g id="ploggo-unified-edge100" class="edge">
+<title>groups&#45;&gt;group</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2032.24,-1474.13C1993.45,-1452.67 1940.92,-1423.6 1940.92,-1423.6 1940.92,-1423.6 1708.92,-1138 1708.92,-1138 1708.92,-1138 1613.92,-870.72 1613.92,-870.72 1613.92,-870.72 1613.92,-870.72 1613.92,-634.04 1613.92,-634.04 1767.03,-565.04 1850.37,-527.48"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1851.02,-529.3 1855.25,-525.28 1849.44,-525.79 1851.02,-529.3"/>
+<text xml:space="preserve" text-anchor="start" x="1695.98" y="-1017.56" font-family="Pretendard" font-size="13.00" fill="#626d65">가입한 그룹</text>
+</g>
+
+<g id="ploggo-unified-edge107" class="edge">
+<title>groups&#45;&gt;navigation</title>
+<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M2101.04,-1521.06C2116.23,-1533.17 2131.92,-1545.68 2131.92,-1545.68 2131.92,-1545.68 2131.92,-1571.28 2131.92,-1571.28 2131.92,-1571.28 2117.68,-1585.19 2103.19,-1599.33"/>
+<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="2101.85,-1597.95 2099.26,-1603.17 2104.54,-1600.7 2101.85,-1597.95"/>
+<text xml:space="preserve" text-anchor="start" x="2150.8" y="-1553.28" font-family="Pretendard" font-size="13.00" fill="#626d65">메뉴 이동</text>
+</g>
+
+<g id="ploggo-unified-edge37" class="edge">
+<title>m3_list&#45;&gt;m3_select</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2072.92,-1366.69C2072.92,-1345.55 2072.92,-1313.33 2072.92,-1287.82"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2074.85,-1288.01 2072.92,-1282.51 2071,-1288.01 2074.85,-1288.01"/>
+</g>
+
+<g id="ploggo-unified-edge38" class="edge">
+<title>m3_select&#45;&gt;m3_info</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2088.7,-1217.71C2102.25,-1193.26 2121.66,-1158.22 2135.19,-1133.8"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2136.85,-1134.77 2137.83,-1129.02 2133.48,-1132.9 2136.85,-1134.77"/>
+<text xml:space="preserve" text-anchor="start" x="2134.16" y="-1170.6" font-family="Pretendard" font-size="13.00" fill="#626d65">가입</text>
+</g>
+
+<g id="ploggo-unified-edge46" class="edge">
+<title>m3_select&#45;&gt;m3_create</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2037.74,-1223.26C1999.07,-1198.06 1937.08,-1157.66 1896.68,-1131.32"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1898.18,-1129.99 1892.52,-1128.6 1896.07,-1133.22 1898.18,-1129.99"/>
+<text xml:space="preserve" text-anchor="start" x="1999.52" y="-1170.6" font-family="Pretendard" font-size="13.00" fill="#626d65">생성</text>
+</g>
+
+<g id="ploggo-unified-edge39" class="edge">
+<title>m3_info&#45;&gt;m3_public</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2157.32,-1080.97C2164.81,-1054.71 2177.33,-1010.81 2186.29,-979.4"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2188.11,-980.03 2187.77,-974.21 2184.41,-978.97 2188.11,-980.03"/>
+</g>
+
+<g id="ploggo-unified-edge40" class="edge">
+<title>m3_public&#45;&gt;m3_join</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2144.81,-919.97C2101.84,-903.36 2047.92,-882.52 2047.92,-882.52 2047.92,-882.52 2012.27,-793.48 1993.37,-746.28"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1995.16,-745.57 1991.33,-741.18 1991.58,-747 1995.16,-745.57"/>
+<text xml:space="preserve" text-anchor="start" x="2061.55" y="-864.52" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
+</g>
+
+<g id="ploggo-unified-edge42" class="edge">
+<title>m3_public&#45;&gt;m3_request</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2196.92,-907.11C2196.92,-883.24 2196.92,-851.3 2196.92,-828.39"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2198.85,-828.46 2196.92,-822.96 2195,-828.46 2198.85,-828.46"/>
+<text xml:space="preserve" text-anchor="start" x="2213.8" y="-864.52" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
+</g>
+
+<g id="ploggo-unified-edge41" class="edge">
+<title>m3_join&#45;&gt;group</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1973.61,-693.41C1959.18,-654.7 1929.5,-575.08 1913.57,-532.37"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1915.43,-531.85 1911.71,-527.37 1911.83,-533.2 1915.43,-531.85"/>
+</g>
+
+<g id="ploggo-unified-edge43" class="edge">
+<title>m3_request&#45;&gt;m3_approval</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2193.72,-774.89C2190.02,-748.96 2183.87,-705.81 2179.4,-674.49"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2181.35,-674.52 2178.67,-669.34 2177.54,-675.06 2181.35,-674.52"/>
+</g>
+
+<g id="ploggo-unified-edge45" class="edge">
+<title>m3_approval&#45;&gt;m3_wait</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2173.92,-601.17C2173.92,-580.14 2173.92,-553.11 2173.92,-532.86"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2175.85,-532.87 2173.92,-527.37 2172,-532.87 2175.85,-532.87"/>
+<text xml:space="preserve" text-anchor="start" x="2192.67" y="-558.44" font-family="Pretendard" font-size="13.00" fill="#626d65">대기·거절</text>
+</g>
+
+<g id="ploggo-unified-edge44" class="edge">
+<title>m3_approval&#45;&gt;group</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2118.44,-612.59C2076.08,-596.22 2024.92,-576.44 2024.92,-576.44 2024.92,-576.44 1981.17,-550.39 1946.07,-529.49"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1947.4,-528.04 1941.69,-526.88 1945.43,-531.35 1947.4,-528.04"/>
+<text xml:space="preserve" text-anchor="start" x="2040.17" y="-558.44" font-family="Pretendard" font-size="13.00" fill="#626d65">승인</text>
+</g>
+
+<g id="ploggo-unified-edge47" class="edge">
+<title>m3_create&#45;&gt;m3_allowed</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1855.53,-1080.97C1853.93,-1055.2 1851.28,-1012.43 1849.34,-981.15"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1851.28,-981.4 1849.02,-976.03 1847.44,-981.63 1851.28,-981.4"/>
+</g>
+
+<g id="ploggo-unified-edge49" class="edge">
+<title>m3_allowed&#45;&gt;m3_limit</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1855.8,-908.87C1862.66,-884.73 1872.07,-851.58 1878.75,-828.09"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1880.53,-828.86 1880.18,-823.04 1876.83,-827.81 1880.53,-828.86"/>
+<text xml:space="preserve" text-anchor="start" x="1887.38" y="-864.52" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
+</g>
+
+<g id="ploggo-unified-edge48" class="edge">
+<title>m3_allowed&#45;&gt;group</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1832.86,-909.69C1818.07,-877.69 1796.92,-831.92 1796.92,-831.92 1796.92,-831.92 1796.92,-764.72 1796.92,-764.72 1796.92,-764.72 1863.86,-599.95 1891.35,-532.28"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1893.08,-533.13 1893.37,-527.31 1889.52,-531.68 1893.08,-533.13"/>
+<text xml:space="preserve" text-anchor="start" x="1838.75" y="-711.48" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
+</g>
+
+<g id="ploggo-unified-edge50" class="edge">
+<title>group&#45;&gt;groupAction</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1902.92,-479.4C1902.92,-466.69 1902.92,-450.41 1902.92,-435.63"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1904.85,-435.82 1902.92,-430.32 1901,-435.82 1904.85,-435.82"/>
+</g>
+
+<g id="ploggo-unified-edge109" class="edge">
+<title>groupAction&#45;&gt;groups</title>
+<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M1933.2,-420.55C1979.84,-458.12 2063.92,-525.84 2063.92,-525.84 2063.92,-525.84 2164.92,-576.44 2164.92,-576.44 2164.92,-576.44 2353.92,-601.44 2353.92,-601.44 2353.92,-601.44 2353.92,-668.64 2353.92,-668.64 2353.92,-668.64 2124.92,-764.72 2124.92,-764.72 2124.92,-764.72 2124.92,-831.92 2124.92,-831.92 2124.92,-831.92 2187.92,-882.52 2187.92,-882.52 2187.92,-882.52 2349.92,-907.52 2349.92,-907.52 2349.92,-907.52 2349.92,-974.72 2349.92,-974.72 2349.92,-974.72 2204.92,-1423.6 2204.92,-1423.6 2204.92,-1423.6 2157.2,-1450.01 2119.14,-1471.07"/>
+<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="2118.67,-1469.12 2114.79,-1473.47 2120.54,-1472.49 2118.67,-1469.12"/>
+<text xml:space="preserve" text-anchor="start" x="2368.8" y="-935.92" font-family="Pretendard" font-size="13.00" fill="#626d65">그룹 목록</text>
+</g>
+
+<g id="ploggo-unified-edge51" class="edge">
+<title>groupAction&#45;&gt;m4_chat</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1975.18,-381.66C2073.11,-364.72 2235.92,-336.56 2235.92,-336.56 2235.92,-336.56 2451.69,-297.36 2587.03,-272.78"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2587,-274.74 2592.07,-271.86 2586.31,-270.95 2587,-274.74"/>
+<text xml:space="preserve" text-anchor="start" x="2386.5" y="-318.56" font-family="Pretendard" font-size="13.00" fill="#626d65">대화</text>
+</g>
+
+<g id="ploggo-unified-edge54" class="edge">
+<title>groupAction&#45;&gt;m4_rank</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1902.92,-361.15C1902.92,-337.28 1902.92,-305.34 1902.92,-282.43"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1904.85,-282.5 1902.92,-277 1901,-282.5 1904.85,-282.5"/>
+<text xml:space="preserve" text-anchor="start" x="1918.17" y="-318.56" font-family="Pretendard" font-size="13.00" fill="#626d65">랭킹</text>
+</g>
+
+<g id="ploggo-unified-edge55" class="edge">
+<title>groupAction&#45;&gt;m4_photos</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1831.28,-381.31C1736.67,-364.33 1581.92,-336.56 1581.92,-336.56 1581.92,-336.56 1350.92,-285.96 1350.92,-285.96 1350.92,-285.96 1336.69,-282.34 1317.72,-277.51"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1318.25,-275.65 1312.44,-276.16 1317.3,-279.38 1318.25,-275.65"/>
+<text xml:space="preserve" text-anchor="start" x="1597.17" y="-318.56" font-family="Pretendard" font-size="13.00" fill="#626d65">사진</text>
+</g>
+
+<g id="ploggo-unified-edge57" class="edge">
+<title>groupAction&#45;&gt;m5_members</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1932.88,-369.63C1963.45,-344.61 2010.76,-305.89 2042.27,-280.09"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2043.48,-281.58 2046.52,-276.61 2041.04,-278.61 2043.48,-281.58"/>
+<text xml:space="preserve" text-anchor="start" x="2019.58" y="-318.56" font-family="Pretendard" font-size="13.00" fill="#626d65">멤버</text>
+</g>
+
+<g id="ploggo-unified-edge58" class="edge">
+<title>groupAction&#45;&gt;m5_manage</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1955.77,-376.18C2031.3,-350.5 2169.99,-303.33 2251.77,-275.52"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2252.17,-277.42 2256.75,-273.82 2250.93,-273.77 2252.17,-277.42"/>
+<text xml:space="preserve" text-anchor="start" x="2165.88" y="-318.56" font-family="Pretendard" font-size="13.00" fill="#626d65">그룹 관리</text>
+</g>
+
+<g id="ploggo-unified-edge63" class="edge">
+<title>groupAction&#45;&gt;m5_invite</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1847.11,-376.88C1792.33,-359.91 1716.92,-336.56 1716.92,-336.56 1716.92,-336.56 1612,-302.46 1536.49,-277.92"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1537.32,-276.17 1531.49,-276.3 1536.13,-279.83 1537.32,-276.17"/>
+<text xml:space="preserve" text-anchor="start" x="1732.17" y="-318.56" font-family="Pretendard" font-size="13.00" fill="#626d65">초대</text>
+</g>
+
+<g id="ploggo-unified-edge64" class="edge">
+<title>groupAction&#45;&gt;m5_notif</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1867.49,-371.23C1842.67,-355.17 1813.92,-336.56 1813.92,-336.56 1813.92,-336.56 1763.94,-303.82 1726.68,-279.41"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1728.08,-278.03 1722.43,-276.62 1725.97,-281.25 1728.08,-278.03"/>
+<text xml:space="preserve" text-anchor="start" x="1832.8" y="-318.56" font-family="Pretendard" font-size="13.00" fill="#626d65">그룹 알림</text>
+</g>
+
+<g id="ploggo-unified-edge52" class="edge">
+<title>m4_chat&#45;&gt;m4_share</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2668.99,-228.93C2651.02,-212.75 2629.92,-193.76 2629.92,-193.76 2629.92,-193.76 2629.92,-168.16 2629.92,-168.16 2629.92,-168.16 2646.52,-157.89 2664.2,-146.95"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2664.88,-148.79 2668.54,-144.25 2662.85,-145.51 2664.88,-148.79"/>
+<text xml:space="preserve" text-anchor="start" x="2650.42" y="-175.76" font-family="Pretendard" font-size="13.00" fill="#626d65">결과 보내기</text>
+</g>
+
+<g id="ploggo-unified-edge53" class="edge">
+<title>m4_share&#45;&gt;m4_chat</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2716.4,-143.54C2722.07,-155.65 2727.92,-168.16 2727.92,-168.16 2727.92,-168.16 2727.92,-193.76 2727.92,-193.76 2727.92,-193.76 2719.18,-208.56 2710.57,-223.16"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2708.99,-222.04 2707.86,-227.75 2712.31,-223.99 2708.99,-222.04"/>
+<text xml:space="preserve" text-anchor="start" x="2750.05" y="-175.76" font-family="Pretendard" font-size="13.00" fill="#626d65">대화 이어가기</text>
+</g>
+
+<g id="ploggo-unified-edge56" class="edge">
+<title>m4_photos&#45;&gt;m4_photoShare</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1222.92,-228.97C1222.92,-207.26 1222.92,-174.2 1222.92,-150.41"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1224.85,-150.51 1222.92,-145.01 1221,-150.51 1224.85,-150.51"/>
+<text xml:space="preserve" text-anchor="start" x="1241.8" y="-175.76" font-family="Pretendard" font-size="13.00" fill="#626d65">사진 메뉴</text>
+</g>
+
+<g id="ploggo-unified-edge59" class="edge">
+<title>m5_manage&#45;&gt;m5_edit</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2271.98,-228.23C2227.54,-205.35 2159.7,-170.42 2113.66,-146.73"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2114.58,-145.03 2108.81,-144.23 2112.82,-148.46 2114.58,-145.03"/>
+<text xml:space="preserve" text-anchor="start" x="2214.88" y="-175.76" font-family="Pretendard" font-size="13.00" fill="#626d65">운영자</text>
+</g>
+
+<g id="ploggo-unified-edge60" class="edge">
+<title>m5_manage&#45;&gt;m5_approve</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2306.75,-220.54C2302.24,-206.84 2297.92,-193.76 2297.92,-193.76 2297.92,-193.76 2297.92,-168.16 2297.92,-168.16 2297.92,-168.16 2298.62,-159.9 2299.44,-150.31"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2301.35,-150.54 2299.9,-144.9 2297.51,-150.21 2301.35,-150.54"/>
+<text xml:space="preserve" text-anchor="start" x="2319.92" y="-175.76" font-family="Pretendard" font-size="13.00" fill="#626d65">가입 요청 관리</text>
+</g>
+
+<g id="ploggo-unified-edge61" class="edge">
+<title>m5_manage&#45;&gt;m5_leave</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2356.93,-227.1C2382.9,-211.36 2411.92,-193.76 2411.92,-193.76 2411.92,-193.76 2446.2,-168.35 2474.21,-147.59"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2475.35,-149.14 2478.62,-144.32 2473.06,-146.05 2475.35,-149.14"/>
+<text xml:space="preserve" text-anchor="start" x="2463.29" y="-175.76" font-family="Pretendard" font-size="13.00" fill="#626d65">나가기</text>
+</g>
+
+<g id="ploggo-unified-edge62" class="edge">
+<title>m5_leave&#45;&gt;groups</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2514.91,-143.51C2523.2,-180.75 2538.92,-251.36 2538.92,-251.36 2538.92,-1391 2538.92,-1391 2538.92,-1391 2538.92,-1391 2247.69,-1457.02 2125.69,-1484.68"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2125.57,-1482.73 2120.63,-1485.82 2126.42,-1486.48 2125.57,-1482.73"/>
+<text xml:space="preserve" text-anchor="start" x="2554.17" y="-793.12" font-family="Pretendard" font-size="13.00" fill="#626d65">확인</text>
+</g>
+
+<g id="ploggo-unified-edge65" class="edge">
+<title>shop&#45;&gt;m6_list</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3332.17,-1223.89C3312.51,-1199.17 3280.8,-1159.31 3259.66,-1132.73"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3261.36,-1131.78 3256.43,-1128.67 3258.35,-1134.17 3261.36,-1131.78"/>
+</g>
+
+<g id="ploggo-unified-edge74" class="edge">
+<title>shop&#45;&gt;m6_history</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3358.79,-1223.99C3377.62,-1176.79 3419.92,-1070.8 3419.92,-1070.8 3419.92,-1070.8 3424.38,-1062.06 3429.45,-1052.12"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3431.08,-1053.17 3431.86,-1047.39 3427.65,-1051.42 3431.08,-1053.17"/>
+<text xml:space="preserve" text-anchor="start" x="3402.42" y="-1170.6" font-family="Pretendard" font-size="13.00" fill="#626d65">포인트 내역</text>
+</g>
+
+<g id="ploggo-unified-edge66" class="edge">
+<title>m6_list&#45;&gt;m6_item</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3202.32,-1080.97C3155.36,-1051.39 3072.87,-999.42 3023.22,-968.14"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3024.46,-966.64 3018.78,-965.34 3022.41,-969.9 3024.46,-966.64"/>
+</g>
+
+<g id="ploggo-unified-edge67" class="edge">
+<title>m6_item&#45;&gt;m6_balance</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2976.37,-917.81C2970.99,-896.15 2962.71,-862.86 2956.3,-837.07"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2958.24,-836.88 2955.05,-832.01 2954.5,-837.81 2958.24,-836.88"/>
+<text xml:space="preserve" text-anchor="start" x="2986.43" y="-864.52" font-family="Pretendard" font-size="13.00" fill="#626d65">교환 선택</text>
+</g>
+
+<g id="ploggo-unified-edge68" class="edge">
+<title>m6_balance&#45;&gt;m6_short</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3005.41,-776.53C3051.81,-760.03 3108.92,-739.72 3108.92,-739.72 3108.92,-739.72 3206.65,-692.15 3269.71,-661.45"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3270.37,-663.27 3274.48,-659.13 3268.69,-659.81 3270.37,-663.27"/>
+<text xml:space="preserve" text-anchor="start" x="3219.54" y="-711.48" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
+</g>
+
+<g id="ploggo-unified-edge70" class="edge">
+<title>m6_balance&#45;&gt;m6_confirm</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2946.35,-764.48C2946.13,-751.55 2945.92,-739.72 2945.92,-739.72 2945.92,-739.72 2945.92,-693.64 2945.92,-693.64 2945.92,-693.64 2955.24,-681.16 2965.2,-667.81"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2966.62,-669.13 2968.37,-663.57 2963.53,-666.83 2966.62,-669.13"/>
+<text xml:space="preserve" text-anchor="start" x="2959.55" y="-711.48" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
+</g>
+
+<g id="ploggo-unified-edge69" class="edge">
+<title>m6_short&#45;&gt;m6_list</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3318.93,-658.35C3310.81,-719.02 3288.92,-882.52 3288.92,-882.52 3288.92,-882.52 3265.92,-1045.8 3265.92,-1045.8 3265.92,-1045.8 3258.85,-1060.34 3251.82,-1074.81"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3250.09,-1073.95 3249.42,-1079.74 3253.56,-1075.64 3250.09,-1073.95"/>
+<text xml:space="preserve" text-anchor="start" x="3314.11" y="-864.52" font-family="Pretendard" font-size="13.00" fill="#626d65">상품 다시 선택</text>
+</g>
+
+<g id="ploggo-unified-edge71" class="edge">
+<title>m6_confirm&#45;&gt;m6_list</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3046.53,-650.72C3113.49,-667.79 3214.92,-693.64 3214.92,-693.64 3214.92,-693.64 3231.05,-981.01 3236.29,-1074.44"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3234.36,-1074.34 3236.59,-1079.72 3238.2,-1074.12 3234.36,-1074.34"/>
+<text xml:space="preserve" text-anchor="start" x="3240.61" y="-864.52" font-family="Pretendard" font-size="13.00" fill="#626d65">취소</text>
+</g>
+
+<g id="ploggo-unified-edge72" class="edge">
+<title>m6_confirm&#45;&gt;m6_coupon</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2988.92,-601.17C2988.92,-580.14 2988.92,-553.11 2988.92,-532.86"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2990.85,-532.87 2988.92,-527.37 2987,-532.87 2990.85,-532.87"/>
+<text xml:space="preserve" text-anchor="start" x="3004.17" y="-558.44" font-family="Pretendard" font-size="13.00" fill="#626d65">확인</text>
+</g>
+
+<g id="ploggo-unified-edge73" class="edge">
+<title>m6_coupon&#45;&gt;m6_use</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2988.92,-479.4C2988.92,-463.57 2988.92,-442.22 2988.92,-425.1"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2990.85,-425.39 2988.92,-419.89 2987,-425.39 2990.85,-425.39"/>
+</g>
+
+<g id="ploggo-unified-edge76" class="edge">
+<title>m6_use&#45;&gt;m6_couponMenu</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2988.92,-371.85C2988.92,-350.71 2988.92,-318.49 2988.92,-292.98"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2990.85,-293.17 2988.92,-287.67 2987,-293.17 2990.85,-293.17"/>
+</g>
+
+<g id="ploggo-unified-edge75" class="edge">
+<title>m6_history&#45;&gt;m6_end</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3446.72,-999.47C3452.01,-957.46 3462.92,-870.72 3462.92,-870.72 3462.92,-870.72 3462.92,-870.72 3462.92,-119.12 3462.92,-119.12 3425.92,-97.08 3425.92,-97.08 3425.92,-97.08 3380.02,-70.89 3343.19,-49.87"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3344.28,-48.28 3338.55,-47.23 3342.37,-51.62 3344.28,-48.28"/>
+</g>
+
+<g id="ploggo-unified-edge105" class="edge">
+<title>m6_end&#45;&gt;menu</title>
+<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M3258.47,-46.55C3220.86,-68.01 3169.92,-97.08 3169.92,-97.08 3169.92,-97.08 3153.92,-168.16 3153.92,-168.16 3153.92,-168.16 3153.92,-193.76 3153.92,-193.76 3153.92,-193.76 3158.92,-218.76 3158.92,-218.76 3158.92,-218.76 3158.92,-285.96 3158.92,-285.96 3158.92,-285.96 3111.92,-668.64 3111.92,-668.64 3111.92,-668.64 3023.92,-693.64 3023.92,-693.64 3023.92,-693.64 3023.92,-739.72 3023.92,-739.72 3023.92,-739.72 3126.92,-764.72 3126.92,-764.72 3126.92,-764.72 3126.92,-831.92 3126.92,-831.92 3126.92,-831.92 3091.92,-974.72 3091.92,-974.72 3091.92,-974.72 2801.92,-1213.6 2801.92,-1213.6 2801.92,-1213.6 2801.92,-1280.8 2801.92,-1280.8 2801.92,-1280.8 3088.92,-1331.4 3088.92,-1331.4 3088.92,-1331.4 3537.92,-1356.4 3537.92,-1356.4 3537.92,-1356.4 3537.92,-1423.6 3537.92,-1423.6 3537.92,-1423.6 2887.12,-1478.3 2711.92,-1493.03"/>
+<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="2711.83,-1491.1 2706.51,-1493.48 2712.15,-1494.94 2711.83,-1491.1"/>
+<text xml:space="preserve" text-anchor="start" x="3042.42" y="-711.48" font-family="Pretendard" font-size="13.00" fill="#626d65">돌아가기</text>
+</g>
+
+<g id="ploggo-unified-edge77" class="edge">
+<title>m6_couponMenu&#45;&gt;m6_markUsed</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3040.29,-229.71C3094.85,-206.71 3180.98,-170.41 3238.45,-146.19"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3239.03,-148.03 3243.36,-144.12 3237.54,-144.48 3239.03,-148.03"/>
+<text xml:space="preserve" text-anchor="start" x="3199.06" y="-175.76" font-family="Pretendard" font-size="13.00" fill="#626d65">사용 여부</text>
+</g>
+
+<g id="ploggo-unified-edge78" class="edge">
+<title>m6_couponMenu&#45;&gt;m6_export</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2979.68,-220.49C2973.3,-199.18 2964.86,-171.02 2958.61,-150.13"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2960.47,-149.63 2957.05,-144.92 2956.78,-150.74 2960.47,-149.63"/>
+<text xml:space="preserve" text-anchor="start" x="2989.34" y="-175.76" font-family="Pretendard" font-size="13.00" fill="#626d65">보관·전달</text>
+</g>
+
+<g id="ploggo-unified-edge79" class="edge">
+<title>m6_markUsed&#45;&gt;m6_end</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3297.92,-96.59C3297.92,-83.56 3297.92,-67.04 3297.92,-53.05"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3299.85,-53.27 3297.92,-47.77 3296,-53.27 3299.85,-53.27"/>
+</g>
+
+<g id="ploggo-unified-edge80" class="edge">
+<title>m6_export&#45;&gt;m6_end</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3032.39,-96.59C3095.29,-79.4 3180.5,-56.12 3237.24,-40.62"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3237.56,-42.53 3242.36,-39.22 3236.55,-38.81 3237.56,-42.53"/>
+</g>
+
+<g id="ploggo-unified-edge81" class="edge">
+<title>menu&#45;&gt;m7_menu</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2705.3,-1491.51C2820.95,-1475.2 3181.92,-1424.29 3341.15,-1401.83"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3341.13,-1403.78 3346.3,-1401.1 3340.59,-1399.96 3341.13,-1403.78"/>
+</g>
+
+<g id="ploggo-unified-edge108" class="edge">
+<title>menu&#45;&gt;navigation</title>
+<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M2632.7,-1513.34C2580.39,-1534.57 2489.92,-1571.28 2489.92,-1571.28 2489.92,-1571.28 2192.92,-1596.28 2192.92,-1596.28 2192.92,-1596.28 2163.83,-1604.18 2134.3,-1612.2"/>
+<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="2134.12,-1610.26 2129.32,-1613.56 2135.13,-1613.97 2134.12,-1610.26"/>
+<text xml:space="preserve" text-anchor="start" x="2571.8" y="-1553.28" font-family="Pretendard" font-size="13.00" fill="#626d65">메뉴 이동</text>
+</g>
+
+<g id="ploggo-unified-edge103" class="edge">
+<title>m7_menu&#45;&gt;m2_photos</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3435.08,-1361.55C3444.35,-1346.71 3453.92,-1331.4 3453.92,-1331.4 3453.92,-1331.4 3471.85,-1300.32 3485.79,-1276.16"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3487.3,-1277.4 3488.38,-1271.68 3483.96,-1275.48 3487.3,-1277.4"/>
+<text xml:space="preserve" text-anchor="start" x="3488.6" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">인증샷 모음</text>
+</g>
+
+<g id="ploggo-unified-edge101" class="edge">
+<title>m7_menu&#45;&gt;shop</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3396,-1363.23C3382.95,-1347.9 3368.92,-1331.4 3368.92,-1331.4 3368.92,-1331.4 3362,-1301.11 3356.51,-1277.08"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3358.42,-1276.76 3355.31,-1271.82 3354.66,-1277.61 3358.42,-1276.76"/>
+<text xml:space="preserve" text-anchor="start" x="3387.8" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">포인트 샵</text>
+</g>
+
+<g id="ploggo-unified-edge82" class="edge">
+<title>m7_menu&#45;&gt;m7_news</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3492.96,-1380.66C3636.52,-1364.69 3935.92,-1331.4 3935.92,-1331.4 3935.92,-1331.4 4143.56,-1288.64 4261.12,-1264.43"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="4261.36,-1266.34 4266.36,-1263.35 4260.58,-1262.57 4261.36,-1266.34"/>
+<text xml:space="preserve" text-anchor="start" x="4070.55" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">뉴스</text>
+</g>
+
+<g id="ploggo-unified-edge84" class="edge">
+<title>m7_menu&#45;&gt;m7_notifications</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3464.35,-1371.41C3509.05,-1354.47 3569.92,-1331.4 3569.92,-1331.4 3569.92,-1331.4 3609.41,-1299.19 3639.25,-1274.85"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3640.22,-1276.54 3643.26,-1271.58 3637.78,-1273.56 3640.22,-1276.54"/>
+<text xml:space="preserve" text-anchor="start" x="3615.31" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">알림</text>
+</g>
+
+<g id="ploggo-unified-edge85" class="edge">
+<title>m7_menu&#45;&gt;m7_profile</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3476.26,-1375.06C3547.58,-1358.01 3658.92,-1331.4 3658.92,-1331.4 3658.92,-1331.4 3741.12,-1297.71 3800.91,-1273.21"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3801.37,-1275.1 3805.72,-1271.23 3799.91,-1271.54 3801.37,-1275.1"/>
+<text xml:space="preserve" text-anchor="start" x="3735.78" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">프로필</text>
+</g>
+
+<g id="ploggo-unified-edge86" class="edge">
+<title>m7_menu&#45;&gt;m7_settings</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3359.65,-1375.13C3288.04,-1358.09 3175.92,-1331.4 3175.92,-1331.4 3175.92,-1331.4 3067.72,-1297.3 2989.85,-1272.76"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2990.49,-1270.94 2984.66,-1271.12 2989.33,-1274.61 2990.49,-1270.94"/>
+<text xml:space="preserve" text-anchor="start" x="3191.17" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">설정</text>
+</g>
+
+<g id="ploggo-unified-edge87" class="edge">
+<title>m7_menu&#45;&gt;m7_help</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3337.16,-1382.42C3151.66,-1367.31 2710.92,-1331.4 2710.92,-1331.4 2710.92,-1331.4 2688.7,-1300.06 2671.53,-1275.85"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2673.27,-1274.98 2668.52,-1271.61 2670.13,-1277.21 2673.27,-1274.98"/>
+<text xml:space="preserve" text-anchor="start" x="2727.8" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">도움말</text>
+</g>
+
+<g id="ploggo-unified-edge89" class="edge">
+<title>m7_menu&#45;&gt;m7_legal</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3372.21,-1371.09C3329.06,-1354.18 3270.92,-1331.4 3270.92,-1331.4 3270.92,-1331.4 3223.69,-1298.92 3188.24,-1274.55"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="3189.41,-1273.02 3183.79,-1271.49 3187.23,-1276.19 3189.41,-1273.02"/>
+<text xml:space="preserve" text-anchor="start" x="3289.67" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">정책·출처</text>
+</g>
+
+<g id="ploggo-unified-edge90" class="edge">
+<title>m7_menu&#45;&gt;m7_account</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M3486.33,-1378.44C3594.02,-1361.81 3790.92,-1331.4 3790.92,-1331.4 3790.92,-1331.4 3961.92,-1280.8 3961.92,-1280.8 3961.92,-1280.8 3987.8,-1272.91 4014.11,-1264.9"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="4014.43,-1266.82 4019.13,-1263.37 4013.3,-1263.13 4014.43,-1266.82"/>
+<text xml:space="preserve" text-anchor="start" x="3891.67" y="-1313.4" font-family="Pretendard" font-size="13.00" fill="#626d65">계정</text>
+</g>
+
+<g id="ploggo-unified-edge83" class="edge">
+<title>m7_news&#45;&gt;m7_article</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M4326.29,-1223.89C4311.32,-1199.38 4287.25,-1159.97 4271.02,-1133.4"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="4272.7,-1132.46 4268.19,-1128.77 4269.42,-1134.47 4272.7,-1132.46"/>
+</g>
+
+<g id="ploggo-unified-edge88" class="edge">
+<title>m7_help&#45;&gt;m7_inquiry</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2651.92,-1223.89C2651.92,-1199.69 2651.92,-1160.96 2651.92,-1134.41"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2653.85,-1134.47 2651.92,-1128.97 2650,-1134.47 2653.85,-1134.47"/>
+<text xml:space="preserve" text-anchor="start" x="2667.17" y="-1170.6" font-family="Pretendard" font-size="13.00" fill="#626d65">문의</text>
+</g>
+
+<g id="ploggo-unified-edge91" class="edge">
+<title>m7_account&#45;&gt;m7_logout</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M4038.76,-1224.75C4015.73,-1208.38 3987.92,-1188.6 3987.92,-1188.6 3987.92,-1188.6 3987.92,-1163 3987.92,-1163 3987.92,-1163 3996.91,-1148.2 4005.78,-1133.6"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="4007.37,-1134.7 4008.58,-1129 4004.08,-1132.7 4007.37,-1134.7"/>
+<text xml:space="preserve" text-anchor="start" x="4006.42" y="-1170.6" font-family="Pretendard" font-size="13.00" fill="#626d65">로그아웃</text>
+</g>
+
+<g id="ploggo-unified-edge92" class="edge">
+<title>m7_account&#45;&gt;m7_delete</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M4114.2,-1230.46C4184.31,-1206.08 4319.7,-1159.01 4402.91,-1130.09"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="4403.46,-1131.93 4408.02,-1128.31 4402.19,-1128.3 4403.46,-1131.93"/>
+<text xml:space="preserve" text-anchor="start" x="4326.57" y="-1170.6" font-family="Pretendard" font-size="13.00" fill="#626d65">회원 탈퇴</text>
+</g>
+
+<g id="ploggo-unified-edge93" class="edge">
+<title>m7_logout&#45;&gt;m0_login</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M4087.96,-1127.83C4134.86,-1144.01 4189.92,-1163 4189.92,-1163 4189.92,-1163 4212.92,-1246.2 4212.92,-1246.2 4212.92,-2100.08 4212.92,-2100.08 4212.92,-2100.08 4212.92,-2100.08 4140.92,-2172.72 4140.92,-2172.72 4140.92,-2172.72 4090.01,-2184.18 4038.45,-2195.78"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="4038.1,-2193.89 4033.16,-2196.97 4038.95,-2197.64 4038.1,-2193.89"/>
+<text xml:space="preserve" text-anchor="start" x="4228.17" y="-1696.08" font-family="Pretendard" font-size="13.00" fill="#626d65">확인</text>
+</g>
+
+<g id="ploggo-unified-edge94" class="edge">
+<title>m7_delete&#45;&gt;m0_login</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M4473.44,-1127.71C4472.6,-1167.41 4470.92,-1246.2 4470.92,-1246.2 4470.92,-2100.08 4470.92,-2100.08 4470.92,-2100.08 4470.92,-2100.08 4181.92,-2172.72 4181.92,-2172.72 4181.92,-2172.72 4110.75,-2186.11 4044.35,-2198.61"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="4044.33,-2196.65 4039.28,-2199.56 4045.04,-2200.43 4044.33,-2196.65"/>
+<text xml:space="preserve" text-anchor="start" x="4489.8" y="-1696.08" font-family="Pretendard" font-size="13.00" fill="#626d65">최종 확인</text>
+</g>
+
+<g id="ploggo-unified-edge96" class="edge">
+<title>navigation&#45;&gt;home</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2068.55,-1662.38C2066.68,-1675.82 2064.92,-1688.48 2064.92,-1688.48 2064.92,-1688.48 2064.92,-1714.08 2064.92,-1714.08 2064.92,-1714.08 2092.76,-1729.31 2116.76,-1742.44"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2115.82,-1744.11 2121.57,-1745.06 2117.66,-1740.74 2115.82,-1744.11"/>
+<text xml:space="preserve" text-anchor="start" x="2078.55" y="-1696.08" font-family="Pretendard" font-size="13.00" fill="#626d65">홈</text>
+</g>
+
+<g id="ploggo-unified-edge98" class="edge">
+<title>navigation&#45;&gt;activity</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2004.87,-1618.32C1897.77,-1601.69 1701.92,-1571.28 1701.92,-1571.28 1701.92,-1571.28 1536.39,-1531.98 1448.82,-1511.2"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1449.52,-1509.38 1443.72,-1509.99 1448.63,-1513.13 1449.52,-1509.38"/>
+<text xml:space="preserve" text-anchor="start" x="1719.17" y="-1553.28" font-family="Pretendard" font-size="13.00" fill="#626d65">내 활동</text>
+</g>
+
+<g id="ploggo-unified-edge97" class="edge">
+<title>navigation&#45;&gt;groups</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2072.92,-1596.01C2072.92,-1574.98 2072.92,-1547.95 2072.92,-1527.7"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2074.85,-1527.71 2072.92,-1522.21 2071,-1527.71 2074.85,-1527.71"/>
+<text xml:space="preserve" text-anchor="start" x="2088.17" y="-1553.28" font-family="Pretendard" font-size="13.00" fill="#626d65">그룹</text>
+</g>
+
+<g id="ploggo-unified-edge99" class="edge">
+<title>navigation&#45;&gt;menu</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M2128,-1613.92C2159.55,-1605.35 2192.92,-1596.28 2192.92,-1596.28 2192.92,-1596.28 2509.58,-1531.32 2626.35,-1507.37"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="2626.42,-1509.32 2631.42,-1506.33 2625.64,-1505.55 2626.42,-1509.32"/>
+<text xml:space="preserve" text-anchor="start" x="2446.17" y="-1553.28" font-family="Pretendard" font-size="13.00" fill="#626d65">메뉴</text>
+</g>
+
+<g id="ploggo-unified-node1" class="node">
+<title>m0_start</title>
+<path fill="none" stroke="#89928b" d="M3603,-2478.4C3603,-2478.4 3534.84,-2478.4 3534.84,-2478.4 3528.84,-2478.4 3522.84,-2472.4 3522.84,-2466.4 3522.84,-2466.4 3522.84,-2449.6 3522.84,-2449.6 3522.84,-2443.6 3528.84,-2437.6 3534.84,-2437.6 3534.84,-2437.6 3603,-2437.6 3603,-2437.6 3609,-2437.6 3615,-2443.6 3615,-2449.6 3615,-2449.6 3615,-2466.4 3615,-2466.4 3615,-2472.4 3609,-2478.4 3603,-2478.4"/>
+<text xml:space="preserve" text-anchor="middle" x="3568.92" y="-2453.2" font-family="Pretendard" font-size="16.00" fill="#303833">앱 실행</text>
+</g>
+
+<g id="ploggo-unified-node2" class="node">
+<title>m0_session</title>
+<polygon fill="none" stroke="#89928b" points="3568.92,-2386.6 3420.24,-2353 3568.92,-2319.4 3717.6,-2353 3568.92,-2386.6"/>
+<text xml:space="preserve" text-anchor="middle" x="3568.92" y="-2348.2" font-family="Pretendard" font-size="16.00" fill="#303833">로그인 상태인가요?</text>
+</g>
+
+<g id="ploggo-unified-node3" class="node">
+<title>m0_login</title>
+<polygon fill="none" stroke="#89928b" points="4037.76,-2243.8 3826.08,-2243.8 3826.08,-2197.72 4037.76,-2197.72 4037.76,-2243.8"/>
+<text xml:space="preserve" text-anchor="middle" x="3931.92" y="-2215.96" font-family="Pretendard" font-size="16.00" fill="#303833">이메일·비밀번호 로그인</text>
+</g>
+
+<g id="ploggo-unified-node4" class="node">
+<title>m0_signup</title>
+<polygon fill="none" stroke="#89928b" points="3862.76,-2122.12 3759.08,-2122.12 3759.08,-2076.04 3862.76,-2076.04 3862.76,-2122.12"/>
+<text xml:space="preserve" text-anchor="middle" x="3810.92" y="-2094.28" font-family="Pretendard" font-size="16.00" fill="#303833">회원가입</text>
+</g>
+
+<g id="ploggo-unified-node5" class="node">
+<title>m0_reset</title>
+<polygon fill="none" stroke="#89928b" points="4125.04,-2122.12 3932.8,-2122.12 3932.8,-2076.04 4125.04,-2076.04 4125.04,-2122.12"/>
+<text xml:space="preserve" text-anchor="middle" x="4028.92" y="-2094.28" font-family="Pretendard" font-size="16.00" fill="#303833">비밀번호 재설정 메일</text>
+</g>
+
+<g id="ploggo-unified-node6" class="node">
+<title>m0_profile</title>
+<polygon fill="none" stroke="#89928b" points="3538.92,-2025.04 3403.56,-1991.44 3538.92,-1957.84 3674.28,-1991.44 3538.92,-2025.04"/>
+<text xml:space="preserve" text-anchor="middle" x="3538.92" y="-1986.64" font-family="Pretendard" font-size="16.00" fill="#303833">닉네임이 있나요?</text>
+</g>
+
+<g id="ploggo-unified-node7" class="node">
+<title>m0_nickname</title>
+<polygon fill="none" stroke="#89928b" points="2849.84,-1882.24 2726,-1882.24 2726,-1836.16 2849.84,-1836.16 2849.84,-1882.24"/>
+<text xml:space="preserve" text-anchor="middle" x="2787.92" y="-1854.4" font-family="Pretendard" font-size="16.00" fill="#303833">닉네임 설정</text>
+</g>
+
+<g id="ploggo-unified-node8" class="node">
 <title>home</title>
-<path fill="none" stroke="#8c948e" d="M437.92,-40.8C437.92,-40.8 369.76,-40.8 369.76,-40.8 363.76,-40.8 357.76,-34.8 357.76,-28.8 357.76,-28.8 357.76,-12 357.76,-12 357.76,-6 363.76,0 369.76,0 369.76,0 437.92,0 437.92,0 443.92,0 449.92,-6 449.92,-12 449.92,-12 449.92,-28.8 449.92,-28.8 449.92,-34.8 443.92,-40.8 437.92,-40.8"/>
-<text xml:space="preserve" text-anchor="middle" x="403.84" y="-15.6" font-family="Pretendard" font-size="16.00" fill="#303833">홈 진입</text>
+<polygon fill="none" stroke="#89928b" points="2179,-1785.16 2122.84,-1785.16 2122.84,-1739.08 2179,-1739.08 2179,-1785.16"/>
+<text xml:space="preserve" text-anchor="middle" x="2150.92" y="-1757.32" font-family="Pretendard" font-size="16.00" fill="#303833">홈</text>
 </g>
-</g>
-</svg>
-</div></article>
-<article class="ux-flow-module" id="flow-ploggo-1"><h5>코스 설정 · 플로깅 · 수거 확인</h5><div class="ux-flowchart" style="--flow-natural-width:768px"><svg role="img" aria-labelledby="ploggo-flow-1-title" width="768pt" height="711pt"
- viewBox="0.00 0.00 768.00 711.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="ploggo-1-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 695.16)">
-<title id="ploggo-flow-1-title">코스 설정 · 플로깅 · 수거 확인</title>
-<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-695.16 752,-695.16 752,15.84 -15.84,15.84"/>
-
-<g id="ploggo-1-edge1" class="edge">
-<title>home&#45;&gt;course</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M403.16,-638.38C403.16,-628.29 403.16,-615.77 403.16,-604.56"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="405.09,-604.65 403.16,-599.15 401.24,-604.65 405.09,-604.65"/>
-</g>
-
-<g id="ploggo-1-edge2" class="edge">
-<title>course&#45;&gt;track</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M403.16,-551.13C403.16,-540.85 403.16,-528.53 403.16,-517.54"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="405.09,-517.76 403.16,-512.26 401.24,-517.76 405.09,-517.76"/>
-</g>
-
-<g id="ploggo-1-edge3" class="edge">
-<title>track&#45;&gt;act</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M375.03,-463.98C357.93,-450.35 335.97,-432.85 317.81,-418.37"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="319.36,-417.15 313.86,-415.23 316.96,-420.16 319.36,-417.15"/>
-</g>
-
-<g id="ploggo-1-edge4" class="edge">
-<title>act&#45;&gt;camera</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M278.96,-357.17C276.48,-338.58 273.38,-315.25 270.97,-297.19"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="272.94,-297.34 270.3,-292.14 269.12,-297.85 272.94,-297.34"/>
-<text xml:space="preserve" text-anchor="start" x="291.37" y="-318.16" font-family="Pretendard" font-size="13.00" fill="#626d65">수거</text>
-</g>
-
-<g id="ploggo-1-edge11" class="edge">
-<title>act&#45;&gt;pause</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M244.94,-367.82C218.17,-353.15 187.16,-336.16 187.16,-336.16 187.16,-336.16 149.49,-313.61 117.65,-294.55"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="118.66,-292.92 112.96,-291.74 116.69,-296.22 118.66,-292.92"/>
-<text xml:space="preserve" text-anchor="start" x="206.03" y="-318.16" font-family="Pretendard" font-size="13.00" fill="#626d65">잠시 멈춤</text>
-</g>
-
-<g id="ploggo-1-edge13" class="edge">
-<title>act&#45;&gt;finish</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M311.26,-364.87C338.32,-341.88 375.16,-310.56 375.16,-310.56 375.16,-310.56 390.38,-302.85 407.78,-294.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="408.49,-295.83 412.53,-291.63 406.75,-292.4 408.49,-295.83"/>
-<text xml:space="preserve" text-anchor="start" x="390.41" y="-318.16" font-family="Pretendard" font-size="13.00" fill="#626d65">종료</text>
-</g>
-
-<g id="ploggo-1-edge5" class="edge">
-<title>camera&#45;&gt;check</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M260.84,-244.19C256.05,-227.22 249.34,-203.51 243.73,-183.67"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="245.6,-183.19 242.25,-178.42 241.89,-184.23 245.6,-183.19"/>
-</g>
-
-<g id="ploggo-1-edge7" class="edge">
-<title>check&#45;&gt;edit</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M189.93,-120.6C164.45,-106.63 137.16,-91.68 137.16,-91.68 137.16,-91.68 137.16,-66.08 137.16,-66.08 137.16,-66.08 137.29,-60.48 137.46,-53.37"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="139.39,-53.44 137.59,-47.9 135.54,-53.35 139.39,-53.44"/>
-<text xml:space="preserve" text-anchor="start" x="154.03" y="-73.68" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
-</g>
-
-<g id="ploggo-1-edge6" class="edge">
-<title>check&#45;&gt;add</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M299.25,-125.49C372.51,-104.67 490.89,-71.02 571.03,-48.24"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="571.14,-50.21 575.91,-46.85 570.09,-46.5 571.14,-50.21"/>
-<text xml:space="preserve" text-anchor="start" x="520.89" y="-73.68" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
-</g>
-
-<g id="ploggo-1-edge9" class="edge">
-<title>edit&#45;&gt;camera</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M103.23,-46.38C62.64,-72.35 1.16,-111.68 1.16,-111.68 1.16,-111.68 1.16,-178.88 1.16,-178.88 1.16,-178.88 114.22,-216.13 192.93,-242.06"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="191.88,-243.75 197.71,-243.64 193.09,-240.09 191.88,-243.75"/>
-<text xml:space="preserve" text-anchor="start" x="18.03" y="-140.08" font-family="Pretendard" font-size="13.00" fill="#626d65">재촬영</text>
-</g>
-
-<g id="ploggo-1-edge8" class="edge">
-<title>edit&#45;&gt;check</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M172.41,-46.54C187.62,-56.53 202.16,-66.08 202.16,-66.08 202.16,-66.08 210.55,-87.26 218.61,-107.57"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="216.77,-108.15 220.58,-112.56 220.35,-106.73 216.77,-108.15"/>
-<text xml:space="preserve" text-anchor="start" x="232.56" y="-73.68" font-family="Pretendard" font-size="13.00" fill="#626d65">수정 후 확인</text>
-</g>
-
-<g id="ploggo-1-edge10" class="edge">
-<title>add&#45;&gt;track</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M656.16,-46.37C656.16,-81.15 656.16,-144.28 656.16,-144.28 656.16,-390.76 656.16,-390.76 656.16,-390.76 656.16,-390.76 543.67,-433.28 468.71,-461.62"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="468.22,-459.75 463.75,-463.49 469.58,-463.35 468.22,-459.75"/>
-<text xml:space="preserve" text-anchor="start" x="675.03" y="-262.32" font-family="Pretendard" font-size="13.00" fill="#626d65">계속 활동</text>
-</g>
-
-<g id="ploggo-1-edge12" class="edge">
-<title>pause&#45;&gt;track</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M79.98,-291.04C91.07,-333.98 114.16,-423.36 114.16,-423.36 114.16,-423.36 211.89,-444.68 293.69,-462.52"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="292.93,-464.33 298.72,-463.62 293.75,-460.56 292.93,-464.33"/>
-<text xml:space="preserve" text-anchor="start" x="129.41" y="-384.56" font-family="Pretendard" font-size="13.00" fill="#626d65">재개</text>
-</g>
-
-<g id="ploggo-1-edge14" class="edge">
-<title>finish&#45;&gt;track</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M452.51,-290.89C442.48,-330.62 421.58,-413.43 410.47,-457.44"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="408.65,-456.78 409.17,-462.58 412.38,-457.72 408.65,-456.78"/>
-<text xml:space="preserve" text-anchor="start" x="450.93" y="-384.56" font-family="Pretendard" font-size="13.00" fill="#626d65">취소</text>
-</g>
-
-<g id="ploggo-1-edge15" class="edge">
-<title>finish&#45;&gt;result</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M468.75,-244.19C478.07,-224.53 491.68,-195.81 501.76,-174.55"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="503.43,-175.52 504.05,-169.73 499.95,-173.87 503.43,-175.52"/>
-<text xml:space="preserve" text-anchor="start" x="505.32" y="-206.48" font-family="Pretendard" font-size="13.00" fill="#626d65">확인</text>
-</g>
-
-<g id="ploggo-1-edge16" class="edge">
-<title>result&#45;&gt;save</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M501.04,-121.95C488.04,-101.37 468.76,-70.87 455.18,-49.39"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="456.98,-48.63 452.42,-45.01 453.73,-50.69 456.98,-48.63"/>
-</g>
-
-<g id="ploggo-1-node1" class="node">
-<title>home</title>
-<path fill="none" stroke="#8c948e" d="M453.08,-679.32C453.08,-679.32 353.24,-679.32 353.24,-679.32 347.24,-679.32 341.24,-673.32 341.24,-667.32 341.24,-667.32 341.24,-650.52 341.24,-650.52 341.24,-644.52 347.24,-638.52 353.24,-638.52 353.24,-638.52 453.08,-638.52 453.08,-638.52 459.08,-638.52 465.08,-644.52 465.08,-650.52 465.08,-650.52 465.08,-667.32 465.08,-667.32 465.08,-673.32 459.08,-679.32 453.08,-679.32"/>
-<text xml:space="preserve" text-anchor="middle" x="403.16" y="-654.12" font-family="Pretendard" font-size="16.00" fill="#303833">홈에서 시작</text>
-</g>
-
-<g id="ploggo-1-node2" class="node">
-<title>course</title>
-<polygon fill="none" stroke="#8c948e" points="503.24,-597.52 303.08,-597.52 303.08,-551.44 503.24,-551.44 503.24,-597.52"/>
-<text xml:space="preserve" text-anchor="middle" x="403.16" y="-569.68" font-family="Pretendard" font-size="16.00" fill="#303833">목적지 검색·코스 설정</text>
-</g>
-
-<g id="ploggo-1-node3" class="node">
-<title>track</title>
-<polygon fill="none" stroke="#8c948e" points="515.12,-510.44 291.2,-510.44 291.2,-464.36 515.12,-464.36 515.12,-510.44"/>
-<text xml:space="preserve" text-anchor="middle" x="403.16" y="-482.6" font-family="Pretendard" font-size="16.00" fill="#303833">이동 경로·시간·거리 측정</text>
-</g>
-
-<g id="ploggo-1-node4" class="node">
-<title>act</title>
-<polygon fill="none" stroke="#8c948e" points="283.16,-423.36 177.68,-389.76 283.16,-356.16 388.64,-389.76 283.16,-423.36"/>
-<text xml:space="preserve" text-anchor="middle" x="283.16" y="-384.96" font-family="Pretendard" font-size="16.00" fill="#303833">활동 중 행동</text>
-</g>
-
-<g id="ploggo-1-node5" class="node">
-<title>camera</title>
-<polygon fill="none" stroke="#8c948e" points="359.32,-290.56 175,-290.56 175,-244.48 359.32,-244.48 359.32,-290.56"/>
-<text xml:space="preserve" text-anchor="middle" x="267.16" y="-262.72" font-family="Pretendard" font-size="16.00" fill="#303833">쓰레기 촬영·AI 인식</text>
-</g>
-
-<g id="ploggo-1-node6" class="node">
-<title>check</title>
-<polygon fill="none" stroke="#8c948e" points="233.16,-178.88 78,-145.28 233.16,-111.68 388.32,-145.28 233.16,-178.88"/>
-<text xml:space="preserve" text-anchor="middle" x="233.16" y="-140.48" font-family="Pretendard" font-size="16.00" fill="#303833">종류·개수가 맞나요?</text>
-</g>
-
-<g id="ploggo-1-node7" class="node">
-<title>edit</title>
-<polygon fill="none" stroke="#8c948e" points="228.16,-46.08 48.16,-46.08 48.16,0 228.16,0 228.16,-46.08"/>
-<text xml:space="preserve" text-anchor="middle" x="138.16" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">수정 또는 다시 촬영</text>
-</g>
-
-<g id="ploggo-1-node8" class="node">
-<title>add</title>
-<polygon fill="none" stroke="#8c948e" points="736.08,-46.08 576.24,-46.08 576.24,0 736.08,0 736.08,-46.08"/>
-<text xml:space="preserve" text-anchor="middle" x="656.16" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">수거 목록에 담기</text>
-</g>
-
-<g id="ploggo-1-node9" class="node">
-<title>pause</title>
-<polygon fill="none" stroke="#8c948e" points="148.32,-290.56 0,-290.56 0,-244.48 148.32,-244.48 148.32,-290.56"/>
-<text xml:space="preserve" text-anchor="middle" x="74.16" y="-262.72" font-family="Pretendard" font-size="16.00" fill="#303833">일시 정지·재개</text>
-</g>
-
-<g id="ploggo-1-node10" class="node">
-<title>finish</title>
-<polygon fill="none" stroke="#8c948e" points="530.16,-290.56 386.16,-290.56 386.16,-244.48 530.16,-244.48 530.16,-290.56"/>
-<text xml:space="preserve" text-anchor="middle" x="458.16" y="-262.72" font-family="Pretendard" font-size="16.00" fill="#303833">활동 종료 확인</text>
-</g>
-
-<g id="ploggo-1-node11" class="node">
-<title>result</title>
-<polygon fill="none" stroke="#8c948e" points="615.24,-168.32 415.08,-168.32 415.08,-122.24 615.24,-122.24 615.24,-168.32"/>
-<text xml:space="preserve" text-anchor="middle" x="515.16" y="-140.48" font-family="Pretendard" font-size="16.00" fill="#303833">수거량·활동 결과 정산</text>
-</g>
-
-<g id="ploggo-1-node12" class="node">
-<title>save</title>
-<path fill="none" stroke="#8c948e" d="M537.32,-43.44C537.32,-43.44 341,-43.44 341,-43.44 335,-43.44 329,-37.44 329,-31.44 329,-31.44 329,-14.64 329,-14.64 329,-8.64 335,-2.64 341,-2.64 341,-2.64 537.32,-2.64 537.32,-2.64 543.32,-2.64 549.32,-8.64 549.32,-14.64 549.32,-14.64 549.32,-31.44 549.32,-31.44 549.32,-37.44 543.32,-43.44 537.32,-43.44"/>
-<text xml:space="preserve" text-anchor="middle" x="439.16" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">기록·포인트·경험치 반영</text>
-</g>
-</g>
-</svg>
-</div></article>
-<article class="ux-flow-module" id="flow-ploggo-2"><h5>내 활동 · 통계 · 뱃지 · 환경 영향력</h5><div class="ux-flowchart" style="--flow-natural-width:1003px"><svg role="img" aria-labelledby="ploggo-flow-2-title" width="1003pt" height="443pt"
- viewBox="0.00 0.00 1003.00 443.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="ploggo-2-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 426.92)">
-<title id="ploggo-flow-2-title">내 활동 · 통계 · 뱃지 · 환경 영향력</title>
-<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-426.92 987.56,-426.92 987.56,15.84 -15.84,15.84"/>
-
-<g id="ploggo-2-edge1" class="edge">
-<title>start&#45;&gt;choose</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M128.64,-205.04C139.07,-205.04 150.14,-205.04 161.32,-205.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="161.04,-206.97 166.54,-205.04 161.04,-203.12 161.04,-206.97"/>
-</g>
-
-<g id="ploggo-2-edge2" class="edge">
-<title>choose&#45;&gt;period</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M299.91,-229.77C335.68,-261.93 393.64,-314.04 393.64,-314.04 393.64,-314.04 470.83,-340.97 532.08,-362.34"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="531.21,-364.08 537.04,-364.08 532.48,-360.45 531.21,-364.08"/>
-<text xml:space="preserve" text-anchor="start" x="430.39" y="-352.01" font-family="Pretendard" font-size="13.00" fill="#626d65">통계</text>
-</g>
-
-<g id="ploggo-2-edge3" class="edge">
-<title>choose&#45;&gt;records</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M315.49,-224.59C350.33,-240.39 393.64,-260.04 393.64,-260.04 393.64,-260.04 452.87,-275.4 508.72,-289.89"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="508.04,-291.7 513.85,-291.21 509,-287.97 508.04,-291.7"/>
-<text xml:space="preserve" text-anchor="start" x="430.39" y="-290.21" font-family="Pretendard" font-size="13.00" fill="#626d65">기록</text>
-</g>
-
-<g id="ploggo-2-edge5" class="edge">
-<title>choose&#45;&gt;badges</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M348.87,-213.53C408.71,-220.17 490.75,-229.28 545.87,-235.4"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="545.42,-237.28 551.1,-235.98 545.84,-233.46 545.42,-237.28"/>
-<text xml:space="preserve" text-anchor="start" x="430.39" y="-235.54" font-family="Pretendard" font-size="13.00" fill="#626d65">뱃지</text>
-</g>
-
-<g id="ploggo-2-edge7" class="edge">
-<title>choose&#45;&gt;quests</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M331.95,-190.99C362.62,-183.76 393.64,-176.44 393.64,-176.44 393.64,-176.44 446.48,-174.6 499.41,-172.75"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="499.41,-174.68 504.84,-172.56 499.28,-170.83 499.41,-174.68"/>
-<text xml:space="preserve" text-anchor="start" x="425.52" y="-184.04" font-family="Pretendard" font-size="13.00" fill="#626d65">챌린지</text>
-</g>
-
-<g id="ploggo-2-edge8" class="edge">
-<title>choose&#45;&gt;impact</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M311.76,-184.39C347.16,-165.82 393.64,-141.44 393.64,-141.44 393.64,-141.44 461.2,-126.98 520.05,-114.38"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="520.14,-116.33 525.12,-113.3 519.33,-112.56 520.14,-116.33"/>
-<text xml:space="preserve" text-anchor="start" x="414.14" y="-149.04" font-family="Pretendard" font-size="13.00" fill="#626d65">환경 영향력</text>
-</g>
-
-<g id="ploggo-2-edge9" class="edge">
-<title>choose&#45;&gt;photos</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M299.01,-180.11C334.7,-146.67 393.64,-91.44 393.64,-91.44 393.64,-91.44 475.99,-64.88 538.06,-44.86"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="538.44,-46.76 543.08,-43.24 537.26,-43.1 538.44,-46.76"/>
-<text xml:space="preserve" text-anchor="start" x="425.52" y="-99.04" font-family="Pretendard" font-size="13.00" fill="#626d65">인증샷</text>
-</g>
-
-<g id="ploggo-2-edge4" class="edge">
-<title>records&#45;&gt;record</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M699.06,-315.04C712.55,-315.04 726.62,-315.04 740.56,-315.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="740.53,-316.97 746.03,-315.04 740.53,-313.12 740.53,-316.97"/>
-</g>
-
-<g id="ploggo-2-edge6" class="edge">
-<title>badges&#45;&gt;badge</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M660.96,-242.04C687.63,-242.04 720.91,-242.04 752.52,-242.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="752.37,-243.97 757.87,-242.04 752.37,-240.12 752.37,-243.97"/>
-</g>
-
-<g id="ploggo-2-edge10" class="edge">
-<title>photos&#45;&gt;photo</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M669.13,-23.04C696.64,-23.04 729.77,-23.04 760.58,-23.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="760.26,-24.97 765.76,-23.04 760.26,-21.12 760.26,-24.97"/>
-</g>
-
-<g id="ploggo-2-node1" class="node">
-<title>start</title>
-<path fill="none" stroke="#8c948e" d="M116.16,-225.44C116.16,-225.44 12,-225.44 12,-225.44 6,-225.44 0,-219.44 0,-213.44 0,-213.44 0,-196.64 0,-196.64 0,-190.64 6,-184.64 12,-184.64 12,-184.64 116.16,-184.64 116.16,-184.64 122.16,-184.64 128.16,-190.64 128.16,-196.64 128.16,-196.64 128.16,-213.44 128.16,-213.44 128.16,-219.44 122.16,-225.44 116.16,-225.44"/>
-<text xml:space="preserve" text-anchor="middle" x="64.08" y="-200.24" font-family="Pretendard" font-size="16.00" fill="#303833">내 활동 열기</text>
-</g>
-
-<g id="ploggo-2-node2" class="node">
-<title>choose</title>
-<polygon fill="none" stroke="#8c948e" points="271.4,-238.64 169.16,-205.04 271.4,-171.44 373.64,-205.04 271.4,-238.64"/>
-<text xml:space="preserve" text-anchor="middle" x="271.4" y="-200.24" font-family="Pretendard" font-size="16.00" fill="#303833">확인할 항목</text>
-</g>
-
-<g id="ploggo-2-node3" class="node">
-<title>period</title>
-<polygon fill="none" stroke="#8c948e" points="700.68,-411.08 512.76,-411.08 512.76,-365 700.68,-365 700.68,-411.08"/>
-<text xml:space="preserve" text-anchor="middle" x="606.72" y="-383.24" font-family="Pretendard" font-size="16.00" fill="#303833">주간·월간·누적 통계</text>
-</g>
-
-<g id="ploggo-2-node4" class="node">
-<title>records</title>
-<polygon fill="none" stroke="#8c948e" points="698.88,-338.08 514.56,-338.08 514.56,-292 698.88,-292 698.88,-338.08"/>
-<text xml:space="preserve" text-anchor="middle" x="606.72" y="-310.24" font-family="Pretendard" font-size="16.00" fill="#303833">전체 활동·기간 필터</text>
-</g>
-
-<g id="ploggo-2-node5" class="node">
-<title>record</title>
-<polygon fill="none" stroke="#8c948e" points="971.72,-338.08 747.8,-338.08 747.8,-292 971.72,-292 971.72,-338.08"/>
-<text xml:space="preserve" text-anchor="middle" x="859.76" y="-310.24" font-family="Pretendard" font-size="16.00" fill="#303833">활동 상세·경로·수거 내역</text>
-</g>
-
-<g id="ploggo-2-node6" class="node">
-<title>badges</title>
-<polygon fill="none" stroke="#8c948e" points="660.72,-265.08 552.72,-265.08 552.72,-219 660.72,-219 660.72,-265.08"/>
-<text xml:space="preserve" text-anchor="middle" x="606.72" y="-237.24" font-family="Pretendard" font-size="16.00" fill="#303833">뱃지 목록</text>
-</g>
-
-<g id="ploggo-2-node7" class="node">
-<title>badge</title>
-<polygon fill="none" stroke="#8c948e" points="959.84,-265.08 759.68,-265.08 759.68,-219 959.84,-219 959.84,-265.08"/>
-<text xml:space="preserve" text-anchor="middle" x="859.76" y="-237.24" font-family="Pretendard" font-size="16.00" fill="#303833">획득 여부·진행률 확인</text>
-</g>
-
-<g id="ploggo-2-node8" class="node">
-<title>quests</title>
-<polygon fill="none" stroke="#8c948e" points="706.8,-192.08 506.64,-192.08 506.64,-146 706.8,-146 706.8,-192.08"/>
-<text xml:space="preserve" text-anchor="middle" x="606.72" y="-164.24" font-family="Pretendard" font-size="16.00" fill="#303833">챌린지 목록·달성 현황</text>
-</g>
-
-<g id="ploggo-2-node9" class="node">
-<title>impact</title>
-<polygon fill="none" stroke="#8c948e" points="686.64,-119.08 526.8,-119.08 526.8,-73 686.64,-73 686.64,-119.08"/>
-<text xml:space="preserve" text-anchor="middle" x="606.72" y="-91.24" font-family="Pretendard" font-size="16.00" fill="#303833">환경 영향력 확인</text>
-</g>
-
-<g id="ploggo-2-node10" class="node">
-<title>photos</title>
-<polygon fill="none" stroke="#8c948e" points="668.64,-46.08 544.8,-46.08 544.8,0 668.64,0 668.64,-46.08"/>
-<text xml:space="preserve" text-anchor="middle" x="606.72" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">인증샷 모음</text>
-</g>
-
-<g id="ploggo-2-node11" class="node">
-<title>photo</title>
-<polygon fill="none" stroke="#8c948e" points="951.92,-46.08 767.6,-46.08 767.6,0 951.92,0 951.92,-46.08"/>
-<text xml:space="preserve" text-anchor="middle" x="859.76" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">사진·수거 상세 확인</text>
-</g>
-</g>
-</svg>
-</div></article>
-<article class="ux-flow-module" id="flow-ploggo-3"><h5>그룹 찾기 · 생성 · 가입</h5><div class="ux-flowchart" style="--flow-natural-width:741px"><svg role="img" aria-labelledby="ploggo-flow-3-title" width="741pt" height="864pt"
- viewBox="0.00 0.00 741.00 864.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="ploggo-3-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 848.44)">
-<title id="ploggo-flow-3-title">그룹 찾기 · 생성 · 가입</title>
-<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-848.44 724.68,-848.44 724.68,15.84 -15.84,15.84"/>
-
-<g id="ploggo-3-edge1" class="edge">
-<title>start&#45;&gt;list</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M377.64,-791.66C377.64,-781.57 377.64,-769.05 377.64,-757.84"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="379.57,-757.93 377.64,-752.43 375.72,-757.93 379.57,-757.93"/>
-</g>
-
-<g id="ploggo-3-edge2" class="edge">
-<title>list&#45;&gt;select</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M377.64,-704.58C377.64,-694.52 377.64,-682.32 377.64,-670.77"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="379.57,-670.93 377.64,-665.43 375.72,-670.93 379.57,-670.93"/>
-</g>
-
-<g id="ploggo-3-edge3" class="edge">
-<title>select&#45;&gt;info</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M349.76,-603.91C327.66,-583.94 296.87,-556.1 274.32,-535.71"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="275.73,-534.39 270.36,-532.13 273.15,-537.25 275.73,-534.39"/>
-<text xml:space="preserve" text-anchor="start" x="334.35" y="-558.52" font-family="Pretendard" font-size="13.00" fill="#626d65">가입</text>
-</g>
-
-<g id="ploggo-3-edge11" class="edge">
-<title>select&#45;&gt;create</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M406.92,-604.5C430.88,-584.36 464.68,-555.93 489.2,-535.32"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="490.27,-536.93 493.24,-531.92 487.79,-533.98 490.27,-536.93"/>
-<text xml:space="preserve" text-anchor="start" x="485.55" y="-558.52" font-family="Pretendard" font-size="13.00" fill="#626d65">생성</text>
-</g>
-
-<g id="ploggo-3-edge4" class="edge">
-<title>info&#45;&gt;public</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M231.88,-484.7C225.28,-473.21 217.06,-458.93 209.64,-446.02"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="211.38,-445.18 206.97,-441.38 208.04,-447.1 211.38,-445.18"/>
-</g>
-
-<g id="ploggo-3-edge5" class="edge">
-<title>public&#45;&gt;join</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M219.55,-383.86C235.4,-370.41 251.64,-356.64 251.64,-356.64 251.64,-356.64 279.29,-290.62 295.73,-251.36"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="297.39,-252.37 297.74,-246.56 293.84,-250.89 297.39,-252.37"/>
-<text xml:space="preserve" text-anchor="start" x="275.4" y="-338.64" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
-</g>
-
-<g id="ploggo-3-edge7" class="edge">
-<title>public&#45;&gt;request</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M187.79,-376.83C187.17,-366 186.64,-356.64 186.64,-356.64 186.64,-356.64 185.74,-336.46 184.93,-318.15"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="186.87,-318.29 184.7,-312.88 183.02,-318.46 186.87,-318.29"/>
-<text xml:space="preserve" text-anchor="start" x="203.51" y="-338.64" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
-</g>
-
-<g id="ploggo-3-edge6" class="edge">
-<title>join&#45;&gt;end</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M323.16,-198.42C330.05,-188.43 336.64,-178.88 336.64,-178.88 336.64,-178.88 351.88,-94.58 359.88,-50.38"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="361.77,-50.75 360.85,-44.99 357.98,-50.06 361.77,-50.75"/>
-</g>
-
-<g id="ploggo-3-edge8" class="edge">
-<title>request&#45;&gt;approval</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M180.15,-264.7C176.81,-243.29 171.68,-210.5 167.67,-184.85"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="169.59,-184.64 166.83,-179.5 165.78,-185.23 169.59,-184.64"/>
-</g>
-
-<g id="ploggo-3-edge10" class="edge">
-<title>approval&#45;&gt;wait</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M161.64,-111.42C161.64,-93.13 161.64,-70.57 161.64,-52.95"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="163.57,-53.08 161.64,-47.58 159.72,-53.08 163.57,-53.08"/>
-<text xml:space="preserve" text-anchor="start" x="180.39" y="-73.68" font-family="Pretendard" font-size="13.00" fill="#626d65">대기·거절</text>
-</g>
-
-<g id="ploggo-3-edge9" class="edge">
-<title>approval&#45;&gt;end</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M203.01,-119.83C226.26,-106.09 250.64,-91.68 250.64,-91.68 250.64,-91.68 292.7,-66.72 325.73,-47.13"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="326.44,-48.94 330.19,-44.48 324.48,-45.63 326.44,-48.94"/>
-<text xml:space="preserve" text-anchor="start" x="306.02" y="-73.68" font-family="Pretendard" font-size="13.00" fill="#626d65">승인</text>
-</g>
-
-<g id="ploggo-3-edge12" class="edge">
-<title>create&#45;&gt;allowed</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M522.96,-484.7C524.03,-474.46 525.33,-461.99 526.56,-450.25"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="528.47,-450.48 527.13,-444.81 524.64,-450.08 528.47,-450.48"/>
-</g>
-
-<g id="ploggo-3-edge14" class="edge">
-<title>allowed&#45;&gt;limit</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M531.19,-376.38C531.49,-358.09 531.87,-335.53 532.16,-317.91"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="534.08,-318.07 532.25,-312.54 530.23,-318.01 534.08,-318.07"/>
-<text xml:space="preserve" text-anchor="start" x="548.81" y="-338.64" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
-</g>
-
-<g id="ploggo-3-edge13" class="edge">
-<title>allowed&#45;&gt;end</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M506.63,-380.84C482.12,-351.83 447.64,-311.04 447.64,-311.04 447.64,-311.04 392.7,-121.06 372.22,-50.24"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="374.1,-49.82 370.72,-45.08 370.4,-50.89 374.1,-49.82"/>
-<text xml:space="preserve" text-anchor="start" x="441.71" y="-216.72" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
-</g>
-
-<g id="ploggo-3-node1" class="node">
-<title>start</title>
-<path fill="none" stroke="#8c948e" d="M429.72,-832.6C429.72,-832.6 325.56,-832.6 325.56,-832.6 319.56,-832.6 313.56,-826.6 313.56,-820.6 313.56,-820.6 313.56,-803.8 313.56,-803.8 313.56,-797.8 319.56,-791.8 325.56,-791.8 325.56,-791.8 429.72,-791.8 429.72,-791.8 435.72,-791.8 441.72,-797.8 441.72,-803.8 441.72,-803.8 441.72,-820.6 441.72,-820.6 441.72,-826.6 435.72,-832.6 429.72,-832.6"/>
-<text xml:space="preserve" text-anchor="middle" x="377.64" y="-807.4" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 탭 열기</text>
-</g>
-
-<g id="ploggo-3-node2" class="node">
-<title>list</title>
-<polygon fill="none" stroke="#8c948e" points="491.76,-750.8 263.52,-750.8 263.52,-704.72 491.76,-704.72 491.76,-750.8"/>
-<text xml:space="preserve" text-anchor="middle" x="377.64" y="-722.96" font-family="Pretendard" font-size="16.00" fill="#303833">추천·전체 목록·검색·정렬</text>
-</g>
-
-<g id="ploggo-3-node3" class="node">
-<title>select</title>
-<polygon fill="none" stroke="#8c948e" points="377.64,-663.72 258.84,-630.12 377.64,-596.52 496.44,-630.12 377.64,-663.72"/>
-<text xml:space="preserve" text-anchor="middle" x="377.64" y="-625.32" font-family="Pretendard" font-size="16.00" fill="#303833">가입 또는 생성</text>
-</g>
-
-<g id="ploggo-3-node4" class="node">
-<title>info</title>
-<polygon fill="none" stroke="#8c948e" points="354.8,-530.92 134.48,-530.92 134.48,-484.84 354.8,-484.84 354.8,-530.92"/>
-<text xml:space="preserve" text-anchor="middle" x="244.64" y="-503.08" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 소개·가입 조건 확인</text>
-</g>
-
-<g id="ploggo-3-node5" class="node">
-<title>public</title>
-<polygon fill="none" stroke="#8c948e" points="189.64,-443.84 54.28,-410.24 189.64,-376.64 325,-410.24 189.64,-443.84"/>
-<text xml:space="preserve" text-anchor="middle" x="189.64" y="-405.44" font-family="Pretendard" font-size="16.00" fill="#303833">공개 그룹인가요?</text>
-</g>
-
-<g id="ploggo-3-node6" class="node">
-<title>join</title>
-<polygon fill="none" stroke="#8c948e" points="361.64,-244.96 253.64,-244.96 253.64,-198.88 361.64,-198.88 361.64,-244.96"/>
-<text xml:space="preserve" text-anchor="middle" x="307.64" y="-217.12" font-family="Pretendard" font-size="16.00" fill="#303833">가입 확인</text>
-</g>
-
-<g id="ploggo-3-node7" class="node">
-<title>request</title>
-<polygon fill="none" stroke="#8c948e" points="237.64,-311.04 129.64,-311.04 129.64,-264.96 237.64,-264.96 237.64,-311.04"/>
-<text xml:space="preserve" text-anchor="middle" x="183.64" y="-283.2" font-family="Pretendard" font-size="16.00" fill="#303833">가입 요청</text>
-</g>
 
-<g id="ploggo-3-node8" class="node">
-<title>approval</title>
-<polygon fill="none" stroke="#8c948e" points="161.64,-178.88 0,-145.28 161.64,-111.68 323.28,-145.28 161.64,-178.88"/>
-<text xml:space="preserve" text-anchor="middle" x="161.64" y="-140.48" font-family="Pretendard" font-size="16.00" fill="#303833">운영자가 승인했나요?</text>
+<g id="ploggo-unified-node9" class="node">
+<title>m1_course</title>
+<polygon fill="none" stroke="#89928b" points="700,-1652.92 499.84,-1652.92 499.84,-1606.84 700,-1606.84 700,-1652.92"/>
+<text xml:space="preserve" text-anchor="middle" x="599.92" y="-1625.08" font-family="Pretendard" font-size="16.00" fill="#303833">목적지 검색·코스 설정</text>
 </g>
 
-<g id="ploggo-3-node9" class="node">
-<title>wait</title>
-<polygon fill="none" stroke="#8c948e" points="253.8,-46.08 69.48,-46.08 69.48,0 253.8,0 253.8,-46.08"/>
-<text xml:space="preserve" text-anchor="middle" x="161.64" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">요청 대기·거절 확인</text>
+<g id="ploggo-unified-node10" class="node">
+<title>m1_track</title>
+<polygon fill="none" stroke="#89928b" points="561.88,-1520.68 337.96,-1520.68 337.96,-1474.6 561.88,-1474.6 561.88,-1520.68"/>
+<text xml:space="preserve" text-anchor="middle" x="449.92" y="-1492.84" font-family="Pretendard" font-size="16.00" fill="#303833">이동 경로·시간·거리 측정</text>
 </g>
 
-<g id="ploggo-3-node10" class="node">
-<title>create</title>
-<polygon fill="none" stroke="#8c948e" points="650.6,-530.92 390.68,-530.92 390.68,-484.84 650.6,-484.84 650.6,-530.92"/>
-<text xml:space="preserve" text-anchor="middle" x="520.64" y="-503.08" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 이름·소개·공개 범위 입력</text>
+<g id="ploggo-unified-node11" class="node">
+<title>m1_act</title>
+<polygon fill="none" stroke="#89928b" points="449.92,-1423.6 344.44,-1390 449.92,-1356.4 555.4,-1390 449.92,-1423.6"/>
+<text xml:space="preserve" text-anchor="middle" x="449.92" y="-1385.2" font-family="Pretendard" font-size="16.00" fill="#303833">활동 중 행동</text>
 </g>
 
-<g id="ploggo-3-node11" class="node">
-<title>allowed</title>
-<polygon fill="none" stroke="#8c948e" points="530.64,-443.84 352.44,-410.24 530.64,-376.64 708.84,-410.24 530.64,-443.84"/>
-<text xml:space="preserve" text-anchor="middle" x="530.64" y="-405.44" font-family="Pretendard" font-size="16.00" fill="#303833">생성 조건을 충족하나요?</text>
+<g id="ploggo-unified-node12" class="node">
+<title>m1_camera</title>
+<polygon fill="none" stroke="#89928b" points="542.08,-1270.24 357.76,-1270.24 357.76,-1224.16 542.08,-1224.16 542.08,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="449.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">쓰레기 촬영·AI 인식</text>
 </g>
 
-<g id="ploggo-3-node12" class="node">
-<title>limit</title>
-<polygon fill="none" stroke="#8c948e" points="604.64,-311.04 460.64,-311.04 460.64,-264.96 604.64,-264.96 604.64,-311.04"/>
-<text xml:space="preserve" text-anchor="middle" x="532.64" y="-283.2" font-family="Pretendard" font-size="16.00" fill="#303833">생성 제한 안내</text>
+<g id="ploggo-unified-node13" class="node">
+<title>m1_check</title>
+<polygon fill="none" stroke="#89928b" points="223.92,-1138 68.76,-1104.4 223.92,-1070.8 379.08,-1104.4 223.92,-1138"/>
+<text xml:space="preserve" text-anchor="middle" x="223.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">종류·개수가 맞나요?</text>
 </g>
 
-<g id="ploggo-3-node13" class="node">
-<title>end</title>
-<path fill="none" stroke="#8c948e" d="M416.72,-43.44C416.72,-43.44 312.56,-43.44 312.56,-43.44 306.56,-43.44 300.56,-37.44 300.56,-31.44 300.56,-31.44 300.56,-14.64 300.56,-14.64 300.56,-8.64 306.56,-2.64 312.56,-2.64 312.56,-2.64 416.72,-2.64 416.72,-2.64 422.72,-2.64 428.72,-8.64 428.72,-14.64 428.72,-14.64 428.72,-31.44 428.72,-31.44 428.72,-37.44 422.72,-43.44 416.72,-43.44"/>
-<text xml:space="preserve" text-anchor="middle" x="364.64" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">내 그룹 진입</text>
+<g id="ploggo-unified-node14" class="node">
+<title>m1_edit</title>
+<polygon fill="none" stroke="#89928b" points="450.92,-964.16 270.92,-964.16 270.92,-918.08 450.92,-918.08 450.92,-964.16"/>
+<text xml:space="preserve" text-anchor="middle" x="360.92" y="-936.32" font-family="Pretendard" font-size="16.00" fill="#303833">수정 또는 다시 촬영</text>
 </g>
-</g>
-</svg>
-</div></article>
-<article class="ux-flow-module" id="flow-ploggo-4"><h5>그룹 활동 · 채팅 · 결과·사진 공유</h5><div class="ux-flowchart" style="--flow-natural-width:1134px"><svg role="img" aria-labelledby="ploggo-flow-4-title" width="1134pt" height="226pt"
- viewBox="0.00 0.00 1134.00 226.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="ploggo-4-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 210.48)">
-<title id="ploggo-flow-4-title">그룹 활동 · 채팅 · 결과·사진 공유</title>
-<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-210.48 1117.96,-210.48 1117.96,15.84 -15.84,15.84"/>
-
-<g id="ploggo-4-edge1" class="edge">
-<title>start&#45;&gt;choose</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M128.64,-96.04C139.07,-96.04 150.14,-96.04 161.32,-96.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="161.04,-97.97 166.54,-96.04 161.04,-94.12 161.04,-97.97"/>
-</g>
-
-<g id="ploggo-4-edge2" class="edge">
-<title>choose&#45;&gt;chat</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M329.12,-111.01C360.67,-119.34 393.64,-128.04 393.64,-128.04 393.64,-128.04 428.23,-135.96 467.01,-144.83"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="466.15,-146.61 471.94,-145.96 467.01,-142.85 466.15,-146.61"/>
-<text xml:space="preserve" text-anchor="start" x="408.89" y="-146.64" font-family="Pretendard" font-size="13.00" fill="#626d65">대화</text>
-</g>
-
-<g id="ploggo-4-edge5" class="edge">
-<title>choose&#45;&gt;rank</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M374.94,-96.04C410.63,-96.04 450.33,-96.04 484.75,-96.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="484.69,-97.97 490.19,-96.04 484.69,-94.12 484.69,-97.97"/>
-<text xml:space="preserve" text-anchor="start" x="408.89" y="-103.64" font-family="Pretendard" font-size="13.00" fill="#626d65">랭킹</text>
-</g>
-
-<g id="ploggo-4-edge6" class="edge">
-<title>choose&#45;&gt;photos</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M329.47,-81.17C360.92,-72.97 393.64,-64.44 393.64,-64.44 393.64,-64.44 426.8,-56.78 464.58,-48.05"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="464.93,-49.94 469.85,-46.83 464.06,-46.19 464.93,-49.94"/>
-<text xml:space="preserve" text-anchor="start" x="408.89" y="-72.04" font-family="Pretendard" font-size="13.00" fill="#626d65">사진</text>
-</g>
-
-<g id="ploggo-4-edge3" class="edge">
-<title>chat&#45;&gt;share</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M674.28,-169.04C737.58,-169.04 818.71,-169.04 879.18,-169.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="878.84,-170.97 884.34,-169.04 878.84,-167.12 878.84,-170.97"/>
-<text xml:space="preserve" text-anchor="start" x="730.96" y="-176.64" font-family="Pretendard" font-size="13.00" fill="#626d65">결과 보내기</text>
-</g>
-
-<g id="ploggo-4-edge4" class="edge">
-<title>share&#45;&gt;chat</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M885.68,-152.87C847.53,-145.1 809.96,-137.44 809.96,-137.44 809.96,-137.44 703.96,-137.44 703.96,-137.44 703.96,-137.44 692.86,-140.16 677.17,-143.99"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="676.91,-142.08 672.02,-145.25 677.82,-145.82 676.91,-142.08"/>
-<text xml:space="preserve" text-anchor="start" x="726.08" y="-145.04" font-family="Pretendard" font-size="13.00" fill="#626d65">대화 이어가기</text>
-</g>
-
-<g id="ploggo-4-edge7" class="edge">
-<title>photos&#45;&gt;photoShare</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M684.28,-23.04C727.26,-23.04 777.15,-23.04 822.86,-23.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="822.7,-24.97 828.2,-23.04 822.7,-21.12 822.7,-24.97"/>
-<text xml:space="preserve" text-anchor="start" x="735.83" y="-30.64" font-family="Pretendard" font-size="13.00" fill="#626d65">사진 메뉴</text>
-</g>
-
-<g id="ploggo-4-node1" class="node">
-<title>start</title>
-<path fill="none" stroke="#8c948e" d="M116.16,-116.44C116.16,-116.44 12,-116.44 12,-116.44 6,-116.44 0,-110.44 0,-104.44 0,-104.44 0,-87.64 0,-87.64 0,-81.64 6,-75.64 12,-75.64 12,-75.64 116.16,-75.64 116.16,-75.64 122.16,-75.64 128.16,-81.64 128.16,-87.64 128.16,-87.64 128.16,-104.44 128.16,-104.44 128.16,-110.44 122.16,-116.44 116.16,-116.44"/>
-<text xml:space="preserve" text-anchor="middle" x="64.08" y="-91.24" font-family="Pretendard" font-size="16.00" fill="#303833">내 그룹 열기</text>
-</g>
-
-<g id="ploggo-4-node2" class="node">
-<title>choose</title>
-<polygon fill="none" stroke="#8c948e" points="271.4,-129.64 169.16,-96.04 271.4,-62.44 373.64,-96.04 271.4,-129.64"/>
-<text xml:space="preserve" text-anchor="middle" x="271.4" y="-91.24" font-family="Pretendard" font-size="16.00" fill="#303833">사용할 기능</text>
-</g>
-
-<g id="ploggo-4-node3" class="node">
-<title>chat</title>
-<polygon fill="none" stroke="#8c948e" points="673.88,-192.08 473.72,-192.08 473.72,-146 673.88,-146 673.88,-192.08"/>
-<text xml:space="preserve" text-anchor="middle" x="573.8" y="-164.24" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 채팅·대화 보내기</text>
-</g>
-
-<g id="ploggo-4-node4" class="node">
-<title>share</title>
-<polygon fill="none" stroke="#8c948e" points="1045.96,-192.08 886.12,-192.08 886.12,-146 1045.96,-146 1045.96,-192.08"/>
-<text xml:space="preserve" text-anchor="middle" x="966.04" y="-164.24" font-family="Pretendard" font-size="16.00" fill="#303833">플로깅 결과 공유</text>
-</g>
-
-<g id="ploggo-4-node5" class="node">
-<title>rank</title>
-<polygon fill="none" stroke="#8c948e" points="655.88,-119.08 491.72,-119.08 491.72,-73 655.88,-73 655.88,-119.08"/>
-<text xml:space="preserve" text-anchor="middle" x="573.8" y="-91.24" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 내 활동 순위</text>
-</g>
-
-<g id="ploggo-4-node6" class="node">
-<title>photos</title>
-<polygon fill="none" stroke="#8c948e" points="683.96,-46.08 463.64,-46.08 463.64,0 683.96,0 683.96,-46.08"/>
-<text xml:space="preserve" text-anchor="middle" x="573.8" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 사진 모음·사진 상세</text>
-</g>
-
-<g id="ploggo-4-node7" class="node">
-<title>photoShare</title>
-<polygon fill="none" stroke="#8c948e" points="1102.12,-46.08 829.96,-46.08 829.96,0 1102.12,0 1102.12,-46.08"/>
-<text xml:space="preserve" text-anchor="middle" x="966.04" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">사진 시스템 공유·신고 사유 선택</text>
-</g>
-</g>
-</svg>
-</div></article>
-<article class="ux-flow-module" id="flow-ploggo-5"><h5>그룹 멤버 · 초대 · 운영 관리</h5><div class="ux-flowchart" style="--flow-natural-width:957px"><svg role="img" aria-labelledby="ploggo-flow-5-title" width="957pt" height="532pt"
- viewBox="0.00 0.00 957.00 532.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="ploggo-5-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 515.72)">
-<title id="ploggo-flow-5-title">그룹 멤버 · 초대 · 운영 관리</title>
-<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-515.72 940.92,-515.72 940.92,15.84 -15.84,15.84"/>
-
-<g id="ploggo-5-edge1" class="edge">
-<title>start&#45;&gt;choose</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M542.16,-458.76C542.16,-448.95 542.16,-436.74 542.16,-425.11"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="544.09,-425.21 542.16,-419.71 540.24,-425.21 544.09,-425.21"/>
-</g>
-
-<g id="ploggo-5-edge2" class="edge">
-<title>choose&#45;&gt;members</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M486.67,-368.67C383.86,-341.24 174.16,-285.28 174.16,-285.28 174.16,-285.28 167.86,-282.26 159.09,-278.06"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="160.04,-276.37 154.25,-275.73 158.37,-279.85 160.04,-276.37"/>
-<text xml:space="preserve" text-anchor="start" x="351.38" y="-312.88" font-family="Pretendard" font-size="13.00" fill="#626d65">멤버</text>
-</g>
-
-<g id="ploggo-5-edge3" class="edge">
-<title>choose&#45;&gt;manage</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M508.18,-361.59C473.76,-339.41 420.37,-305 382.82,-280.81"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="384.21,-279.42 378.55,-278.06 382.13,-282.66 384.21,-279.42"/>
-<text xml:space="preserve" text-anchor="start" x="477.72" y="-312.88" font-family="Pretendard" font-size="13.00" fill="#626d65">그룹 관리</text>
-</g>
 
-<g id="ploggo-5-edge8" class="edge">
-<title>choose&#45;&gt;invite</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M556.75,-355.42C568.16,-333.46 583.97,-303.06 595.42,-281.03"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="597.07,-282.03 597.9,-276.26 593.66,-280.25 597.07,-282.03"/>
-<text xml:space="preserve" text-anchor="start" x="597.5" y="-312.88" font-family="Pretendard" font-size="13.00" fill="#626d65">초대</text>
+<g id="ploggo-unified-node15" class="node">
+<title>m1_add</title>
+<polygon fill="none" stroke="#89928b" points="159.84,-964.16 0,-964.16 0,-918.08 159.84,-918.08 159.84,-964.16"/>
+<text xml:space="preserve" text-anchor="middle" x="79.92" y="-936.32" font-family="Pretendard" font-size="16.00" fill="#303833">수거 목록에 담기</text>
 </g>
 
-<g id="ploggo-5-edge9" class="edge">
-<title>choose&#45;&gt;notif</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M584.21,-364.18C634.01,-341.33 717.1,-303.19 772.02,-277.99"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="772.8,-279.74 777,-275.7 771.2,-276.25 772.8,-279.74"/>
-<text xml:space="preserve" text-anchor="start" x="729.06" y="-312.88" font-family="Pretendard" font-size="13.00" fill="#626d65">그룹 알림</text>
+<g id="ploggo-unified-node16" class="node">
+<title>m1_pause</title>
+<polygon fill="none" stroke="#89928b" points="322.08,-1270.24 173.76,-1270.24 173.76,-1224.16 322.08,-1224.16 322.08,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="247.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">일시 정지·재개</text>
 </g>
 
-<g id="ploggo-5-edge4" class="edge">
-<title>manage&#45;&gt;edit</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M295.01,-227.5C255.98,-207.01 199.17,-177.17 158.84,-156"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="159.99,-154.43 154.22,-153.57 158.2,-157.84 159.99,-154.43"/>
-<text xml:space="preserve" text-anchor="start" x="255.25" y="-180.08" font-family="Pretendard" font-size="13.00" fill="#626d65">운영자</text>
+<g id="ploggo-unified-node17" class="node">
+<title>m1_finish</title>
+<polygon fill="none" stroke="#89928b" points="721.92,-1270.24 577.92,-1270.24 577.92,-1224.16 721.92,-1224.16 721.92,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="649.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">활동 종료 확인</text>
 </g>
 
-<g id="ploggo-5-edge5" class="edge">
-<title>manage&#45;&gt;approve</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M339.16,-217.82C339.16,-199.53 339.16,-176.97 339.16,-159.35"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="341.09,-159.48 339.16,-153.98 337.24,-159.48 341.09,-159.48"/>
-<text xml:space="preserve" text-anchor="start" x="361.16" y="-180.08" font-family="Pretendard" font-size="13.00" fill="#626d65">가입 요청 관리</text>
+<g id="ploggo-unified-node18" class="node">
+<title>m1_result</title>
+<polygon fill="none" stroke="#89928b" points="750,-1127.44 549.84,-1127.44 549.84,-1081.36 750,-1081.36 750,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="649.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">수거량·활동 결과 정산</text>
 </g>
 
-<g id="ploggo-5-edge6" class="edge">
-<title>manage&#45;&gt;leave</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M387.93,-228.37C419.27,-214.04 454.16,-198.08 454.16,-198.08 454.16,-198.08 481.47,-176.09 504.94,-157.19"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="506.05,-158.77 509.13,-153.82 503.64,-155.77 506.05,-158.77"/>
-<text xml:space="preserve" text-anchor="start" x="500.6" y="-180.08" font-family="Pretendard" font-size="13.00" fill="#626d65">나가기</text>
+<g id="ploggo-unified-node19" class="node">
+<title>m1_save</title>
+<polygon fill="none" stroke="#89928b" points="894.08,-964.16 673.76,-964.16 673.76,-918.08 894.08,-918.08 894.08,-964.16"/>
+<text xml:space="preserve" text-anchor="middle" x="783.92" y="-936.32" font-family="Pretendard" font-size="16.00" fill="#303833">기록·포인트·경험치 반영</text>
 </g>
 
-<g id="ploggo-5-edge7" class="edge">
-<title>leave&#45;&gt;end</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M538.16,-106C538.16,-89.12 538.16,-65.91 538.16,-48.08"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="540.09,-48.15 538.16,-42.65 536.24,-48.15 540.09,-48.15"/>
-<text xml:space="preserve" text-anchor="start" x="553.41" y="-68.4" font-family="Pretendard" font-size="13.00" fill="#626d65">확인</text>
+<g id="ploggo-unified-node20" class="node">
+<title>activity</title>
+<polygon fill="none" stroke="#89928b" points="1442,-1520.68 1349.84,-1520.68 1349.84,-1474.6 1442,-1474.6 1442,-1520.68"/>
+<text xml:space="preserve" text-anchor="middle" x="1395.92" y="-1492.84" font-family="Pretendard" font-size="16.00" fill="#303833">내 활동</text>
 </g>
 
-<g id="ploggo-5-node1" class="node">
-<title>start</title>
-<path fill="none" stroke="#8c948e" d="M594.24,-499.88C594.24,-499.88 490.08,-499.88 490.08,-499.88 484.08,-499.88 478.08,-493.88 478.08,-487.88 478.08,-487.88 478.08,-471.08 478.08,-471.08 478.08,-465.08 484.08,-459.08 490.08,-459.08 490.08,-459.08 594.24,-459.08 594.24,-459.08 600.24,-459.08 606.24,-465.08 606.24,-471.08 606.24,-471.08 606.24,-487.88 606.24,-487.88 606.24,-493.88 600.24,-499.88 594.24,-499.88"/>
-<text xml:space="preserve" text-anchor="middle" x="542.16" y="-474.68" font-family="Pretendard" font-size="16.00" fill="#303833">내 그룹 열기</text>
+<g id="ploggo-unified-node21" class="node">
+<title>m2_choose</title>
+<polygon fill="none" stroke="#89928b" points="1369.92,-1423.6 1267.68,-1390 1369.92,-1356.4 1472.16,-1390 1369.92,-1423.6"/>
+<text xml:space="preserve" text-anchor="middle" x="1369.92" y="-1385.2" font-family="Pretendard" font-size="16.00" fill="#303833">확인할 항목</text>
 </g>
 
-<g id="ploggo-5-node2" class="node">
-<title>choose</title>
-<polygon fill="none" stroke="#8c948e" points="542.16,-418.08 439.92,-384.48 542.16,-350.88 644.4,-384.48 542.16,-418.08"/>
-<text xml:space="preserve" text-anchor="middle" x="542.16" y="-379.68" font-family="Pretendard" font-size="16.00" fill="#303833">사용할 기능</text>
+<g id="ploggo-unified-node22" class="node">
+<title>m2_period</title>
+<polygon fill="none" stroke="#89928b" points="1647.88,-1270.24 1459.96,-1270.24 1459.96,-1224.16 1647.88,-1224.16 1647.88,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="1553.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">주간·월간·누적 통계</text>
 </g>
 
-<g id="ploggo-5-node3" class="node">
-<title>members</title>
-<polygon fill="none" stroke="#8c948e" points="160.16,-274.72 52.16,-274.72 52.16,-228.64 160.16,-228.64 160.16,-274.72"/>
-<text xml:space="preserve" text-anchor="middle" x="106.16" y="-246.88" font-family="Pretendard" font-size="16.00" fill="#303833">멤버 목록</text>
+<g id="ploggo-unified-node23" class="node">
+<title>m2_records</title>
+<polygon fill="none" stroke="#89928b" points="1280.08,-1270.24 1095.76,-1270.24 1095.76,-1224.16 1280.08,-1224.16 1280.08,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="1187.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">전체 활동·기간 필터</text>
 </g>
 
-<g id="ploggo-5-node4" class="node">
-<title>manage</title>
-<polygon fill="none" stroke="#8c948e" points="339.16,-285.28 187.24,-251.68 339.16,-218.08 491.08,-251.68 339.16,-285.28"/>
-<text xml:space="preserve" text-anchor="middle" x="339.16" y="-246.88" font-family="Pretendard" font-size="16.00" fill="#303833">운영 권한이 있나요?</text>
+<g id="ploggo-unified-node24" class="node">
+<title>m2_record</title>
+<polygon fill="none" stroke="#89928b" points="1266.88,-1127.44 1042.96,-1127.44 1042.96,-1081.36 1266.88,-1081.36 1266.88,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="1154.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">활동 상세·경로·수거 내역</text>
 </g>
 
-<g id="ploggo-5-node5" class="node">
-<title>edit</title>
-<polygon fill="none" stroke="#8c948e" points="220.32,-152.48 0,-152.48 0,-106.4 220.32,-106.4 220.32,-152.48"/>
-<text xml:space="preserve" text-anchor="middle" x="110.16" y="-124.64" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 정보·공개 범위 수정</text>
+<g id="ploggo-unified-node25" class="node">
+<title>m2_badges</title>
+<polygon fill="none" stroke="#89928b" points="1423.92,-1270.24 1315.92,-1270.24 1315.92,-1224.16 1423.92,-1224.16 1423.92,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="1369.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">뱃지 목록</text>
 </g>
 
-<g id="ploggo-5-node6" class="node">
-<title>approve</title>
-<polygon fill="none" stroke="#8c948e" points="431.32,-152.48 247,-152.48 247,-106.4 431.32,-106.4 431.32,-152.48"/>
-<text xml:space="preserve" text-anchor="middle" x="339.16" y="-124.64" font-family="Pretendard" font-size="16.00" fill="#303833">가입 요청 승인·거절</text>
+<g id="ploggo-unified-node26" class="node">
+<title>m2_badge</title>
+<polygon fill="none" stroke="#89928b" points="1503,-1127.44 1302.84,-1127.44 1302.84,-1081.36 1503,-1081.36 1503,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="1402.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">획득 여부·진행률 확인</text>
 </g>
 
-<g id="ploggo-5-node7" class="node">
-<title>leave</title>
-<polygon fill="none" stroke="#8c948e" points="618.08,-152.48 458.24,-152.48 458.24,-106.4 618.08,-106.4 618.08,-152.48"/>
-<text xml:space="preserve" text-anchor="middle" x="538.16" y="-124.64" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 나가기 확인</text>
+<g id="ploggo-unified-node27" class="node">
+<title>m2_quests</title>
+<polygon fill="none" stroke="#89928b" points="1060,-1270.24 859.84,-1270.24 859.84,-1224.16 1060,-1224.16 1060,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="959.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">챌린지 목록·달성 현황</text>
 </g>
 
-<g id="ploggo-5-node8" class="node">
-<title>end</title>
-<path fill="none" stroke="#8c948e" d="M596,-40.8C596,-40.8 480.32,-40.8 480.32,-40.8 474.32,-40.8 468.32,-34.8 468.32,-28.8 468.32,-28.8 468.32,-12 468.32,-12 468.32,-6 474.32,0 480.32,0 480.32,0 596,0 596,0 602,0 608,-6 608,-12 608,-12 608,-28.8 608,-28.8 608,-34.8 602,-40.8 596,-40.8"/>
-<text xml:space="preserve" text-anchor="middle" x="538.16" y="-15.6" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 목록으로</text>
+<g id="ploggo-unified-node28" class="node">
+<title>m2_impact</title>
+<polygon fill="none" stroke="#89928b" points="2370.84,-1652.92 2211,-1652.92 2211,-1606.84 2370.84,-1606.84 2370.84,-1652.92"/>
+<text xml:space="preserve" text-anchor="middle" x="2290.92" y="-1625.08" font-family="Pretendard" font-size="16.00" fill="#303833">환경 영향력 확인</text>
 </g>
 
-<g id="ploggo-5-node9" class="node">
-<title>invite</title>
-<polygon fill="none" stroke="#8c948e" points="702.32,-274.72 518,-274.72 518,-228.64 702.32,-228.64 702.32,-274.72"/>
-<text xml:space="preserve" text-anchor="middle" x="610.16" y="-246.88" font-family="Pretendard" font-size="16.00" fill="#303833">멤버 초대·링크 복사</text>
+<g id="ploggo-unified-node29" class="node">
+<title>m2_photos</title>
+<polygon fill="none" stroke="#89928b" points="3563.84,-1270.24 3440,-1270.24 3440,-1224.16 3563.84,-1224.16 3563.84,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="3501.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">인증샷 모음</text>
 </g>
 
-<g id="ploggo-5-node10" class="node">
-<title>notif</title>
-<polygon fill="none" stroke="#8c948e" points="925.08,-274.72 729.24,-274.72 729.24,-228.64 925.08,-228.64 925.08,-274.72"/>
-<text xml:space="preserve" text-anchor="middle" x="827.16" y="-246.88" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 알림 종류별 설정</text>
+<g id="ploggo-unified-node30" class="node">
+<title>m2_photo</title>
+<polygon fill="none" stroke="#89928b" points="3622.08,-1127.44 3437.76,-1127.44 3437.76,-1081.36 3622.08,-1081.36 3622.08,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="3529.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">사진·수거 상세 확인</text>
 </g>
-</g>
-</svg>
-</div></article>
-<article class="ux-flow-module" id="flow-ploggo-6"><h5>포인트 샵 · 쿠폰 · 적립 내역</h5><div class="ux-flowchart" style="--flow-natural-width:632px"><svg role="img" aria-labelledby="ploggo-flow-6-title" width="632pt" height="1082pt"
- viewBox="0.00 0.00 632.00 1082.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="ploggo-6-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 1066.52)">
-<title id="ploggo-flow-6-title">포인트 샵 · 쿠폰 · 적립 내역</title>
-<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-1066.52 616.16,-1066.52 616.16,15.84 -15.84,15.84"/>
-
-<g id="ploggo-6-edge1" class="edge">
-<title>start&#45;&gt;list</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M406.44,-1009.4C392.32,-992.6 371.94,-968.36 356.26,-949.71"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="357.85,-948.62 352.84,-945.65 354.91,-951.1 357.85,-948.62"/>
-</g>
-
-<g id="ploggo-6-edge10" class="edge">
-<title>start&#45;&gt;history</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M434.98,-1009.42C453.26,-978.69 488.47,-919.51 509.38,-884.36"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="511.01,-885.39 512.17,-879.68 507.7,-883.42 511.01,-885.39"/>
-<text xml:space="preserve" text-anchor="start" x="482.05" y="-971.88" font-family="Pretendard" font-size="13.00" fill="#626d65">포인트 내역</text>
-</g>
-
-<g id="ploggo-6-edge2" class="edge">
-<title>list&#45;&gt;item</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M318.55,-897.86C304.13,-875.79 282.06,-841.99 266.48,-818.13"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="268.23,-817.29 263.61,-813.74 265.01,-819.4 268.23,-817.29"/>
-</g>
-
-<g id="ploggo-6-edge3" class="edge">
-<title>item&#45;&gt;balance</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M241.66,-765.75C236.72,-748.78 229.82,-725.07 224.04,-705.23"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="225.9,-704.72 222.51,-699.97 222.2,-705.79 225.9,-704.72"/>
-<text xml:space="preserve" text-anchor="start" x="254.72" y="-728.04" font-family="Pretendard" font-size="13.00" fill="#626d65">교환 선택</text>
-</g>
 
-<g id="ploggo-6-edge4" class="edge">
-<title>balance&#45;&gt;short</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M250.37,-640.62C284.06,-617.79 333.49,-584.29 367.59,-561.18"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="368.33,-563.01 371.8,-558.33 366.17,-559.82 368.33,-563.01"/>
-<text xml:space="preserve" text-anchor="start" x="343.82" y="-595.24" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
+<g id="ploggo-unified-node31" class="node">
+<title>groups</title>
+<polygon fill="none" stroke="#89928b" points="2119,-1520.68 2026.84,-1520.68 2026.84,-1474.6 2119,-1474.6 2119,-1520.68"/>
+<text xml:space="preserve" text-anchor="middle" x="2072.92" y="-1492.84" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 탭</text>
 </g>
 
-<g id="ploggo-6-edge6" class="edge">
-<title>balance&#45;&gt;confirm</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M206.38,-634.18C202.42,-615.65 197.38,-592.14 193.21,-572.66"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="195.1,-572.27 192.06,-567.29 191.33,-573.07 195.1,-572.27"/>
-<text xml:space="preserve" text-anchor="start" x="215.29" y="-595.24" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
+<g id="ploggo-unified-node32" class="node">
+<title>m3_list</title>
+<polygon fill="none" stroke="#89928b" points="2187.04,-1413.04 1958.8,-1413.04 1958.8,-1366.96 2187.04,-1366.96 2187.04,-1413.04"/>
+<text xml:space="preserve" text-anchor="middle" x="2072.92" y="-1385.2" font-family="Pretendard" font-size="16.00" fill="#303833">추천·전체 목록·검색·정렬</text>
 </g>
 
-<g id="ploggo-6-edge5" class="edge">
-<title>short&#45;&gt;list</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M403.73,-557.35C398.82,-602.49 388.16,-700.44 388.16,-700.44 388.16,-700.44 355.3,-831.76 340.38,-891.39"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="338.53,-890.83 339.07,-896.63 342.27,-891.77 338.53,-890.83"/>
-<text xml:space="preserve" text-anchor="start" x="404.84" y="-728.04" font-family="Pretendard" font-size="13.00" fill="#626d65">상품 다시 선택</text>
+<g id="ploggo-unified-node33" class="node">
+<title>m3_select</title>
+<polygon fill="none" stroke="#89928b" points="2072.92,-1280.8 1954.12,-1247.2 2072.92,-1213.6 2191.72,-1247.2 2072.92,-1280.8"/>
+<text xml:space="preserve" text-anchor="middle" x="2072.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">가입 또는 생성</text>
 </g>
 
-<g id="ploggo-6-edge7" class="edge">
-<title>confirm&#45;&gt;list</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M151.8,-557.32C108.43,-586.3 38.16,-633.24 38.16,-633.24 38.16,-633.24 38.16,-700.44 38.16,-700.44 38.16,-700.44 142.16,-812.12 142.16,-812.12 142.16,-812.12 231.4,-862.64 287.89,-894.61"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="286.66,-896.13 292.4,-897.17 288.56,-892.78 286.66,-896.13"/>
-<text xml:space="preserve" text-anchor="start" x="95.86" y="-728.04" font-family="Pretendard" font-size="13.00" fill="#626d65">취소</text>
+<g id="ploggo-unified-node34" class="node">
+<title>m3_info</title>
+<polygon fill="none" stroke="#89928b" points="2261.08,-1127.44 2040.76,-1127.44 2040.76,-1081.36 2261.08,-1081.36 2261.08,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="2150.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 소개·가입 조건 확인</text>
 </g>
 
-<g id="ploggo-6-edge8" class="edge">
-<title>confirm&#45;&gt;coupon</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M185.16,-500.18C185.16,-481.89 185.16,-459.33 185.16,-441.71"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="187.09,-441.84 185.16,-436.34 183.24,-441.84 187.09,-441.84"/>
-<text xml:space="preserve" text-anchor="start" x="200.41" y="-462.44" font-family="Pretendard" font-size="13.00" fill="#626d65">확인</text>
+<g id="ploggo-unified-node35" class="node">
+<title>m3_public</title>
+<polygon fill="none" stroke="#89928b" points="2196.92,-974.72 2061.56,-941.12 2196.92,-907.52 2332.28,-941.12 2196.92,-974.72"/>
+<text xml:space="preserve" text-anchor="middle" x="2196.92" y="-936.32" font-family="Pretendard" font-size="16.00" fill="#303833">공개 그룹인가요?</text>
 </g>
 
-<g id="ploggo-6-edge9" class="edge">
-<title>coupon&#45;&gt;use</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M185.16,-388.45C185.16,-378.17 185.16,-365.85 185.16,-354.86"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="187.09,-355.08 185.16,-349.58 183.24,-355.08 187.09,-355.08"/>
+<g id="ploggo-unified-node36" class="node">
+<title>m3_join</title>
+<polygon fill="none" stroke="#89928b" points="2035.92,-739.72 1927.92,-739.72 1927.92,-693.64 2035.92,-693.64 2035.92,-739.72"/>
+<text xml:space="preserve" text-anchor="middle" x="1981.92" y="-711.88" font-family="Pretendard" font-size="16.00" fill="#303833">가입 확인</text>
 </g>
 
-<g id="ploggo-6-edge12" class="edge">
-<title>use&#45;&gt;couponMenu</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M185.16,-301.54C185.16,-291.48 185.16,-279.28 185.16,-267.73"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="187.09,-267.89 185.16,-262.39 183.24,-267.89 187.09,-267.89"/>
+<g id="ploggo-unified-node37" class="node">
+<title>m3_request</title>
+<polygon fill="none" stroke="#89928b" points="2250.92,-821.36 2142.92,-821.36 2142.92,-775.28 2250.92,-775.28 2250.92,-821.36"/>
+<text xml:space="preserve" text-anchor="middle" x="2196.92" y="-793.52" font-family="Pretendard" font-size="16.00" fill="#303833">가입 요청</text>
 </g>
 
-<g id="ploggo-6-edge11" class="edge">
-<title>history&#45;&gt;end</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M529.5,-831.89C534.71,-797.21 544.16,-734.24 544.16,-734.24 544.16,-734.24 544.16,-734.24 544.16,-103.84 544.16,-103.84 517.16,-81.8 517.16,-81.8 517.16,-81.8 474.95,-61.24 439.79,-44.11"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="440.77,-42.45 434.99,-41.77 439.09,-45.91 440.77,-42.45"/>
+<g id="ploggo-unified-node38" class="node">
+<title>m3_approval</title>
+<polygon fill="none" stroke="#89928b" points="2173.92,-668.64 2012.28,-635.04 2173.92,-601.44 2335.56,-635.04 2173.92,-668.64"/>
+<text xml:space="preserve" text-anchor="middle" x="2173.92" y="-630.24" font-family="Pretendard" font-size="16.00" fill="#303833">운영자가 승인했나요?</text>
 </g>
 
-<g id="ploggo-6-edge13" class="edge">
-<title>couponMenu&#45;&gt;markUsed</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M226.25,-202.32C261.54,-181.93 312.31,-152.58 348.57,-131.62"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="349.28,-133.43 353.08,-129.01 347.36,-130.09 349.28,-133.43"/>
-<text xml:space="preserve" text-anchor="start" x="338.82" y="-155.48" font-family="Pretendard" font-size="13.00" fill="#626d65">사용 여부</text>
+<g id="ploggo-unified-node39" class="node">
+<title>m3_wait</title>
+<polygon fill="none" stroke="#89928b" points="2266.08,-525.84 2081.76,-525.84 2081.76,-479.76 2266.08,-479.76 2266.08,-525.84"/>
+<text xml:space="preserve" text-anchor="middle" x="2173.92" y="-498" font-family="Pretendard" font-size="16.00" fill="#303833">요청 대기·거절 확인</text>
 </g>
 
-<g id="ploggo-6-edge14" class="edge">
-<title>couponMenu&#45;&gt;export</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M171.07,-196.36C162.07,-177.36 150.46,-152.88 141.59,-134.16"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="143.37,-133.43 139.27,-129.28 139.89,-135.08 143.37,-133.43"/>
-<text xml:space="preserve" text-anchor="start" x="178.82" y="-155.48" font-family="Pretendard" font-size="13.00" fill="#626d65">보관·전달</text>
+<g id="ploggo-unified-node40" class="node">
+<title>m3_create</title>
+<polygon fill="none" stroke="#89928b" points="1986.88,-1127.44 1726.96,-1127.44 1726.96,-1081.36 1986.88,-1081.36 1986.88,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="1856.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 이름·소개·공개 범위 입력</text>
 </g>
 
-<g id="ploggo-6-edge15" class="edge">
-<title>markUsed&#45;&gt;end</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M393.16,-81.31C393.16,-70.99 393.16,-58.68 393.16,-47.91"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="395.09,-47.96 393.16,-42.46 391.24,-47.96 395.09,-47.96"/>
+<g id="ploggo-unified-node41" class="node">
+<title>m3_allowed</title>
+<polygon fill="none" stroke="#89928b" points="1846.92,-974.72 1668.72,-941.12 1846.92,-907.52 2025.12,-941.12 1846.92,-974.72"/>
+<text xml:space="preserve" text-anchor="middle" x="1846.92" y="-936.32" font-family="Pretendard" font-size="16.00" fill="#303833">생성 조건을 충족하나요?</text>
 </g>
 
-<g id="ploggo-6-edge16" class="edge">
-<title>export&#45;&gt;end</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M200.57,-81.31C242.03,-68.42 293.44,-52.42 332.72,-40.2"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="332.93,-42.15 337.61,-38.68 331.79,-38.48 332.93,-42.15"/>
+<g id="ploggo-unified-node42" class="node">
+<title>m3_limit</title>
+<polygon fill="none" stroke="#89928b" points="1958.92,-821.36 1814.92,-821.36 1814.92,-775.28 1958.92,-775.28 1958.92,-821.36"/>
+<text xml:space="preserve" text-anchor="middle" x="1886.92" y="-793.52" font-family="Pretendard" font-size="16.00" fill="#303833">생성 제한 안내</text>
 </g>
 
-<g id="ploggo-6-node1" class="node">
-<title>start</title>
-<path fill="none" stroke="#8c948e" d="M483.16,-1050.68C483.16,-1050.68 363.16,-1050.68 363.16,-1050.68 357.16,-1050.68 351.16,-1044.68 351.16,-1038.68 351.16,-1038.68 351.16,-1021.88 351.16,-1021.88 351.16,-1015.88 357.16,-1009.88 363.16,-1009.88 363.16,-1009.88 483.16,-1009.88 483.16,-1009.88 489.16,-1009.88 495.16,-1015.88 495.16,-1021.88 495.16,-1021.88 495.16,-1038.68 495.16,-1038.68 495.16,-1044.68 489.16,-1050.68 483.16,-1050.68"/>
-<text xml:space="preserve" text-anchor="middle" x="423.16" y="-1025.48" font-family="Pretendard" font-size="16.00" fill="#303833">포인트 샵 열기</text>
+<g id="ploggo-unified-node43" class="node">
+<title>group</title>
+<polygon fill="none" stroke="#89928b" points="1949,-525.84 1856.84,-525.84 1856.84,-479.76 1949,-479.76 1949,-525.84"/>
+<text xml:space="preserve" text-anchor="middle" x="1902.92" y="-498" font-family="Pretendard" font-size="16.00" fill="#303833">내 그룹</text>
 </g>
 
-<g id="ploggo-6-node2" class="node">
-<title>list</title>
-<polygon fill="none" stroke="#8c948e" points="423.16,-944.28 243.16,-944.28 243.16,-898.2 423.16,-898.2 423.16,-944.28"/>
-<text xml:space="preserve" text-anchor="middle" x="333.16" y="-916.44" font-family="Pretendard" font-size="16.00" fill="#303833">카테고리·상품 목록</text>
+<g id="ploggo-unified-node44" class="node">
+<title>groupAction</title>
+<polygon fill="none" stroke="#89928b" points="1902.92,-428.76 1784.12,-395.16 1902.92,-361.56 2021.72,-395.16 1902.92,-428.76"/>
+<text xml:space="preserve" text-anchor="middle" x="1902.92" y="-390.36" font-family="Pretendard" font-size="16.00" fill="#303833">그룹에서 할 일</text>
 </g>
 
-<g id="ploggo-6-node3" class="node">
-<title>item</title>
-<polygon fill="none" stroke="#8c948e" points="340.32,-812.12 156,-812.12 156,-766.04 340.32,-766.04 340.32,-812.12"/>
-<text xml:space="preserve" text-anchor="middle" x="248.16" y="-784.28" font-family="Pretendard" font-size="16.00" fill="#303833">상품 상세·가격 확인</text>
+<g id="ploggo-unified-node45" class="node">
+<title>m4_chat</title>
+<polygon fill="none" stroke="#89928b" points="2794,-275.4 2593.84,-275.4 2593.84,-229.32 2794,-229.32 2794,-275.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2693.92" y="-247.56" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 채팅·대화 보내기</text>
 </g>
 
-<g id="ploggo-6-node4" class="node">
-<title>balance</title>
-<polygon fill="none" stroke="#8c948e" points="213.16,-700.44 51.52,-666.84 213.16,-633.24 374.8,-666.84 213.16,-700.44"/>
-<text xml:space="preserve" text-anchor="middle" x="213.16" y="-662.04" font-family="Pretendard" font-size="16.00" fill="#303833">포인트가 충분한가요?</text>
+<g id="ploggo-unified-node46" class="node">
+<title>m4_share</title>
+<polygon fill="none" stroke="#89928b" points="2785.84,-143.16 2626,-143.16 2626,-97.08 2785.84,-97.08 2785.84,-143.16"/>
+<text xml:space="preserve" text-anchor="middle" x="2705.92" y="-115.32" font-family="Pretendard" font-size="16.00" fill="#303833">플로깅 결과 공유</text>
 </g>
 
-<g id="ploggo-6-node5" class="node">
-<title>short</title>
-<polygon fill="none" stroke="#8c948e" points="486.08,-557.08 326.24,-557.08 326.24,-511 486.08,-511 486.08,-557.08"/>
-<text xml:space="preserve" text-anchor="middle" x="406.16" y="-529.24" font-family="Pretendard" font-size="16.00" fill="#303833">포인트 부족 안내</text>
+<g id="ploggo-unified-node47" class="node">
+<title>m4_rank</title>
+<polygon fill="none" stroke="#89928b" points="1985,-275.4 1820.84,-275.4 1820.84,-229.32 1985,-229.32 1985,-275.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1902.92" y="-247.56" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 내 활동 순위</text>
 </g>
 
-<g id="ploggo-6-node6" class="node">
-<title>confirm</title>
-<polygon fill="none" stroke="#8c948e" points="185.16,-567.64 79.68,-534.04 185.16,-500.44 290.64,-534.04 185.16,-567.64"/>
-<text xml:space="preserve" text-anchor="middle" x="185.16" y="-529.24" font-family="Pretendard" font-size="16.00" fill="#303833">교환할까요?</text>
+<g id="ploggo-unified-node48" class="node">
+<title>m4_photos</title>
+<polygon fill="none" stroke="#89928b" points="1333.08,-275.4 1112.76,-275.4 1112.76,-229.32 1333.08,-229.32 1333.08,-275.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1222.92" y="-247.56" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 사진 모음·사진 상세</text>
 </g>
 
-<g id="ploggo-6-node7" class="node">
-<title>coupon</title>
-<polygon fill="none" stroke="#8c948e" points="267.24,-434.84 103.08,-434.84 103.08,-388.76 267.24,-388.76 267.24,-434.84"/>
-<text xml:space="preserve" text-anchor="middle" x="185.16" y="-407" font-family="Pretendard" font-size="16.00" fill="#303833">교환 완료·쿠폰함</text>
+<g id="ploggo-unified-node49" class="node">
+<title>m4_photoShare</title>
+<polygon fill="none" stroke="#89928b" points="1359,-143.16 1086.84,-143.16 1086.84,-97.08 1359,-97.08 1359,-143.16"/>
+<text xml:space="preserve" text-anchor="middle" x="1222.92" y="-115.32" font-family="Pretendard" font-size="16.00" fill="#303833">사진 시스템 공유·신고 사유 선택</text>
 </g>
 
-<g id="ploggo-6-node8" class="node">
-<title>use</title>
-<polygon fill="none" stroke="#8c948e" points="277.32,-347.76 93,-347.76 93,-301.68 277.32,-301.68 277.32,-347.76"/>
-<text xml:space="preserve" text-anchor="middle" x="185.16" y="-319.92" font-family="Pretendard" font-size="16.00" fill="#303833">쿠폰 상세·사용 정보</text>
+<g id="ploggo-unified-node50" class="node">
+<title>m5_members</title>
+<polygon fill="none" stroke="#89928b" points="2128.92,-275.4 2020.92,-275.4 2020.92,-229.32 2128.92,-229.32 2128.92,-275.4"/>
+<text xml:space="preserve" text-anchor="middle" x="2074.92" y="-247.56" font-family="Pretendard" font-size="16.00" fill="#303833">멤버 목록</text>
 </g>
 
-<g id="ploggo-6-node9" class="node">
-<title>history</title>
-<polygon fill="none" stroke="#8c948e" points="600.32,-878.2 452,-878.2 452,-832.12 600.32,-832.12 600.32,-878.2"/>
-<text xml:space="preserve" text-anchor="middle" x="526.16" y="-850.36" font-family="Pretendard" font-size="16.00" fill="#303833">적립·사용 내역</text>
+<g id="ploggo-unified-node51" class="node">
+<title>m5_manage</title>
+<polygon fill="none" stroke="#89928b" points="2316.92,-285.96 2165,-252.36 2316.92,-218.76 2468.84,-252.36 2316.92,-285.96"/>
+<text xml:space="preserve" text-anchor="middle" x="2316.92" y="-247.56" font-family="Pretendard" font-size="16.00" fill="#303833">운영 권한이 있나요?</text>
 </g>
 
-<g id="ploggo-6-node10" class="node">
-<title>end</title>
-<path fill="none" stroke="#8c948e" d="M435.16,-40.8C435.16,-40.8 351.16,-40.8 351.16,-40.8 345.16,-40.8 339.16,-34.8 339.16,-28.8 339.16,-28.8 339.16,-12 339.16,-12 339.16,-6 345.16,0 351.16,0 351.16,0 435.16,0 435.16,0 441.16,0 447.16,-6 447.16,-12 447.16,-12 447.16,-28.8 447.16,-28.8 447.16,-34.8 441.16,-40.8 435.16,-40.8"/>
-<text xml:space="preserve" text-anchor="middle" x="393.16" y="-15.6" font-family="Pretendard" font-size="16.00" fill="#303833">조회 완료</text>
+<g id="ploggo-unified-node52" class="node">
+<title>m5_edit</title>
+<polygon fill="none" stroke="#89928b" points="2174.08,-143.16 1953.76,-143.16 1953.76,-97.08 2174.08,-97.08 2174.08,-143.16"/>
+<text xml:space="preserve" text-anchor="middle" x="2063.92" y="-115.32" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 정보·공개 범위 수정</text>
 </g>
 
-<g id="ploggo-6-node11" class="node">
-<title>couponMenu</title>
-<polygon fill="none" stroke="#8c948e" points="185.16,-260.68 33.24,-227.08 185.16,-193.48 337.08,-227.08 185.16,-260.68"/>
-<text xml:space="preserve" text-anchor="middle" x="185.16" y="-222.28" font-family="Pretendard" font-size="16.00" fill="#303833">쿠폰 사용·보관 방법</text>
+<g id="ploggo-unified-node53" class="node">
+<title>m5_approve</title>
+<polygon fill="none" stroke="#89928b" points="2394.08,-143.16 2209.76,-143.16 2209.76,-97.08 2394.08,-97.08 2394.08,-143.16"/>
+<text xml:space="preserve" text-anchor="middle" x="2301.92" y="-115.32" font-family="Pretendard" font-size="16.00" fill="#303833">가입 요청 승인·거절</text>
 </g>
 
-<g id="ploggo-6-node12" class="node">
-<title>markUsed</title>
-<polygon fill="none" stroke="#8c948e" points="503.32,-127.88 283,-127.88 283,-81.8 503.32,-81.8 503.32,-127.88"/>
-<text xml:space="preserve" text-anchor="middle" x="393.16" y="-100.04" font-family="Pretendard" font-size="16.00" fill="#303833">사용 완료·사용 취소 처리</text>
-</g>
-
-<g id="ploggo-6-node13" class="node">
-<title>export</title>
-<polygon fill="none" stroke="#8c948e" points="256.32,-127.88 0,-127.88 0,-81.8 256.32,-81.8 256.32,-127.88"/>
-<text xml:space="preserve" text-anchor="middle" x="128.16" y="-100.04" font-family="Pretendard" font-size="16.00" fill="#303833">바코드·상품 이미지 저장·공유</text>
-</g>
+<g id="ploggo-unified-node54" class="node">
+<title>m5_leave</title>
+<polygon fill="none" stroke="#89928b" points="2589.84,-143.16 2430,-143.16 2430,-97.08 2589.84,-97.08 2589.84,-143.16"/>
+<text xml:space="preserve" text-anchor="middle" x="2509.92" y="-115.32" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 나가기 확인</text>
 </g>
-</svg>
-</div></article>
-<article class="ux-flow-module" id="flow-ploggo-7"><h5>뉴스 · 알림 · 프로필 · 설정</h5><div class="ux-flowchart" style="--flow-natural-width:1309px"><svg role="img" aria-labelledby="ploggo-flow-7-title" width="1309pt" height="567pt"
- viewBox="0.00 0.00 1309.00 567.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="ploggo-7-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 550.92)">
-<title id="ploggo-flow-7-title">뉴스 · 알림 · 프로필 · 설정</title>
-<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-550.92 1293.2,-550.92 1293.2,15.84 -15.84,15.84"/>
 
-<g id="ploggo-7-edge1" class="edge">
-<title>start&#45;&gt;menu</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M108.35,-293.04C118.54,-293.04 129.55,-293.04 140.78,-293.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="140.54,-294.97 146.04,-293.04 140.54,-291.12 140.54,-294.97"/>
+<g id="ploggo-unified-node55" class="node">
+<title>m5_invite</title>
+<polygon fill="none" stroke="#89928b" points="1553.08,-275.4 1368.76,-275.4 1368.76,-229.32 1553.08,-229.32 1553.08,-275.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1460.92" y="-247.56" font-family="Pretendard" font-size="16.00" fill="#303833">멤버 초대·링크 복사</text>
 </g>
 
-<g id="ploggo-7-edge2" class="edge">
-<title>menu&#45;&gt;news</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M275.33,-318.94C310.51,-358.4 373.48,-429.04 373.48,-429.04 373.48,-429.04 476.48,-476.04 476.48,-476.04 476.48,-476.04 490.33,-480.61 508.17,-486.49"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="507.23,-488.21 513.06,-488.1 508.44,-484.55 507.23,-488.21"/>
-<text xml:space="preserve" text-anchor="start" x="405.23" y="-473.49" font-family="Pretendard" font-size="13.00" fill="#626d65">뉴스</text>
+<g id="ploggo-unified-node56" class="node">
+<title>m5_notif</title>
+<polygon fill="none" stroke="#89928b" points="1784.84,-275.4 1589,-275.4 1589,-229.32 1784.84,-229.32 1784.84,-275.4"/>
+<text xml:space="preserve" text-anchor="middle" x="1686.92" y="-247.56" font-family="Pretendard" font-size="16.00" fill="#303833">그룹 알림 종류별 설정</text>
 </g>
 
-<g id="ploggo-7-edge4" class="edge">
-<title>menu&#45;&gt;notifications</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M286.66,-315.47C322.5,-338.82 373.48,-372.04 373.48,-372.04 373.48,-372.04 447.59,-395.44 508.21,-414.59"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="507.28,-416.31 513.1,-416.13 508.44,-412.64 507.28,-416.31"/>
-<text xml:space="preserve" text-anchor="start" x="405.23" y="-405.17" font-family="Pretendard" font-size="13.00" fill="#626d65">알림</text>
+<g id="ploggo-unified-node57" class="node">
+<title>shop</title>
+<polygon fill="none" stroke="#89928b" points="3403.92,-1270.24 3295.92,-1270.24 3295.92,-1224.16 3403.92,-1224.16 3403.92,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="3349.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">포인트 샵</text>
 </g>
 
-<g id="ploggo-7-edge5" class="edge">
-<title>menu&#45;&gt;profile</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M308.96,-308.01C340.51,-316.34 373.48,-325.04 373.48,-325.04 373.48,-325.04 439.22,-337.75 497.52,-349.01"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="497.12,-350.89 502.88,-350.05 497.85,-347.11 497.12,-350.89"/>
-<text xml:space="preserve" text-anchor="start" x="400.36" y="-348.26" font-family="Pretendard" font-size="13.00" fill="#626d65">프로필</text>
+<g id="ploggo-unified-node58" class="node">
+<title>m6_list</title>
+<polygon fill="none" stroke="#89928b" points="3327.92,-1127.44 3147.92,-1127.44 3147.92,-1081.36 3327.92,-1081.36 3327.92,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="3237.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">카테고리·상품 목록</text>
 </g>
 
-<g id="ploggo-7-edge6" class="edge">
-<title>menu&#45;&gt;settings</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M354.99,-293.04C397.22,-293.04 445.89,-293.04 487.62,-293.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="487.39,-294.97 492.89,-293.04 487.39,-291.12 487.39,-294.97"/>
-<text xml:space="preserve" text-anchor="start" x="405.23" y="-300.64" font-family="Pretendard" font-size="13.00" fill="#626d65">설정</text>
+<g id="ploggo-unified-node59" class="node">
+<title>m6_item</title>
+<polygon fill="none" stroke="#89928b" points="3074.08,-964.16 2889.76,-964.16 2889.76,-918.08 3074.08,-918.08 3074.08,-964.16"/>
+<text xml:space="preserve" text-anchor="middle" x="2981.92" y="-936.32" font-family="Pretendard" font-size="16.00" fill="#303833">상품 상세·가격 확인</text>
 </g>
 
-<g id="ploggo-7-edge7" class="edge">
-<title>menu&#45;&gt;help</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M309.31,-278.17C340.76,-269.97 373.48,-261.44 373.48,-261.44 373.48,-261.44 459.05,-244.74 521.5,-232.56"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="521.86,-234.45 526.89,-231.5 521.12,-230.67 521.86,-234.45"/>
-<text xml:space="preserve" text-anchor="start" x="400.36" y="-269.04" font-family="Pretendard" font-size="13.00" fill="#626d65">도움말</text>
+<g id="ploggo-unified-node60" class="node">
+<title>m6_balance</title>
+<polygon fill="none" stroke="#89928b" points="2946.92,-831.92 2785.28,-798.32 2946.92,-764.72 3108.56,-798.32 2946.92,-831.92"/>
+<text xml:space="preserve" text-anchor="middle" x="2946.92" y="-793.52" font-family="Pretendard" font-size="16.00" fill="#303833">포인트가 충분한가요?</text>
 </g>
 
-<g id="ploggo-7-edge9" class="edge">
-<title>menu&#45;&gt;legal</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M286.66,-270.73C322.5,-247.49 373.48,-214.44 373.48,-214.44 373.48,-214.44 445.18,-191.66 505.22,-172.59"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="505.78,-174.43 510.44,-170.93 504.61,-170.76 505.78,-174.43"/>
-<text xml:space="preserve" text-anchor="start" x="392.23" y="-222.04" font-family="Pretendard" font-size="13.00" fill="#626d65">정책·출처</text>
+<g id="ploggo-unified-node61" class="node">
+<title>m6_short</title>
+<polygon fill="none" stroke="#89928b" points="3401.84,-658.08 3242,-658.08 3242,-612 3401.84,-612 3401.84,-658.08"/>
+<text xml:space="preserve" text-anchor="middle" x="3321.92" y="-630.24" font-family="Pretendard" font-size="16.00" fill="#303833">포인트 부족 안내</text>
 </g>
 
-<g id="ploggo-7-edge10" class="edge">
-<title>menu&#45;&gt;account</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M275.33,-267.22C310.51,-227.87 373.48,-157.44 373.48,-157.44 373.48,-157.44 476.48,-110.04 476.48,-110.04 476.48,-110.04 508.49,-96.26 537.85,-83.62"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="538.52,-85.42 542.81,-81.48 537,-81.89 538.52,-85.42"/>
-<text xml:space="preserve" text-anchor="start" x="405.23" y="-165.04" font-family="Pretendard" font-size="13.00" fill="#626d65">계정</text>
+<g id="ploggo-unified-node62" class="node">
+<title>m6_confirm</title>
+<polygon fill="none" stroke="#89928b" points="2988.92,-668.64 2883.44,-635.04 2988.92,-601.44 3094.4,-635.04 2988.92,-668.64"/>
+<text xml:space="preserve" text-anchor="middle" x="2988.92" y="-630.24" font-family="Pretendard" font-size="16.00" fill="#303833">교환할까요?</text>
 </g>
 
-<g id="ploggo-7-edge3" class="edge">
-<title>news&#45;&gt;article</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M659.13,-512.04C703.51,-512.04 761.15,-512.04 809.77,-512.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="809.71,-513.97 815.21,-512.04 809.71,-510.12 809.71,-513.97"/>
+<g id="ploggo-unified-node63" class="node">
+<title>m6_coupon</title>
+<polygon fill="none" stroke="#89928b" points="3071,-525.84 2906.84,-525.84 2906.84,-479.76 3071,-479.76 3071,-525.84"/>
+<text xml:space="preserve" text-anchor="middle" x="2988.92" y="-498" font-family="Pretendard" font-size="16.00" fill="#303833">교환 완료·쿠폰함</text>
 </g>
 
-<g id="ploggo-7-edge8" class="edge">
-<title>help&#45;&gt;inquiry</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M644.91,-220.04C703.47,-220.04 793.87,-220.04 851.97,-220.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="851.68,-221.97 857.18,-220.04 851.68,-218.12 851.68,-221.97"/>
-<text xml:space="preserve" text-anchor="start" x="747.05" y="-227.64" font-family="Pretendard" font-size="13.00" fill="#626d65">문의</text>
+<g id="ploggo-unified-node64" class="node">
+<title>m6_use</title>
+<polygon fill="none" stroke="#89928b" points="3081.08,-418.2 2896.76,-418.2 2896.76,-372.12 3081.08,-372.12 3081.08,-418.2"/>
+<text xml:space="preserve" text-anchor="middle" x="2988.92" y="-390.36" font-family="Pretendard" font-size="16.00" fill="#303833">쿠폰 상세·사용 정보</text>
 </g>
 
-<g id="ploggo-7-edge11" class="edge">
-<title>account&#45;&gt;logout</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M657.54,-70.24C709.09,-75.55 779.16,-82.77 832.07,-88.22"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="831.74,-90.12 837.41,-88.77 832.13,-86.29 831.74,-90.12"/>
-<text xml:space="preserve" text-anchor="start" x="737.3" y="-92.02" font-family="Pretendard" font-size="13.00" fill="#626d65">로그아웃</text>
+<g id="ploggo-unified-node65" class="node">
+<title>m6_history</title>
+<polygon fill="none" stroke="#89928b" points="3518.08,-1045.8 3369.76,-1045.8 3369.76,-999.72 3518.08,-999.72 3518.08,-1045.8"/>
+<text xml:space="preserve" text-anchor="middle" x="3443.92" y="-1017.96" font-family="Pretendard" font-size="16.00" fill="#303833">적립·사용 내역</text>
 </g>
 
-<g id="ploggo-7-edge12" class="edge">
-<title>account&#45;&gt;delete</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M652.98,-54.14C685.01,-49.77 716.8,-45.44 716.8,-45.44 716.8,-45.44 762.98,-40.03 809.95,-34.52"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="809.99,-36.46 815.23,-33.91 809.54,-32.63 809.99,-36.46"/>
-<text xml:space="preserve" text-anchor="start" x="735.67" y="-53.04" font-family="Pretendard" font-size="13.00" fill="#626d65">회원 탈퇴</text>
+<g id="ploggo-unified-node66" class="node">
+<title>m6_end</title>
+<polygon fill="none" stroke="#89928b" points="3351.92,-46.08 3243.92,-46.08 3243.92,0 3351.92,0 3351.92,-46.08"/>
+<text xml:space="preserve" text-anchor="middle" x="3297.92" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">조회 완료</text>
 </g>
 
-<g id="ploggo-7-edge13" class="edge">
-<title>logout&#45;&gt;end</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M979.01,-87.18C1019.65,-81.96 1071.34,-75.33 1114.32,-69.81"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1114.3,-71.75 1119.51,-69.14 1113.81,-67.94 1114.3,-71.75"/>
-<text xml:space="preserve" text-anchor="start" x="1051.37" y="-88.45" font-family="Pretendard" font-size="13.00" fill="#626d65">확인</text>
+<g id="ploggo-unified-node67" class="node">
+<title>m6_couponMenu</title>
+<polygon fill="none" stroke="#89928b" points="2988.92,-285.96 2837,-252.36 2988.92,-218.76 3140.84,-252.36 2988.92,-285.96"/>
+<text xml:space="preserve" text-anchor="middle" x="2988.92" y="-247.56" font-family="Pretendard" font-size="16.00" fill="#303833">쿠폰 사용·보관 방법</text>
 </g>
 
-<g id="ploggo-7-edge14" class="edge">
-<title>delete&#45;&gt;end</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1001.34,-28.01C1050.49,-30.69 1101.12,-33.44 1101.12,-33.44 1101.12,-33.44 1106.27,-34.8 1114.21,-36.89"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1113.65,-38.73 1119.46,-38.27 1114.63,-35.01 1113.65,-38.73"/>
-<text xml:space="preserve" text-anchor="start" x="1039.99" y="-41.04" font-family="Pretendard" font-size="13.00" fill="#626d65">최종 확인</text>
+<g id="ploggo-unified-node68" class="node">
+<title>m6_markUsed</title>
+<polygon fill="none" stroke="#89928b" points="3408.08,-143.16 3187.76,-143.16 3187.76,-97.08 3408.08,-97.08 3408.08,-143.16"/>
+<text xml:space="preserve" text-anchor="middle" x="3297.92" y="-115.32" font-family="Pretendard" font-size="16.00" fill="#303833">사용 완료·사용 취소 처리</text>
 </g>
 
-<g id="ploggo-7-node1" class="node">
-<title>start</title>
-<path fill="none" stroke="#8c948e" d="M96,-313.44C96,-313.44 12,-313.44 12,-313.44 6,-313.44 0,-307.44 0,-301.44 0,-301.44 0,-284.64 0,-284.64 0,-278.64 6,-272.64 12,-272.64 12,-272.64 96,-272.64 96,-272.64 102,-272.64 108,-278.64 108,-284.64 108,-284.64 108,-301.44 108,-301.44 108,-307.44 102,-313.44 96,-313.44"/>
-<text xml:space="preserve" text-anchor="middle" x="54" y="-288.24" font-family="Pretendard" font-size="16.00" fill="#303833">메뉴 열기</text>
+<g id="ploggo-unified-node69" class="node">
+<title>m6_export</title>
+<polygon fill="none" stroke="#89928b" points="3078.08,-143.16 2821.76,-143.16 2821.76,-97.08 3078.08,-97.08 3078.08,-143.16"/>
+<text xml:space="preserve" text-anchor="middle" x="2949.92" y="-115.32" font-family="Pretendard" font-size="16.00" fill="#303833">바코드·상품 이미지 저장·공유</text>
 </g>
 
-<g id="ploggo-7-node2" class="node">
+<g id="ploggo-unified-node70" class="node">
 <title>menu</title>
-<polygon fill="none" stroke="#8c948e" points="251.24,-326.64 149,-293.04 251.24,-259.44 353.48,-293.04 251.24,-326.64"/>
-<text xml:space="preserve" text-anchor="middle" x="251.24" y="-288.24" font-family="Pretendard" font-size="16.00" fill="#303833">사용할 항목</text>
+<polygon fill="none" stroke="#89928b" points="2704.92,-1520.68 2632.92,-1520.68 2632.92,-1474.6 2704.92,-1474.6 2704.92,-1520.68"/>
+<text xml:space="preserve" text-anchor="middle" x="2668.92" y="-1492.84" font-family="Pretendard" font-size="16.00" fill="#303833">메뉴</text>
 </g>
 
-<g id="ploggo-7-node3" class="node">
-<title>news</title>
-<polygon fill="none" stroke="#8c948e" points="658.64,-535.08 514.64,-535.08 514.64,-489 658.64,-489 658.64,-535.08"/>
-<text xml:space="preserve" text-anchor="middle" x="586.64" y="-507.24" font-family="Pretendard" font-size="16.00" fill="#303833">환경 뉴스 목록</text>
+<g id="ploggo-unified-node71" class="node">
+<title>m7_menu</title>
+<polygon fill="none" stroke="#89928b" points="3417.92,-1423.6 3315.68,-1390 3417.92,-1356.4 3520.16,-1390 3417.92,-1423.6"/>
+<text xml:space="preserve" text-anchor="middle" x="3417.92" y="-1385.2" font-family="Pretendard" font-size="16.00" fill="#303833">사용할 항목</text>
 </g>
 
-<g id="ploggo-7-node4" class="node">
-<title>article</title>
-<polygon fill="none" stroke="#8c948e" points="1001.12,-535.08 816.8,-535.08 816.8,-489 1001.12,-489 1001.12,-535.08"/>
-<text xml:space="preserve" text-anchor="middle" x="908.96" y="-507.24" font-family="Pretendard" font-size="16.00" fill="#303833">뉴스 요약·원문 보기</text>
+<g id="ploggo-unified-node72" class="node">
+<title>m7_news</title>
+<polygon fill="none" stroke="#89928b" points="4411.92,-1270.24 4267.92,-1270.24 4267.92,-1224.16 4411.92,-1224.16 4411.92,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="4339.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">환경 뉴스 목록</text>
 </g>
 
-<g id="ploggo-7-node5" class="node">
-<title>notifications</title>
-<polygon fill="none" stroke="#8c948e" points="658.64,-462.08 514.64,-462.08 514.64,-416 658.64,-416 658.64,-462.08"/>
-<text xml:space="preserve" text-anchor="middle" x="586.64" y="-434.24" font-family="Pretendard" font-size="16.00" fill="#303833">알림 목록 확인</text>
+<g id="ploggo-unified-node73" class="node">
+<title>m7_article</title>
+<polygon fill="none" stroke="#89928b" points="4346.08,-1127.44 4161.76,-1127.44 4161.76,-1081.36 4346.08,-1081.36 4346.08,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="4253.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">뉴스 요약·원문 보기</text>
 </g>
 
-<g id="ploggo-7-node6" class="node">
-<title>profile</title>
-<polygon fill="none" stroke="#8c948e" points="668.72,-389.08 504.56,-389.08 504.56,-343 668.72,-343 668.72,-389.08"/>
-<text xml:space="preserve" text-anchor="middle" x="586.64" y="-361.24" font-family="Pretendard" font-size="16.00" fill="#303833">프로필 확인·수정</text>
+<g id="ploggo-unified-node74" class="node">
+<title>m7_notifications</title>
+<polygon fill="none" stroke="#89928b" points="3743.92,-1270.24 3599.92,-1270.24 3599.92,-1224.16 3743.92,-1224.16 3743.92,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="3671.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">알림 목록 확인</text>
 </g>
 
-<g id="ploggo-7-node7" class="node">
-<title>settings</title>
-<polygon fill="none" stroke="#8c948e" points="678.8,-316.08 494.48,-316.08 494.48,-270 678.8,-270 678.8,-316.08"/>
-<text xml:space="preserve" text-anchor="middle" x="586.64" y="-288.24" font-family="Pretendard" font-size="16.00" fill="#303833">위치 권한·설정 확인</text>
+<g id="ploggo-unified-node75" class="node">
+<title>m7_profile</title>
+<polygon fill="none" stroke="#89928b" points="3944,-1270.24 3779.84,-1270.24 3779.84,-1224.16 3944,-1224.16 3944,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="3861.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">프로필 확인·수정</text>
 </g>
 
-<g id="ploggo-7-node8" class="node">
-<title>help</title>
-<polygon fill="none" stroke="#8c948e" points="644.6,-243.08 528.68,-243.08 528.68,-197 644.6,-197 644.6,-243.08"/>
-<text xml:space="preserve" text-anchor="middle" x="586.64" y="-215.24" font-family="Pretendard" font-size="16.00" fill="#303833">FAQ 펼치기</text>
+<g id="ploggo-unified-node76" class="node">
+<title>m7_settings</title>
+<polygon fill="none" stroke="#89928b" points="3004.08,-1270.24 2819.76,-1270.24 2819.76,-1224.16 3004.08,-1224.16 3004.08,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="2911.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">위치 권한·설정 확인</text>
 </g>
 
-<g id="ploggo-7-node9" class="node">
-<title>inquiry</title>
-<polygon fill="none" stroke="#8c948e" points="959,-243.08 858.92,-243.08 858.92,-197 959,-197 959,-243.08"/>
-<text xml:space="preserve" text-anchor="middle" x="908.96" y="-215.24" font-family="Pretendard" font-size="16.00" fill="#303833">1:1 문의</text>
+<g id="ploggo-unified-node77" class="node">
+<title>m7_help</title>
+<polygon fill="none" stroke="#89928b" points="2709.88,-1270.24 2593.96,-1270.24 2593.96,-1224.16 2709.88,-1224.16 2709.88,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="2651.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">FAQ 펼치기</text>
 </g>
 
-<g id="ploggo-7-node10" class="node">
-<title>legal</title>
-<polygon fill="none" stroke="#8c948e" points="696.8,-170.08 476.48,-170.08 476.48,-124 696.8,-124 696.8,-170.08"/>
-<text xml:space="preserve" text-anchor="middle" x="586.64" y="-142.24" font-family="Pretendard" font-size="16.00" fill="#303833">약관·정책·오픈소스 출처</text>
+<g id="ploggo-unified-node78" class="node">
+<title>m7_inquiry</title>
+<polygon fill="none" stroke="#89928b" points="2701.96,-1127.44 2601.88,-1127.44 2601.88,-1081.36 2701.96,-1081.36 2701.96,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="2651.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">1:1 문의</text>
 </g>
 
-<g id="ploggo-7-node11" class="node">
-<title>account</title>
-<polygon fill="none" stroke="#8c948e" points="586.64,-96.64 497.72,-63.04 586.64,-29.44 675.56,-63.04 586.64,-96.64"/>
-<text xml:space="preserve" text-anchor="middle" x="586.64" y="-58.24" font-family="Pretendard" font-size="16.00" fill="#303833">계정 작업</text>
+<g id="ploggo-unified-node79" class="node">
+<title>m7_legal</title>
+<polygon fill="none" stroke="#89928b" points="3260.08,-1270.24 3039.76,-1270.24 3039.76,-1224.16 3260.08,-1224.16 3260.08,-1270.24"/>
+<text xml:space="preserve" text-anchor="middle" x="3149.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">약관·정책·오픈소스 출처</text>
 </g>
 
-<g id="ploggo-7-node12" class="node">
-<title>logout</title>
-<polygon fill="none" stroke="#8c948e" points="978.8,-119.08 839.12,-119.08 839.12,-73 978.8,-73 978.8,-119.08"/>
-<text xml:space="preserve" text-anchor="middle" x="908.96" y="-91.24" font-family="Pretendard" font-size="16.00" fill="#303833">로그아웃 확인</text>
+<g id="ploggo-unified-node80" class="node">
+<title>m7_account</title>
+<polygon fill="none" stroke="#89928b" points="4068.92,-1280.8 3980,-1247.2 4068.92,-1213.6 4157.84,-1247.2 4068.92,-1280.8"/>
+<text xml:space="preserve" text-anchor="middle" x="4068.92" y="-1242.4" font-family="Pretendard" font-size="16.00" fill="#303833">계정 작업</text>
 </g>
 
-<g id="ploggo-7-node13" class="node">
-<title>delete</title>
-<polygon fill="none" stroke="#8c948e" points="1001.12,-46.08 816.8,-46.08 816.8,0 1001.12,0 1001.12,-46.08"/>
-<text xml:space="preserve" text-anchor="middle" x="908.96" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">탈퇴 안내·최종 확인</text>
+<g id="ploggo-unified-node81" class="node">
+<title>m7_logout</title>
+<polygon fill="none" stroke="#89928b" points="4092.76,-1127.44 3953.08,-1127.44 3953.08,-1081.36 4092.76,-1081.36 4092.76,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="4022.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">로그아웃 확인</text>
 </g>
 
-<g id="ploggo-7-node14" class="node">
-<title>end</title>
-<path fill="none" stroke="#8c948e" d="M1265.36,-79.44C1265.36,-79.44 1133.12,-79.44 1133.12,-79.44 1127.12,-79.44 1121.12,-73.44 1121.12,-67.44 1121.12,-67.44 1121.12,-50.64 1121.12,-50.64 1121.12,-44.64 1127.12,-38.64 1133.12,-38.64 1133.12,-38.64 1265.36,-38.64 1265.36,-38.64 1271.36,-38.64 1277.36,-44.64 1277.36,-50.64 1277.36,-50.64 1277.36,-67.44 1277.36,-67.44 1277.36,-73.44 1271.36,-79.44 1265.36,-79.44"/>
-<text xml:space="preserve" text-anchor="middle" x="1199.24" y="-54.24" font-family="Pretendard" font-size="16.00" fill="#303833">로그인 화면으로</text>
+<g id="ploggo-unified-node82" class="node">
+<title>m7_delete</title>
+<polygon fill="none" stroke="#89928b" points="4566.08,-1127.44 4381.76,-1127.44 4381.76,-1081.36 4566.08,-1081.36 4566.08,-1127.44"/>
+<text xml:space="preserve" text-anchor="middle" x="4473.92" y="-1099.6" font-family="Pretendard" font-size="16.00" fill="#303833">탈퇴 안내·최종 확인</text>
+</g>
+
+<g id="ploggo-unified-node83" class="node">
+<title>navigation</title>
+<polygon fill="none" stroke="#89928b" points="2072.92,-1663.48 1970.68,-1629.88 2072.92,-1596.28 2175.16,-1629.88 2072.92,-1663.48"/>
+<text xml:space="preserve" text-anchor="middle" x="2072.92" y="-1625.08" font-family="Pretendard" font-size="16.00" fill="#303833">이동할 메뉴</text>
 </g>
 </g>
 </svg>
-</div></article></div></div>
+</div></div></div>
 <div class="ux-annotations"><div class="ux-block-head"><div><h4>화면별 구성 기준</h4></div><button class="ux-guide-toggle" type="button" aria-pressed="false">정렬 가이드 켜기</button></div><div class="ux-annotation-grid">
 <article class="ux-annotated"><h5>수거 확인</h5><div class="ux-annotated__body"><div class="ux-screen"><button class="screen-definition__open" type="button" data-screen-preview="screen-definitions/ploggo/evidence-confirm.png" data-screen-title="수거 확인" aria-label="수거 확인 크게 보기"><img src="screen-definitions/ploggo/evidence-confirm.png" alt="Ploggo 수거 확인" width="390" height="844" loading="lazy"></button><div class="ux-screen__guides" aria-hidden="true"></div>
 <span class="ux-pin" style="left:88.0%;top:65.0%" aria-hidden="true">A</span>

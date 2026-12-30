@@ -102,3 +102,18 @@
 .ux-evidence .ux-flow-index{display:flex;flex-wrap:wrap;gap:10px 24px;padding:0 0 24px}
 .ux-evidence .ux-flow-index a{font-family:inherit;font-size:14px;font-weight:500;color:inherit;text-decoration:underline;text-underline-offset:5px}
 .ux-evidence .ux-flow-module{scroll-margin-top:90px}
+
+/* One connected diagram per app */
+.ux-evidence .ux-chart-board{background:#fff;border:1px solid #e5e9e5;border-radius:0}
+.ux-evidence .ux-chart-tools{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #e8ebe8;background:#fff}
+.ux-evidence .ux-chart-tools button{font-family:inherit;font-size:13px;font-weight:500;line-height:1.4;color:#3e4741;background:#fff;border:1px solid #dce1dc;border-radius:3px;padding:7px 11px;cursor:pointer}
+.ux-evidence .ux-chart-tools output{font:400 12px/1.4 sans-serif;color:#6a746d;min-width:38px;text-align:center}
+.ux-evidence .ux-unified-chart{height:auto;overflow-x:auto;overflow-y:hidden;background:#fff;cursor:default;touch-action:auto;position:relative}
+
+.ux-evidence .ux-unified-chart svg{display:block;width:var(--chart-width);height:var(--chart-height);min-width:0;max-width:none;margin:0 auto;}
+.ux-evidence .ux-unified-chart svg text{font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.ux-evidence .ux-unified-chart:focus-visible{outline:2px solid var(--ux-accent);outline-offset:3px}
+
+/* Show the complete diagram inline; no fixed-height viewer or drag interaction. */
+.ux-evidence .ux-unified-chart{height:auto;overflow-x:auto;overflow-y:hidden;overscroll-behavior:auto;cursor:default;touch-action:auto;position:relative}
+.ux-evidence .ux-unified-chart svg{width:var(--chart-width,100%);height:auto;max-width:none;min-width:0;margin:0 auto}
