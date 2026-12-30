@@ -124,3 +124,11 @@
 .ux-evidence .ux-chart-fit{position:static;flex:none;font-family:inherit;font-size:12px;font-weight:500;line-height:1.4;color:#505b53;background:rgba(255,255,255,.94);border:1px solid #e0e5e0;border-radius:3px;padding:6px 9px;cursor:pointer}
 
 .ux-evidence .ux-connected-flow>.ux-block-head{align-items:center;margin-bottom:20px}.ux-evidence .ux-connected-flow>.ux-block-head h4{margin:0}
+
+.ux-chart-dialog{position:fixed;inset:3vh 2vw;width:96vw;height:94vh;max-width:none;max-height:none;margin:0;padding:0;background:#fff;color:#303833;border:1px solid #dce2dc;border-radius:0}
+.ux-chart-dialog[open]{display:flex;flex-direction:column}
+.ux-chart-dialog::backdrop{background:rgba(20,27,22,.62)}
+.ux-chart-dialog__head{display:flex;align-items:center;justify-content:space-between;flex:none;gap:20px;padding:12px 18px;border-bottom:1px solid #e7ebe7}
+.ux-chart-dialog__head h3{font-family:Pretendard,sans-serif;font-size:17px;font-weight:600;line-height:1.5;letter-spacing:-.02em;margin:0}
+.ux-chart-dialog__head button{font:inherit;font-size:13px;color:inherit;background:#fff;border:1px solid #e0e5e0;padding:6px 10px;cursor:pointer}
+.ux-chart-dialog .ux-unified-chart{flex:1;min-height:0;height:auto;overflow:auto;overscroll-behavior:contain;background:#fff;cursor:zoom-in}

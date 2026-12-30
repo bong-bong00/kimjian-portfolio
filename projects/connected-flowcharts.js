@@ -1,33 +1,23 @@
 (() => {
-  for (const board of document.querySelectorAll('[data-connected-chart]')) {
-    const stage = board.querySelector('.ux-unified-chart');
+  function enableZoom(stage, initialScale = 1, popup = false) {
     const svg = stage.querySelector('svg');
-    let scale = 1;
+    let scale = initialScale;
+    stage.style.setProperty('--chart-width', `${scale * 100}%`);
     const zoom = (next, point) => {
-      next = Math.min(6, Math.max(.5, next));
+      next = Math.min(initialScale * 6, Math.max(initialScale, next));
       if (Math.abs(next - scale) < .001) return;
       const before = svg.getBoundingClientRect();
-      const anchor = point || {
-        x: Math.max(before.left, 0) + Math.min(stage.clientWidth, before.width) / 2,
-        y: Math.max(before.top, 80) + Math.max(0, Math.min(before.bottom, window.innerHeight) - Math.max(before.top, 80)) / 2,
-      };
+      const anchor = point || { x: before.left + before.width / 2, y: before.top };
       const x = Math.max(0, Math.min(1, (anchor.x - before.left) / before.width));
       const y = Math.max(0, Math.min(1, (anchor.y - before.top) / before.height));
       scale = next;
       stage.style.setProperty('--chart-width', `${scale * 100}%`);
       const after = svg.getBoundingClientRect();
       stage.scrollLeft += after.left + x * after.width - anchor.x;
-      window.scrollBy({ top: after.top + y * after.height - anchor.y, left: 0, behavior: 'instant' });
+      const deltaY = after.top + y * after.height - anchor.y;
+      if (popup) stage.scrollTop += deltaY;
+      else window.scrollBy({ top: deltaY, left: 0, behavior: 'instant' });
     };
-    board.closest('.ux-connected-flow').addEventListener('click', event => {
-      const control = event.target.closest('[data-chart-action]');
-      if (!control) return;
-      if (control.dataset.chartAction === 'fit') {
-        const rect = stage.getBoundingClientRect();
-        zoom(1, { x: rect.left + stage.clientWidth / 2, y: rect.top });
-        stage.scrollLeft = 0;
-      }
-    });
     stage.addEventListener('wheel', event => {
       if (!event.target.closest('svg') || !event.deltaY) return;
       event.preventDefault();
@@ -42,5 +32,52 @@
       stage.style.cursor = event.altKey || event.shiftKey ? 'zoom-out' : 'zoom-in';
     });
     stage.title = '휠로 원하는 위치 확대·축소 · 클릭으로 확대';
+  }
+  for (const board of document.querySelectorAll('[data-connected-chart]')) {
+    const stage = board.querySelector('.ux-unified-chart');
+    enableZoom(stage);
+    const button = board.closest('.ux-connected-flow').querySelector('.ux-chart-fit');
+    button.addEventListener('click', () => {
+      if (document.querySelector('.ux-chart-dialog')) return;
+      const dialog = document.createElement('dialog');
+      dialog.className = 'ux-evidence ux-chart-dialog';
+      dialog.setAttribute('aria-label', '전체 이용 흐름 크게 보기');
+      const header = document.createElement('header');
+      header.className = 'ux-chart-dialog__head';
+      const title = document.createElement('h3');
+      title.textContent = '전체 이용 흐름';
+      const close = document.createElement('button');
+      close.type = 'button';
+      close.textContent = '닫기';
+      close.setAttribute('aria-label', '플로우차트 팝업 닫기');
+      header.append(title, close);
+      const expanded = document.createElement('div');
+      expanded.className = 'ux-unified-chart';
+      expanded.tabIndex = 0;
+      expanded.setAttribute('aria-label', '확대된 전체 앱 흐름');
+      const copy = stage.querySelector('svg').cloneNode(true);
+      for (const el of [copy, ...copy.querySelectorAll('[id]')]) if (el.id) el.id = `popup-${el.id}`;
+      const labelledBy = copy.getAttribute('aria-labelledby');
+      if (labelledBy) copy.setAttribute('aria-labelledby', `popup-${labelledBy}`);
+      expanded.append(copy);
+      dialog.append(header, expanded);
+      const previousOverflow = document.body.style.overflow;
+      document.body.append(dialog);
+      document.body.style.overflow = 'hidden';
+      enableZoom(expanded, 1.5, true);
+      close.addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', event => {
+        if (event.target !== dialog) return;
+        const rect = dialog.getBoundingClientRect();
+        if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+      });
+      dialog.addEventListener('close', () => {
+        document.body.style.overflow = previousOverflow;
+        dialog.remove();
+        button.focus({ preventScroll: true });
+      }, { once: true });
+      dialog.showModal();
+      close.focus({ preventScroll: true });
+    });
   }
 })();
