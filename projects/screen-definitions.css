@@ -117,3 +117,5 @@
 /* Show the complete diagram inline; no fixed-height viewer or drag interaction. */
 .ux-evidence .ux-unified-chart{height:auto;overflow-x:auto;overflow-y:hidden;overscroll-behavior:auto;cursor:default;touch-action:auto;position:relative}
 .ux-evidence .ux-unified-chart svg{width:var(--chart-width,100%);height:auto;max-width:none;min-width:0;margin:0 auto}
+
+.ux-evidence .ux-unified-chart{cursor:zoom-in}
