@@ -2,7 +2,6 @@
   for (const board of document.querySelectorAll('[data-connected-chart]')) {
     const stage = board.querySelector('.ux-unified-chart');
     const svg = stage.querySelector('svg');
-    const output = board.querySelector('[data-chart-scale]');
     let scale = 1;
     const zoom = (next, point) => {
       next = Math.min(6, Math.max(.5, next));
@@ -16,17 +15,13 @@
       const y = Math.max(0, Math.min(1, (anchor.y - before.top) / before.height));
       scale = next;
       stage.style.setProperty('--chart-width', `${scale * 100}%`);
-      output.value = `${Math.round(scale * 100)}%`;
-      output.textContent = output.value;
       const after = svg.getBoundingClientRect();
       stage.scrollLeft += after.left + x * after.width - anchor.x;
       window.scrollBy({ top: after.top + y * after.height - anchor.y, left: 0, behavior: 'instant' });
     };
-    board.addEventListener('click', event => {
+    board.closest('.ux-connected-flow').addEventListener('click', event => {
       const control = event.target.closest('[data-chart-action]');
       if (!control) return;
-      if (control.dataset.chartAction === 'in') zoom(scale * 1.25);
-      if (control.dataset.chartAction === 'out') zoom(scale / 1.25);
       if (control.dataset.chartAction === 'fit') {
         const rect = stage.getBoundingClientRect();
         zoom(1, { x: rect.left + stage.clientWidth / 2, y: rect.top });

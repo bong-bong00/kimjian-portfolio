@@ -119,3 +119,8 @@
 .ux-evidence .ux-unified-chart svg{width:var(--chart-width,100%);height:auto;max-width:none;min-width:0;margin:0 auto}
 
 .ux-evidence .ux-unified-chart{cursor:zoom-in}
+
+.ux-evidence .ux-chart-board{position:relative}
+.ux-evidence .ux-chart-fit{position:static;flex:none;font-family:inherit;font-size:12px;font-weight:500;line-height:1.4;color:#505b53;background:rgba(255,255,255,.94);border:1px solid #e0e5e0;border-radius:3px;padding:6px 9px;cursor:pointer}
+
+.ux-evidence .ux-connected-flow>.ux-block-head{align-items:center;margin-bottom:20px}.ux-evidence .ux-connected-flow>.ux-block-head h4{margin:0}
