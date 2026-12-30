@@ -31,12 +31,12 @@
     stage.addEventListener('wheel', event => {
       if (!event.target.closest('svg') || !event.deltaY) return;
       event.preventDefault();
-      const ratio = Math.max(.75, Math.min(1.33, Math.exp(-event.deltaY * .0015)));
+      const ratio = Math.max(.57, Math.min(1.75, Math.exp(-event.deltaY * .0045)));
       zoom(scale * ratio, { x: event.clientX, y: event.clientY });
     }, { passive: false });
     stage.addEventListener('click', event => {
       if (!event.target.closest('svg')) return;
-      zoom(scale * (event.altKey || event.shiftKey ? .8 : 1.25), { x: event.clientX, y: event.clientY });
+      zoom(scale * (event.altKey || event.shiftKey ? 1 / 1.7 : 1.7), { x: event.clientX, y: event.clientY });
     });
     stage.addEventListener('pointermove', event => {
       stage.style.cursor = event.altKey || event.shiftKey ? 'zoom-out' : 'zoom-in';
