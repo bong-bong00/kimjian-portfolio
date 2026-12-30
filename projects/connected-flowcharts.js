@@ -4,7 +4,7 @@
     let scale = initialScale;
     stage.style.setProperty('--chart-width', `${scale * 100}%`);
     const zoom = (next, point) => {
-      next = Math.min(initialScale * 6, Math.max(initialScale, next));
+      next = Math.min(6, Math.max(initialScale, next));
       if (Math.abs(next - scale) < .001) return;
       const before = svg.getBoundingClientRect();
       const anchor = point || { x: before.left + before.width / 2, y: before.top };
@@ -64,7 +64,6 @@
       const previousOverflow = document.body.style.overflow;
       document.body.append(dialog);
       document.body.style.overflow = 'hidden';
-      enableZoom(expanded, 1.5, true);
       close.addEventListener('click', () => dialog.close());
       dialog.addEventListener('click', event => {
         if (event.target !== dialog) return;
@@ -77,6 +76,11 @@
         button.focus({ preventScroll: true });
       }, { once: true });
       dialog.showModal();
+      const viewBox = copy.viewBox.baseVal;
+      const fitWidth = (expanded.clientWidth - 24) / expanded.clientWidth;
+      const fitHeight = (expanded.clientHeight - 24) * viewBox.width / (expanded.clientWidth * viewBox.height);
+      const fittedScale = Math.max(.01, Math.min(fitWidth, fitHeight));
+      enableZoom(expanded, fittedScale, true);
       close.focus({ preventScroll: true });
     });
   }
