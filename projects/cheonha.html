@@ -608,6 +608,8 @@ h1, h2, h3, h4, h5 { font-family: var(--title); font-weight: 500 !important; let
 .btn.sig { background: var(--accent); color: #fff; }
 .btn.ghost { background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line), 0 6px 16px -10px rgba(58, 42, 32, .35); }
 </style>
+<link rel="stylesheet" href="screen-definitions.css">
+<script src="screen-definitions.js" defer></script>
 </head>
 <body>
 
@@ -863,6 +865,33 @@ h1, h2, h3, h4, h5 { font-family: var(--title); font-weight: 500 !important; let
 <div><dt>다국어 화면</dt><dd><p>언어를 바꿀 때 이름과 설명의 기준 위치를 유지했습니다. 영문처럼 긴 표기는 별도 줄에 배치해 항목명과 겹치지 않게 했습니다.</p></dd></div>
 <div><dt>정보의 성격</dt><dd><p>안내판에서 읽은 정보, 찾아낸 유적, 자국 문화에 빗댄 설명을 각각 나눴습니다. 원문 정보와 AI가 덧붙인 해설을 혼동하지 않도록 설명의 출처를 표시했습니다.</p></dd></div>
 </dl>
+<!-- screen-definition:start -->
+<section class="screen-definition ux-evidence" id="screen-definition" data-project="cheonha" style="--ux-accent:#A0563A;--ux-soft:#F6EFEA" aria-labelledby="ux-evidence-title"><header class="screen-definition__head"><div><h3 class="screen-definition__title" id="ux-evidence-title">화면 구조와 UX 흐름</h3><p class="screen-definition__intro">서비스의 화면 구성과 이용 흐름을 Figma로 정리했습니다.</p></div><a class="screen-definition__link" data-figma-evidence href="https://www.figma.com/design/KkYaO8FloKN84Mo1zNiarD?node-id=43-11910" target="_blank" rel="noopener noreferrer"><svg class="figma-link-icon" width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M4 24a4 4 0 0 0 4-4v-4H4a4 4 0 0 0 0 8Z" fill="#0ACF83"/><path d="M0 12a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#A259FF"/><path d="M0 4a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#F24E1E"/><path d="M8 0h4a4 4 0 1 1 0 8H8V0Z" fill="#FF7262"/><circle cx="12" cy="12" r="4" fill="#1ABCFE"/></svg><span>Figma 설계 자료 보기</span></a></header>
+<div class="ux-flow"><div class="ux-block-head"><div><h4>핵심 이용 흐름</h4></div></div><div class="ux-flowchart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" role="img" aria-labelledby="flow-title-cheonha"><title id="flow-title-cheonha">유적 탐색과 사진 인식 흐름</title><defs><marker id="arrow-cheonha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#66706a" stroke-width="1.2"/></marker></defs><path d="M135 110 H190" class="flow-connector" marker-end="url(#arrow-cheonha)"/><path d="M350 110 H405" class="flow-connector" marker-end="url(#arrow-cheonha)"/><text x="360" y="92" class="flow-branch" text-anchor="middle">목록·검색</text><path d="M565 110 H835" class="flow-connector" marker-end="url(#arrow-cheonha)"/><path d="M995 110 H1020" class="flow-connector" marker-end="url(#arrow-cheonha)"/><path d="M270 170 V285 H405" class="flow-connector" marker-end="url(#arrow-cheonha)"/><text x="250" y="231" class="flow-branch" text-anchor="middle">사진</text><path d="M565 285 H620" class="flow-connector" marker-end="url(#arrow-cheonha)"/><path d="M780 285 H915 V142" class="flow-connector" marker-end="url(#arrow-cheonha)"/><text x="848" y="272" class="flow-branch" text-anchor="middle">있음</text><path d="M700 345 V400 H485 V317" class="flow-connector" marker-end="url(#arrow-cheonha)"/><text x="592" y="386" class="flow-branch" text-anchor="middle">없음</text><rect x="25.0" y="85.0" width="110" height="50" rx="25.0" class="flow-shape"/><text x="80" y="110" text-anchor="middle" dominant-baseline="middle">탐색 시작</text><path d="M270 50.0 L350.0 110 L270 170.0 L190.0 110 Z" class="flow-shape"/><text x="270" y="110" text-anchor="middle" dominant-baseline="middle">탐색 방법</text><rect x="405.0" y="78.0" width="160" height="64" rx="0" class="flow-shape"/><text x="485" y="110" text-anchor="middle" dominant-baseline="middle">목록에서 선택</text><rect x="835.0" y="78.0" width="160" height="64" rx="0" class="flow-shape"/><text x="915" y="110" text-anchor="middle" dominant-baseline="middle">유적 상세 확인</text><rect x="1020.0" y="81.0" width="100" height="58" rx="29.0" class="flow-shape"/><text x="1070" y="110" text-anchor="middle" dominant-baseline="middle">상담 완료</text><rect x="405.0" y="253.0" width="160" height="64" rx="0" class="flow-shape"/><text x="485" y="285" text-anchor="middle" dominant-baseline="middle">사진 선택·인식</text><path d="M700 225.0 L780.0 285 L700 345.0 L620.0 285 Z" class="flow-shape"/><text x="700" y="274" text-anchor="middle" dominant-baseline="middle">일치하는</text><text x="700" y="296" text-anchor="middle" dominant-baseline="middle">유적이 있나요?</text></svg></div></div>
+<div class="ux-annotations"><div class="ux-block-head"><div><h4>화면별 구성 기준</h4></div><button class="ux-guide-toggle" type="button" aria-pressed="false">정렬 가이드 켜기</button></div><div class="ux-annotation-grid">
+<article class="ux-annotated"><h5>유적 상세</h5><div class="ux-annotated__body"><div class="ux-screen"><button class="screen-definition__open" type="button" data-screen-preview="screen-definitions/cheonha/02.png" data-screen-title="유적 상세" aria-label="유적 상세 크게 보기"><img src="screen-definitions/cheonha/02.png" alt="천하유적 유적 상세" width="390" height="844" loading="lazy"></button><div class="ux-screen__guides" aria-hidden="true"></div>
+<span class="ux-pin" style="left:89.0%;top:32.0%" aria-hidden="true">A</span>
+<span class="ux-pin" style="left:89.0%;top:62.0%" aria-hidden="true">B</span>
+</div><dl class="ux-notes">
+<div><dt><span>A</span>이름과 분류를 먼저 확인</dt><dd>사진 다음에 유적 이름과 분류를 배치하고, ABOUT과 관련 유산을 다른 정보 단위로 나눴습니다.</dd></div>
+<div><dt><span>B</span>요약에서 더 자세한 정보로</dt><dd>기본 해설을 읽은 뒤 설명을 펼치거나 관련 유산 상세로 이동하도록 연결했습니다.</dd></div>
+</dl></div></article>
+<article class="ux-annotated"><h5>사진 인식 결과</h5><div class="ux-annotated__body"><div class="ux-screen"><button class="screen-definition__open" type="button" data-screen-preview="screen-definitions/cheonha/03.png" data-screen-title="사진 인식 결과" aria-label="사진 인식 결과 크게 보기"><img src="screen-definitions/cheonha/03.png" alt="천하유적 사진 인식 결과" width="390" height="844" loading="lazy"></button><div class="ux-screen__guides" aria-hidden="true"></div>
+<span class="ux-pin" style="left:89.0%;top:55.00000000000001%" aria-hidden="true">A</span>
+<span class="ux-pin" style="left:89.0%;top:72.0%" aria-hidden="true">B</span>
+</div><dl class="ux-notes">
+<div><dt><span>A</span>읽은 글자와 일치 결과를 분리</dt><dd>READ TEXT와 MATCHED SITES를 나눠, 인식한 내용과 추천된 유적을 구별할 수 있습니다.</dd></div>
+<div><dt><span>B</span>결과를 다음 탐색의 입구로</dt><dd>일치한 유적을 선택하면 목록에서 찾았을 때와 같은 상세 화면으로 이어집니다.</dd></div>
+</dl></div></article>
+</div></div><div class="ux-system"><div class="ux-block-head"><div><h4>공통 UI 규칙</h4><p>반복되는 화면에서 같은 기준으로 사용할 요소를 모았습니다.</p></div></div><dl class="ux-rules">
+<div><dt>간격 체계</dt><dd><strong>4 · 8 · 12 · 16 · 24 · 32</strong><p>사진, 제목, 본문과 관련 항목 사이의 간격을 구분합니다.</p></dd></div>
+<div><dt>글자 위계</dt><dd><strong>Noto Sans KR · 제목 24 / 본문 14</strong><p>고유명사와 긴 영문 설명이 구분되도록 위계를 유지합니다.</p></dd></div>
+<div><dt>정보 구분</dt><dd><strong>원문 해설 · AI 상담 · 인식 결과</strong><p>정보의 성격을 제목과 영역으로 나눠 읽게 했습니다.</p></dd></div>
+</dl></div>
+
+</section>
+<!-- screen-definition:end -->
+
   </div>
 </section>
 

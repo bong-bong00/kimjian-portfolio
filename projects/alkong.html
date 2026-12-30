@@ -981,6 +981,8 @@ input[type=range] { width: 100%; margin-top: 20px; accent-color: var(--point); h
   .lift.pre { opacity: 0; translate: 0 110px; transition: none; }
 }
 </style>
+<link rel="stylesheet" href="screen-definitions.css">
+<script src="screen-definitions.js" defer></script>
 </head>
 <body>
 
@@ -1522,7 +1524,33 @@ input[type=range] { width: 100%; margin-top: 20px; accent-color: var(--point); h
 <div class="design-swatch" style="--c:#111114"><i></i><div><b>큰 글씨</b><small>#111114</small><p class="color-reason">고령 사용자도 약 이름과 용량을 읽기 쉽게 대비를 높인 검정</p></div></div>
 <div class="design-swatch" style="--c:#C0392B"><i></i><div><b>주의 안내</b><small>#C0392B</small><p class="color-reason">함께 먹으면 안 되는 약과 주의사항을 강조하는 빨강</p></div></div>
 <div class="design-swatch" style="--c:#FFFFFF"><i></i><div><b>정보 카드</b><small>#FFFFFF</small><p class="color-reason">약 사진과 복용 안내를 또렷하게 보여주는 흰색</p></div></div>
-</div><div class="design-principles"><article><h3>한 화면에 한 가지 행동</h3><p>복용 여부를 기록하는 큰 버튼을 중심에 두고, 현재 복약 시간과 약 정보를 가까이 배치합니다.</p></article><article><h3>약은 모양과 정보로 구분</h3><p>약 사진과 이름, 용량을 함께 보여 주어 비슷한 이름이나 색 때문에 생길 수 있는 혼동을 줄입니다.</p></article><article><h3>분명한 대비와 넉넉한 크기</h3><p>흰 바탕에 짙은 글씨를 쓰고 버튼은 파란색으로 강조합니다. 복용 완료도 글자와 체크 표시로 확인합니다.</p></article></div></div></section>
+</div><div class="design-principles"><article><h3>한 화면에 한 가지 행동</h3><p>복용 여부를 기록하는 큰 버튼을 중심에 두고, 현재 복약 시간과 약 정보를 가까이 배치합니다.</p></article><article><h3>약은 모양과 정보로 구분</h3><p>약 사진과 이름, 용량을 함께 보여 주어 비슷한 이름이나 색 때문에 생길 수 있는 혼동을 줄입니다.</p></article><article><h3>분명한 대비와 넉넉한 크기</h3><p>흰 바탕에 짙은 글씨를 쓰고 버튼은 파란색으로 강조합니다. 복용 완료도 글자와 체크 표시로 확인합니다.</p></article></div>
+<!-- screen-definition:start -->
+<section class="screen-definition ux-evidence" id="screen-definition" data-project="alkong" style="--ux-accent:#3155D9;--ux-soft:#EEF2FF" aria-labelledby="ux-evidence-title"><header class="screen-definition__head"><div><h3 class="screen-definition__title" id="ux-evidence-title">화면 구조와 UX 흐름</h3><p class="screen-definition__intro">서비스의 화면 구성과 이용 흐름을 Figma로 정리했습니다.</p></div><a class="screen-definition__link" data-figma-evidence href="https://www.figma.com/design/rO02BnaHhuB8o3yuYjDYmd?node-id=21-3780" target="_blank" rel="noopener noreferrer"><svg class="figma-link-icon" width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M4 24a4 4 0 0 0 4-4v-4H4a4 4 0 0 0 0 8Z" fill="#0ACF83"/><path d="M0 12a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#A259FF"/><path d="M0 4a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#F24E1E"/><path d="M8 0h4a4 4 0 1 1 0 8H8V0Z" fill="#FF7262"/><circle cx="12" cy="12" r="4" fill="#1ABCFE"/></svg><span>Figma 설계 자료 보기</span></a></header>
+<div class="ux-flow"><div class="ux-block-head"><div><h4>핵심 이용 흐름</h4><p>처방전 촬영을 기본 경로로 두고, 사진 선택·직접 작성·가족에게 부탁하는 대안을 함께 연결했습니다.</p></div></div><div class="ux-flowchart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" role="img" aria-labelledby="flow-title-alkong"><title id="flow-title-alkong">처방전 등록 흐름</title><defs><marker id="arrow-alkong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#66706a" stroke-width="1.2"/></marker></defs><path d="M135 110 H190" class="flow-connector" marker-end="url(#arrow-alkong)"/><path d="M350 110 H405" class="flow-connector" marker-end="url(#arrow-alkong)"/><text x="378" y="92" class="flow-branch" text-anchor="middle">사진</text><path d="M565 110 H620" class="flow-connector" marker-end="url(#arrow-alkong)"/><path d="M780 110 H835" class="flow-connector" marker-end="url(#arrow-alkong)"/><text x="808" y="95" class="flow-branch" text-anchor="middle">성공</text><path d="M995 110 H1020" class="flow-connector" marker-end="url(#arrow-alkong)"/><path d="M270 170 V285 H405" class="flow-connector" marker-end="url(#arrow-alkong)"/><text x="338" y="272" class="flow-branch" text-anchor="middle">직접 작성</text><path d="M565 285 H915 V142" class="flow-connector" marker-end="url(#arrow-alkong)"/><path d="M190 110 H170 V400 H835" class="flow-connector" marker-end="url(#arrow-alkong)"/><text x="500" y="386" class="flow-branch" text-anchor="middle">가족에게 부탁</text><path d="M915 368 V142" class="flow-connector" marker-end="url(#arrow-alkong)"/><path d="M700 170 V225 H595 V190 H485 V142" class="flow-connector" marker-end="url(#arrow-alkong)"/><text x="650" y="212" class="flow-branch" text-anchor="middle">실패</text><rect x="25.0" y="85.0" width="110" height="50" rx="25.0" class="flow-shape"/><text x="80" y="110" text-anchor="middle" dominant-baseline="middle">등록 시작</text><path d="M270 50.0 L350.0 110 L270 170.0 L190.0 110 Z" class="flow-shape"/><text x="270" y="110" text-anchor="middle" dominant-baseline="middle">등록 방법</text><rect x="405.0" y="78.0" width="160" height="64" rx="0" class="flow-shape"/><text x="485" y="110" text-anchor="middle" dominant-baseline="middle">사진 선택·인식</text><path d="M700 50.0 L780.0 110 L700 170.0 L620.0 110 Z" class="flow-shape"/><text x="700" y="99" text-anchor="middle" dominant-baseline="middle">인식에</text><text x="700" y="121" text-anchor="middle" dominant-baseline="middle">성공했나요?</text><rect x="835.0" y="78.0" width="160" height="64" rx="0" class="flow-shape"/><text x="915" y="110" text-anchor="middle" dominant-baseline="middle">정보·일정 확인</text><rect x="1020.0" y="81.0" width="100" height="58" rx="29.0" class="flow-shape"/><text x="1070" y="110" text-anchor="middle" dominant-baseline="middle">등록 완료</text><rect x="405.0" y="253.0" width="160" height="64" rx="0" class="flow-shape"/><text x="485" y="285" text-anchor="middle" dominant-baseline="middle">복용 정보 입력</text><rect x="835.0" y="368.0" width="160" height="64" rx="0" class="flow-shape"/><text x="915" y="400" text-anchor="middle" dominant-baseline="middle">가족이 대신 등록</text></svg></div></div>
+<div class="ux-annotations"><div class="ux-block-head"><div><h4>화면별 구성 기준</h4></div><button class="ux-guide-toggle" type="button" aria-pressed="false">정렬 가이드 켜기</button></div><div class="ux-annotation-grid">
+<article class="ux-annotated"><h5>처방전 정보 확인</h5><div class="ux-annotated__body"><div class="ux-screen"><button class="screen-definition__open" type="button" data-screen-preview="screen-definitions/alkong/02.png" data-screen-title="처방전 정보 확인" aria-label="처방전 정보 확인 크게 보기"><img src="screen-definitions/alkong/02.png" alt="알콩약콩 처방전 정보 확인" width="390" height="844" loading="lazy"></button><div class="ux-screen__guides" aria-hidden="true"></div>
+<span class="ux-pin" style="left:89.0%;top:32.0%" aria-hidden="true">A</span>
+<span class="ux-pin" style="left:89.0%;top:81.0%" aria-hidden="true">B</span>
+</div><dl class="ux-notes">
+<div><dt><span>A</span>자동으로 읽은 정보도 수정 가능하게</dt><dd>약별 투약량·횟수·일수를 나눠 확인하고, 틀린 정보는 등록 전에 고치도록 연결했습니다.</dd></div>
+<div><dt><span>B</span>등록 후 일정을 미리 확인</dt><dd>등록 버튼 앞에서 앞으로의 복용 일정을 확인해, 입력 결과를 이해하고 진행할 수 있습니다.</dd></div>
+</dl></div></article>
+<article class="ux-annotated"><h5>오늘의 복약</h5><div class="ux-annotated__body"><div class="ux-screen"><button class="screen-definition__open" type="button" data-screen-preview="screen-definitions/alkong/01.png" data-screen-title="오늘의 복약" aria-label="오늘의 복약 크게 보기"><img src="screen-definitions/alkong/01.png" alt="알콩약콩 오늘의 복약" width="390" height="844" loading="lazy"></button><div class="ux-screen__guides" aria-hidden="true"></div>
+<span class="ux-pin" style="left:89.0%;top:22.0%" aria-hidden="true">A</span>
+<span class="ux-pin" style="left:89.0%;top:52.0%" aria-hidden="true">B</span>
+</div><dl class="ux-notes">
+<div><dt><span>A</span>오늘 남은 복약을 가장 먼저</dt><dd>남은 횟수와 아침·점심·저녁 상태를 위에 배치하고, 선택한 시간대의 행동을 이어서 보여줍니다.</dd></div>
+<div><dt><span>B</span>측정과 복용 기록을 구분</dt><dd>먹기 전 측정, 복용 완료, 먹은 뒤 측정의 상태를 나눠 현재 해야 할 행동을 표시합니다.</dd></div>
+</dl></div></article>
+</div></div><div class="ux-system"><div class="ux-block-head"><div><h4>공통 UI 규칙</h4><p>반복되는 화면에서 같은 기준으로 사용할 요소를 모았습니다.</p></div></div><dl class="ux-rules">
+<div><dt>주요 버튼</dt><dd><strong>최소 높이 68 · 기본 글자 24</strong><p>큰 글자에서도 버튼이 늘어나도록 최소 높이를 사용합니다.</p></dd></div>
+<div><dt>정보 위계</dt><dd><strong>Noto Sans KR · 본문 18 / 제목 28</strong><p>큰 수치, 화면 제목, 본문 설명을 서로 다른 크기로 구분합니다.</p></dd></div>
+<div><dt>상태 구분</dt><dd><strong>복용 전 · 복용 완료 · 측정 전후</strong><p>색에만 기대지 않고 글자와 표시로 상태를 함께 전달합니다.</p></dd></div>
+</dl></div>
+</section>
+<!-- screen-definition:end -->
+</div></section>
 
 <section class="disclaimer">
   <div class="wrap">

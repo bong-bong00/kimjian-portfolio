@@ -31,6 +31,8 @@
 <meta name="description" content="쓰레기 많은 길로 코스를 짜 주고, 주운 쓰레기는 AI가 세어 주는 플로깅 앱 PLOGGO">
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="icons.css">
+<link rel="stylesheet" href="screen-definitions.css">
+<script src="screen-definitions.js" defer></script>
 </head>
 <body>
 <style>
@@ -1279,6 +1281,32 @@ footer { border-top: 1px solid var(--line); }
           <p>인식된 개수는 확인 시트에서 고칠 수 있고, 고친 항목에는 직접 고쳤어요가 붙습니다. 뉴스 요약에는 AI가 요약한 내용이라 원문과 다를 수 있어요라는 안내와 원문 보기 버튼을 함께 제공합니다.</p>
         </article>
       </div>
+<!-- screen-definition:start -->
+<section class="screen-definition ux-evidence" id="screen-definition" data-project="ploggo" style="--ux-accent:#617C29;--ux-soft:#F2F6E8" aria-labelledby="ux-evidence-title"><header class="screen-definition__head"><div><h3 class="screen-definition__title" id="ux-evidence-title">화면 구조와 UX 흐름</h3><p class="screen-definition__intro">서비스의 화면 구성과 이용 흐름을 Figma로 정리했습니다.</p></div><a class="screen-definition__link" data-figma-evidence href="https://www.figma.com/design/KFfm5vpxTrxzYSmCDLmoAP?node-id=21-3162" target="_blank" rel="noopener noreferrer"><svg class="figma-link-icon" width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M4 24a4 4 0 0 0 4-4v-4H4a4 4 0 0 0 0 8Z" fill="#0ACF83"/><path d="M0 12a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#A259FF"/><path d="M0 4a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#F24E1E"/><path d="M8 0h4a4 4 0 1 1 0 8H8V0Z" fill="#FF7262"/><circle cx="12" cy="12" r="4" fill="#1ABCFE"/></svg><span>Figma 설계 자료 보기</span></a></header>
+<div class="ux-flow"><div class="ux-block-head"><div><h4>핵심 이용 흐름</h4><p>수거한 항목을 확인한 뒤 기록으로 남기는 경로와, 다시 촬영해야 하는 경우를 함께 정리했습니다.</p></div></div><div class="ux-flowchart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" role="img" aria-labelledby="flow-title-ploggo"><title id="flow-title-ploggo">수거 확인과 기록 흐름</title><defs><marker id="arrow-ploggo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#66706a" stroke-width="1.2"/></marker></defs><path d="M135 110 H190" class="flow-connector" marker-end="url(#arrow-ploggo)"/><path d="M350 110 H405" class="flow-connector" marker-end="url(#arrow-ploggo)"/><path d="M565 110 H620" class="flow-connector" marker-end="url(#arrow-ploggo)"/><path d="M780 110 H835" class="flow-connector" marker-end="url(#arrow-ploggo)"/><text x="807" y="96" class="flow-branch" text-anchor="middle">예</text><path d="M995 110 H1030" class="flow-connector" marker-end="url(#arrow-ploggo)"/><path d="M700 170 V285 H565" class="flow-connector" marker-end="url(#arrow-ploggo)"/><text x="743" y="230" class="flow-branch" text-anchor="middle">아니요</text><path d="M405 285 H380 V155 H485 V142" class="flow-connector" marker-end="url(#arrow-ploggo)"/><rect x="25.0" y="85.0" width="110" height="50" rx="25.0" class="flow-shape"/><text x="80" y="110" text-anchor="middle" dominant-baseline="middle">활동 시작</text><rect x="190.0" y="78.0" width="160" height="64" rx="0" class="flow-shape"/><text x="270" y="110" text-anchor="middle" dominant-baseline="middle">쓰레기 촬영</text><rect x="405.0" y="78.0" width="160" height="64" rx="0" class="flow-shape"/><text x="485" y="110" text-anchor="middle" dominant-baseline="middle">종류·개수 인식</text><path d="M700 50.0 L780.0 110 L700 170.0 L620.0 110 Z" class="flow-shape"/><text x="700" y="99" text-anchor="middle" dominant-baseline="middle">인식 결과가</text><text x="700" y="121" text-anchor="middle" dominant-baseline="middle">맞나요?</text><rect x="835.0" y="78.0" width="160" height="64" rx="0" class="flow-shape"/><text x="915" y="110" text-anchor="middle" dominant-baseline="middle">수거 확인·담기</text><rect x="1030.0" y="85.0" width="80" height="50" rx="25.0" class="flow-shape"/><text x="1070" y="110" text-anchor="middle" dominant-baseline="middle">정산</text><rect x="405.0" y="253.0" width="160" height="64" rx="0" class="flow-shape"/><text x="485" y="285" text-anchor="middle" dominant-baseline="middle">수정·다시 촬영</text></svg></div></div>
+<div class="ux-annotations"><div class="ux-block-head"><div><h4>화면별 구성 기준</h4></div><button class="ux-guide-toggle" type="button" aria-pressed="false">정렬 가이드 켜기</button></div><div class="ux-annotation-grid">
+<article class="ux-annotated"><h5>수거 확인</h5><div class="ux-annotated__body"><div class="ux-screen"><button class="screen-definition__open" type="button" data-screen-preview="screen-definitions/ploggo/evidence-confirm.png" data-screen-title="수거 확인" aria-label="수거 확인 크게 보기"><img src="screen-definitions/ploggo/evidence-confirm.png" alt="Ploggo 수거 확인" width="390" height="844" loading="lazy"></button><div class="ux-screen__guides" aria-hidden="true"></div>
+<span class="ux-pin" style="left:88.0%;top:65.0%" aria-hidden="true">A</span>
+<span class="ux-pin" style="left:87.0%;top:94.0%" aria-hidden="true">B</span>
+</div><dl class="ux-notes">
+<div><dt><span>A</span>인식 결과와 사용자 확인을 구분</dt><dd>종류와 개수를 먼저 보여주고, 다르게 인식된 항목은 담기 전에 수정할 수 있습니다.</dd></div>
+<div><dt><span>B</span>마지막 행동을 구체적인 말로 표시</dt><dd>확인 버튼에 담을 개수를 함께 적어, 누르면 무엇이 반영되는지 알 수 있게 했습니다.</dd></div>
+</dl></div></article>
+<article class="ux-annotated"><h5>활동 정산</h5><div class="ux-annotated__body"><div class="ux-screen"><button class="screen-definition__open" type="button" data-screen-preview="screen-definitions/ploggo/evidence-result.png" data-screen-title="활동 정산" aria-label="활동 정산 크게 보기"><img src="screen-definitions/ploggo/evidence-result.png" alt="Ploggo 활동 정산" width="390" height="844" loading="lazy"></button><div class="ux-screen__guides" aria-hidden="true"></div>
+<span class="ux-pin" style="left:88.0%;top:26.0%" aria-hidden="true">A</span>
+<span class="ux-pin" style="left:88.0%;top:74.0%" aria-hidden="true">B</span>
+</div><dl class="ux-notes">
+<div><dt><span>A</span>활동 결과를 먼저 읽는 순서</dt><dd>총 수거량을 위에 두고 시간·거리·걸음과 종류별 수거 내역을 이어서 보여줍니다.</dd></div>
+<div><dt><span>B</span>결과와 보상을 구분</dt><dd>포인트·경험치를 별도로 묶어, 활동 기록과 적립 내용을 나눠 확인할 수 있습니다.</dd></div>
+</dl></div></article>
+</div></div><div class="ux-system"><div class="ux-block-head"><div><h4>공통 UI 규칙</h4><p>반복되는 화면에서 같은 기준으로 사용할 요소를 모았습니다.</p></div></div><dl class="ux-rules">
+<div><dt>레이아웃</dt><dd><strong>좌우 20 · 항목 간격 12 · 섹션 간격 32</strong><p>반복되는 목록과 카드의 정렬 기준을 유지합니다.</p></dd></div>
+<div><dt>글자 위계</dt><dd><strong>Pretendard · 제목 26 / 본문 15</strong><p>제목과 수치, 설명이 같은 무게로 경쟁하지 않게 나눴습니다.</p></dd></div>
+<div><dt>공통 요소</dt><dd><strong>수거 확인 · 주요 버튼 · 진행률</strong><p>진행 상태는 수치와 그래픽을 함께 읽도록 정리했습니다.</p></dd></div>
+</dl></div>
+</section>
+<!-- screen-definition:end -->
+
     </div>
   </section>
 
