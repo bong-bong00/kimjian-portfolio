@@ -866,7 +866,704 @@ h1, h2, h3, h4, h5 { font-family: var(--title); font-weight: 500 !important; let
 </dl>
 <!-- screen-definition:start -->
 <section class="screen-definition ux-evidence" id="screen-definition" data-project="cheonha" style="--ux-accent:#A0563A;--ux-soft:#F6EFEA" aria-labelledby="ux-evidence-title"><header class="screen-definition__head"><div><h3 class="screen-definition__title" id="ux-evidence-title">화면 구조와 UX 흐름</h3><p class="screen-definition__intro">서비스의 화면 구성과 이용 흐름을 Figma로 정리했습니다.</p></div><a class="screen-definition__link" data-figma-evidence href="https://www.figma.com/design/KkYaO8FloKN84Mo1zNiarD?node-id=43-11910" target="_blank" rel="noopener noreferrer"><svg class="figma-link-icon" width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M4 24a4 4 0 0 0 4-4v-4H4a4 4 0 0 0 0 8Z" fill="#0ACF83"/><path d="M0 12a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#A259FF"/><path d="M0 4a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#F24E1E"/><path d="M8 0h4a4 4 0 1 1 0 8H8V0Z" fill="#FF7262"/><circle cx="12" cy="12" r="4" fill="#1ABCFE"/></svg><span>Figma 설계 자료 보기</span></a></header>
-<div class="ux-flow"><div class="ux-block-head"><div><h4>핵심 이용 흐름</h4></div></div><div class="ux-flowchart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" role="img" aria-labelledby="flow-title-cheonha"><title id="flow-title-cheonha">유적 탐색과 사진 인식 흐름</title><defs><marker id="arrow-cheonha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#66706a" stroke-width="1.2"/></marker></defs><path d="M135 110 H190" class="flow-connector" marker-end="url(#arrow-cheonha)"/><path d="M350 110 H405" class="flow-connector" marker-end="url(#arrow-cheonha)"/><text x="360" y="92" class="flow-branch" text-anchor="middle">목록·검색</text><path d="M565 110 H835" class="flow-connector" marker-end="url(#arrow-cheonha)"/><path d="M995 110 H1020" class="flow-connector" marker-end="url(#arrow-cheonha)"/><path d="M270 170 V285 H405" class="flow-connector" marker-end="url(#arrow-cheonha)"/><text x="250" y="231" class="flow-branch" text-anchor="middle">사진</text><path d="M565 285 H620" class="flow-connector" marker-end="url(#arrow-cheonha)"/><path d="M780 285 H915 V142" class="flow-connector" marker-end="url(#arrow-cheonha)"/><text x="848" y="272" class="flow-branch" text-anchor="middle">있음</text><path d="M700 345 V400 H485 V317" class="flow-connector" marker-end="url(#arrow-cheonha)"/><text x="592" y="386" class="flow-branch" text-anchor="middle">없음</text><rect x="25.0" y="85.0" width="110" height="50" rx="25.0" class="flow-shape"/><text x="80" y="110" text-anchor="middle" dominant-baseline="middle">탐색 시작</text><path d="M270 50.0 L350.0 110 L270 170.0 L190.0 110 Z" class="flow-shape"/><text x="270" y="110" text-anchor="middle" dominant-baseline="middle">탐색 방법</text><rect x="405.0" y="78.0" width="160" height="64" rx="0" class="flow-shape"/><text x="485" y="110" text-anchor="middle" dominant-baseline="middle">목록에서 선택</text><rect x="835.0" y="78.0" width="160" height="64" rx="0" class="flow-shape"/><text x="915" y="110" text-anchor="middle" dominant-baseline="middle">유적 상세 확인</text><rect x="1020.0" y="81.0" width="100" height="58" rx="29.0" class="flow-shape"/><text x="1070" y="110" text-anchor="middle" dominant-baseline="middle">상담 완료</text><rect x="405.0" y="253.0" width="160" height="64" rx="0" class="flow-shape"/><text x="485" y="285" text-anchor="middle" dominant-baseline="middle">사진 선택·인식</text><path d="M700 225.0 L780.0 285 L700 345.0 L620.0 285 Z" class="flow-shape"/><text x="700" y="274" text-anchor="middle" dominant-baseline="middle">일치하는</text><text x="700" y="296" text-anchor="middle" dominant-baseline="middle">유적이 있나요?</text></svg></div></div>
+<div class="ux-flow"><div class="ux-block-head"><div><h4>전체 이용 흐름</h4></div></div><nav class="ux-flow-index" aria-label="기능별 흐름"><a href="#flow-cheonha-0">홈·탐색</a><a href="#flow-cheonha-1">사진 인식</a><a href="#flow-cheonha-2">유적 상세</a><a href="#flow-cheonha-3">AI 가이드</a><a href="#flow-cheonha-4">컬렉션</a></nav><div class="ux-flow-modules"><article class="ux-flow-module" id="flow-cheonha-0"><h5>홈 · 언어 · 위치 · 유적 탐색</h5><div class="ux-flowchart" style="--flow-natural-width:690px"><svg role="img" aria-labelledby="cheonha-flow-0-title" width="690pt" height="731pt"
+ viewBox="0.00 0.00 690.00 731.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="cheonha-0-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 715.64)">
+<title id="cheonha-flow-0-title">홈 · 언어 · 위치 · 유적 탐색</title>
+<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-715.64 674.6,-715.64 674.6,15.84 -15.84,15.84"/>
+
+<g id="cheonha-0-edge1" class="edge">
+<title>start&#45;&gt;language</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M351.84,-658.86C351.84,-648.77 351.84,-636.25 351.84,-625.04"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="353.77,-625.13 351.84,-619.63 349.92,-625.13 353.77,-625.13"/>
+</g>
+
+<g id="cheonha-0-edge2" class="edge">
+<title>language&#45;&gt;location</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M351.84,-571.61C351.84,-561.33 351.84,-549.01 351.84,-538.02"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="353.77,-538.24 351.84,-532.74 349.92,-538.24 353.77,-538.24"/>
+</g>
+
+<g id="cheonha-0-edge3" class="edge">
+<title>location&#45;&gt;method</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M351.84,-484.7C351.84,-474.64 351.84,-462.44 351.84,-450.89"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="353.77,-451.05 351.84,-445.55 349.92,-451.05 353.77,-451.05"/>
+</g>
+
+<g id="cheonha-0-edge4" class="edge">
+<title>method&#45;&gt;category</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M324.34,-386.77C282.03,-352.19 201.15,-286.1 156.13,-249.3"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="157.62,-248.04 152.14,-246.05 155.18,-251.02 157.62,-248.04"/>
+<text xml:space="preserve" text-anchor="start" x="300.62" y="-338.64" font-family="Pretendard" font-size="13.00" fill="#626d65">분류</text>
+</g>
+
+<g id="cheonha-0-edge5" class="edge">
+<title>method&#45;&gt;near</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M352.37,-376.36C352.94,-341.15 353.83,-285.81 354.37,-252.1"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="356.29,-252.14 354.46,-246.61 352.45,-252.08 356.29,-252.14"/>
+<text xml:space="preserve" text-anchor="start" x="368.33" y="-338.64" font-family="Pretendard" font-size="13.00" fill="#626d65">주변</text>
+</g>
+
+<g id="cheonha-0-edge6" class="edge">
+<title>method&#45;&gt;search</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M377.48,-386.06C399.75,-365.92 432,-336.77 455.34,-315.67"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="456.37,-317.33 459.16,-312.21 453.79,-314.47 456.37,-317.33"/>
+<text xml:space="preserve" text-anchor="start" x="453.27" y="-338.64" font-family="Pretendard" font-size="13.00" fill="#626d65">검색</text>
+</g>
+
+<g id="cheonha-0-edge11" class="edge">
+<title>category&#45;&gt;site</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M139.18,-198.72C164.67,-161.82 215.6,-88.08 242.41,-49.27"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="243.87,-50.54 245.41,-44.92 240.7,-48.36 243.87,-50.54"/>
+</g>
+
+<g id="cheonha-0-edge12" class="edge">
+<title>near&#45;&gt;site</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M318.99,-198.42C303.06,-188.43 287.84,-178.88 287.84,-178.88 287.84,-178.88 272.6,-94.58 264.6,-50.38"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="266.5,-50.06 263.63,-44.99 262.71,-50.75 266.5,-50.06"/>
+</g>
+
+<g id="cheonha-0-edge7" class="edge">
+<title>search&#45;&gt;found</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M479.77,-264.7C474.85,-243.05 467.28,-209.78 461.42,-184.01"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="463.37,-183.89 460.27,-178.96 459.61,-184.75 463.37,-183.89"/>
+</g>
+
+<g id="cheonha-0-edge8" class="edge">
+<title>found&#45;&gt;retry</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M484.09,-118.19C508.03,-98.2 540.93,-70.73 565.01,-50.62"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="565.98,-52.32 568.96,-47.32 563.51,-49.36 565.98,-52.32"/>
+<text xml:space="preserve" text-anchor="start" x="561.4" y="-73.68" font-family="Pretendard" font-size="13.00" fill="#626d65">없음</text>
+</g>
+
+<g id="cheonha-0-edge10" class="edge">
+<title>found&#45;&gt;site</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M413.78,-119.95C379.74,-98.74 330.69,-68.18 297.16,-47.29"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="298.35,-45.76 292.66,-44.49 296.31,-49.03 298.35,-45.76"/>
+<text xml:space="preserve" text-anchor="start" x="383.15" y="-73.68" font-family="Pretendard" font-size="13.00" fill="#626d65">있음</text>
+</g>
+
+<g id="cheonha-0-edge9" class="edge">
+<title>retry&#45;&gt;search</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M602.14,-46.16C608.36,-72.12 617.84,-111.68 617.84,-111.68 617.84,-111.68 617.84,-178.88 617.84,-178.88 617.84,-178.88 556.95,-228.38 517.56,-260.4"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="516.51,-258.78 513.45,-263.74 518.94,-261.76 516.51,-258.78"/>
+</g>
+
+<g id="cheonha-0-node1" class="node">
+<title>start</title>
+<path fill="none" stroke="#8c948e" d="M397.8,-699.8C397.8,-699.8 305.88,-699.8 305.88,-699.8 299.88,-699.8 293.88,-693.8 293.88,-687.8 293.88,-687.8 293.88,-671 293.88,-671 293.88,-665 299.88,-659 305.88,-659 305.88,-659 397.8,-659 397.8,-659 403.8,-659 409.8,-665 409.8,-671 409.8,-671 409.8,-687.8 409.8,-687.8 409.8,-693.8 403.8,-699.8 397.8,-699.8"/>
+<text xml:space="preserve" text-anchor="middle" x="351.84" y="-674.6" font-family="Pretendard" font-size="16.00" fill="#303833">앱 실행·홈</text>
+</g>
+
+<g id="cheonha-0-node2" class="node">
+<title>language</title>
+<polygon fill="none" stroke="#8c948e" points="489.72,-618 213.96,-618 213.96,-571.92 489.72,-571.92 489.72,-618"/>
+<text xml:space="preserve" text-anchor="middle" x="351.84" y="-590.16" font-family="Pretendard" font-size="16.00" fill="#303833">한국어·영어·일본어·중국어 선택</text>
+</g>
+
+<g id="cheonha-0-node3" class="node">
+<title>location</title>
+<polygon fill="none" stroke="#8c948e" points="459.84,-530.92 243.84,-530.92 243.84,-484.84 459.84,-484.84 459.84,-530.92"/>
+<text xml:space="preserve" text-anchor="middle" x="351.84" y="-503.08" font-family="Pretendard" font-size="16.00" fill="#303833">현재 위치 확인·새로고침</text>
+</g>
+
+<g id="cheonha-0-node4" class="node">
+<title>method</title>
+<polygon fill="none" stroke="#8c948e" points="351.84,-443.84 262.92,-410.24 351.84,-376.64 440.76,-410.24 351.84,-443.84"/>
+<text xml:space="preserve" text-anchor="middle" x="351.84" y="-405.44" font-family="Pretendard" font-size="16.00" fill="#303833">탐색 방법</text>
+</g>
+
+<g id="cheonha-0-node5" class="node">
+<title>category</title>
+<polygon fill="none" stroke="#8c948e" points="247.68,-244.96 0,-244.96 0,-198.88 247.68,-198.88 247.68,-244.96"/>
+<text xml:space="preserve" text-anchor="middle" x="123.84" y="-217.12" font-family="Pretendard" font-size="16.00" fill="#303833">사찰·왕릉·궁·천문·유네스코</text>
+</g>
+
+<g id="cheonha-0-node6" class="node">
+<title>near</title>
+<polygon fill="none" stroke="#8c948e" points="456.72,-244.96 252.96,-244.96 252.96,-198.88 456.72,-198.88 456.72,-244.96"/>
+<text xml:space="preserve" text-anchor="middle" x="354.84" y="-217.12" font-family="Pretendard" font-size="16.00" fill="#303833">내 주변 유적·거리 확인</text>
+</g>
+
+<g id="cheonha-0-node7" class="node">
+<title>search</title>
+<polygon fill="none" stroke="#8c948e" points="577,-311.04 392.68,-311.04 392.68,-264.96 577,-264.96 577,-311.04"/>
+<text xml:space="preserve" text-anchor="middle" x="484.84" y="-283.2" font-family="Pretendard" font-size="16.00" fill="#303833">이름 검색·결과 목록</text>
+</g>
+
+<g id="cheonha-0-node8" class="node">
+<title>found</title>
+<polygon fill="none" stroke="#8c948e" points="452.84,-178.88 300.92,-145.28 452.84,-111.68 604.76,-145.28 452.84,-178.88"/>
+<text xml:space="preserve" text-anchor="middle" x="452.84" y="-140.48" font-family="Pretendard" font-size="16.00" fill="#303833">검색 결과가 있나요?</text>
+</g>
+
+<g id="cheonha-0-node9" class="node">
+<title>retry</title>
+<polygon fill="none" stroke="#8c948e" points="658.76,-46.08 534.92,-46.08 534.92,0 658.76,0 658.76,-46.08"/>
+<text xml:space="preserve" text-anchor="middle" x="596.84" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">검색어 변경</text>
+</g>
+
+<g id="cheonha-0-node10" class="node">
+<title>site</title>
+<path fill="none" stroke="#8c948e" d="M335.68,-43.44C335.68,-43.44 184,-43.44 184,-43.44 178,-43.44 172,-37.44 172,-31.44 172,-31.44 172,-14.64 172,-14.64 172,-8.64 178,-2.64 184,-2.64 184,-2.64 335.68,-2.64 335.68,-2.64 341.68,-2.64 347.68,-8.64 347.68,-14.64 347.68,-14.64 347.68,-31.44 347.68,-31.44 347.68,-37.44 341.68,-43.44 335.68,-43.44"/>
+<text xml:space="preserve" text-anchor="middle" x="259.84" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">선택한 유적 상세로</text>
+</g>
+</g>
+</svg>
+</div></article>
+<article class="ux-flow-module" id="flow-cheonha-1"><h5>사진 인식 · 결과 확인 · 재시도</h5><div class="ux-flowchart" style="--flow-natural-width:613px"><svg role="img" aria-labelledby="cheonha-flow-1-title" width="613pt" height="839pt"
+ viewBox="0.00 0.00 613.00 839.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="cheonha-1-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 822.68)">
+<title id="cheonha-flow-1-title">사진 인식 · 결과 확인 · 재시도</title>
+<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-822.68 597,-822.68 597,15.84 -15.84,15.84"/>
+
+<g id="cheonha-1-edge1" class="edge">
+<title>start&#45;&gt;source</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M358.16,-765.72C358.16,-755.91 358.16,-743.7 358.16,-732.07"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="360.09,-732.17 358.16,-726.67 356.24,-732.17 360.09,-732.17"/>
+</g>
+
+<g id="cheonha-1-edge2" class="edge">
+<title>source&#45;&gt;camera</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M313.21,-670.4C279.87,-655.54 240.16,-637.84 240.16,-637.84 240.16,-637.84 200.84,-615.11 167.78,-596"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="169.02,-594.49 163.3,-593.4 167.1,-597.82 169.02,-594.49"/>
+<text xml:space="preserve" text-anchor="start" x="257.03" y="-619.84" font-family="Pretendard" font-size="13.00" fill="#626d65">카메라</text>
+</g>
+
+<g id="cheonha-1-edge3" class="edge">
+<title>source&#45;&gt;album</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M339.84,-662.91C331.37,-650.18 323.16,-637.84 323.16,-637.84 323.16,-637.84 310.5,-616.95 299.24,-598.38"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="301.02,-597.59 296.52,-593.89 297.72,-599.59 301.02,-597.59"/>
+<text xml:space="preserve" text-anchor="start" x="338.41" y="-619.84" font-family="Pretendard" font-size="13.00" fill="#626d65">앨범</text>
+</g>
+
+<g id="cheonha-1-edge4" class="edge">
+<title>camera&#45;&gt;analyze</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M131.04,-545.85C134.7,-535.47 139.09,-523.02 142.99,-511.95"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="144.76,-512.73 144.77,-506.9 141.13,-511.45 144.76,-512.73"/>
+</g>
+
+<g id="cheonha-1-edge5" class="edge">
+<title>album&#45;&gt;analyze</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M248.27,-545.85C231.22,-534.6 210.46,-520.91 192.69,-509.19"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="194.06,-507.79 188.41,-506.37 191.94,-511.01 194.06,-507.79"/>
+</g>
+
+<g id="cheonha-1-edge6" class="edge">
+<title>analyze&#45;&gt;success</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M153.16,-458.79C153.16,-442.5 153.16,-420 153.16,-400.68"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="155.09,-400.85 153.16,-395.35 151.24,-400.85 155.09,-400.85"/>
+</g>
+
+<g id="cheonha-1-edge7" class="edge">
+<title>success&#45;&gt;retry</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M190.8,-334.55C222.21,-314.24 266.86,-285.38 298.96,-264.63"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="299.69,-266.45 303.26,-261.85 297.6,-263.22 299.69,-266.45"/>
+<text xml:space="preserve" text-anchor="start" x="288.94" y="-288.28" font-family="Pretendard" font-size="13.00" fill="#626d65">실패</text>
+</g>
+
+<g id="cheonha-1-edge9" class="edge">
+<title>success&#45;&gt;result</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M142.31,-328.54C135.56,-309.66 126.93,-285.55 120.32,-267.04"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="122.28,-266.81 118.62,-262.28 118.65,-268.11 122.28,-266.81"/>
+<text xml:space="preserve" text-anchor="start" x="149.48" y="-288.28" font-family="Pretendard" font-size="13.00" fill="#626d65">성공</text>
+</g>
+
+<g id="cheonha-1-edge8" class="edge">
+<title>retry&#45;&gt;source</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M349.19,-260.97C364.81,-295.75 393.16,-358.88 393.16,-358.88 393.16,-570.2 393.16,-570.2 393.16,-570.2 393.16,-570.2 375.16,-637.84 375.16,-637.84 375.16,-637.84 372.86,-644.97 369.94,-653.98"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="368.13,-653.33 368.27,-659.16 371.79,-654.51 368.13,-653.33"/>
+</g>
+
+<g id="cheonha-1-edge10" class="edge">
+<title>result&#45;&gt;matched</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M152.6,-214.22C178.84,-200.35 212.67,-182.47 240.34,-167.85"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="240.98,-169.69 244.94,-165.42 239.18,-166.29 240.98,-169.69"/>
+</g>
+
+<g id="cheonha-1-edge12" class="edge">
+<title>matched&#45;&gt;source</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M339.46,-164.09C384.63,-185.67 445.16,-214.6 445.16,-214.6 445.16,-214.6 472.16,-236.64 472.16,-236.64 472.16,-570.2 472.16,-570.2 472.16,-570.2 472.16,-570.2 420.83,-624.34 387.05,-659.97"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="385.94,-658.34 383.55,-663.66 388.73,-660.99 385.94,-658.34"/>
+<text xml:space="preserve" text-anchor="start" x="494.16" y="-421.08" font-family="Pretendard" font-size="13.00" fill="#626d65">다른 사진 선택</text>
+</g>
+
+<g id="cheonha-1-edge11" class="edge">
+<title>matched&#45;&gt;site</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M291.16,-105.93C291.16,-87.46 291.16,-64.76 291.16,-47.54"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="293.09,-47.86 291.16,-42.36 289.24,-47.86 293.09,-47.86"/>
+<text xml:space="preserve" text-anchor="start" x="306.41" y="-68.4" font-family="Pretendard" font-size="13.00" fill="#626d65">있음</text>
+</g>
+
+<g id="cheonha-1-node1" class="node">
+<title>start</title>
+<path fill="none" stroke="#8c948e" d="M410.24,-806.84C410.24,-806.84 306.08,-806.84 306.08,-806.84 300.08,-806.84 294.08,-800.84 294.08,-794.84 294.08,-794.84 294.08,-778.04 294.08,-778.04 294.08,-772.04 300.08,-766.04 306.08,-766.04 306.08,-766.04 410.24,-766.04 410.24,-766.04 416.24,-766.04 422.24,-772.04 422.24,-778.04 422.24,-778.04 422.24,-794.84 422.24,-794.84 422.24,-800.84 416.24,-806.84 410.24,-806.84"/>
+<text xml:space="preserve" text-anchor="middle" x="358.16" y="-781.64" font-family="Pretendard" font-size="16.00" fill="#303833">인식 탭 열기</text>
+</g>
+
+<g id="cheonha-1-node2" class="node">
+<title>source</title>
+<polygon fill="none" stroke="#8c948e" points="358.16,-725.04 242.6,-691.44 358.16,-657.84 473.72,-691.44 358.16,-725.04"/>
+<text xml:space="preserve" text-anchor="middle" x="358.16" y="-686.64" font-family="Pretendard" font-size="16.00" fill="#303833">사진 가져오기</text>
+</g>
+
+<g id="cheonha-1-node3" class="node">
+<title>camera</title>
+<polygon fill="none" stroke="#8c948e" points="185.08,-592.24 61.24,-592.24 61.24,-546.16 185.08,-546.16 185.08,-592.24"/>
+<text xml:space="preserve" text-anchor="middle" x="123.16" y="-564.4" font-family="Pretendard" font-size="16.00" fill="#303833">카메라 촬영</text>
+</g>
+
+<g id="cheonha-1-node4" class="node">
+<title>album</title>
+<polygon fill="none" stroke="#8c948e" points="352,-592.24 212.32,-592.24 212.32,-546.16 352,-546.16 352,-592.24"/>
+<text xml:space="preserve" text-anchor="middle" x="282.16" y="-564.4" font-family="Pretendard" font-size="16.00" fill="#303833">앨범에서 선택</text>
+</g>
+
+<g id="cheonha-1-node5" class="node">
+<title>analyze</title>
+<polygon fill="none" stroke="#8c948e" points="245.32,-505.16 61,-505.16 61,-459.08 245.32,-459.08 245.32,-505.16"/>
+<text xml:space="preserve" text-anchor="middle" x="153.16" y="-477.32" font-family="Pretendard" font-size="16.00" fill="#303833">사진 확인·분석 요청</text>
+</g>
+
+<g id="cheonha-1-node6" class="node">
+<title>success</title>
+<polygon fill="none" stroke="#8c948e" points="153.16,-393.48 4.48,-359.88 153.16,-326.28 301.84,-359.88 153.16,-393.48"/>
+<text xml:space="preserve" text-anchor="middle" x="153.16" y="-355.08" font-family="Pretendard" font-size="16.00" fill="#303833">분석에 성공했나요?</text>
+</g>
+
+<g id="cheonha-1-node7" class="node">
+<title>retry</title>
+<polygon fill="none" stroke="#8c948e" points="431.32,-260.68 247,-260.68 247,-214.6 431.32,-214.6 431.32,-260.68"/>
+<text xml:space="preserve" text-anchor="middle" x="339.16" y="-232.84" font-family="Pretendard" font-size="16.00" fill="#303833">오류 확인·다시 선택</text>
+</g>
+
+<g id="cheonha-1-node8" class="node">
+<title>result</title>
+<polygon fill="none" stroke="#8c948e" points="220.32,-260.68 0,-260.68 0,-214.6 220.32,-214.6 220.32,-260.68"/>
+<text xml:space="preserve" text-anchor="middle" x="110.16" y="-232.84" font-family="Pretendard" font-size="16.00" fill="#303833">읽은 글자·일치 유적 확인</text>
+</g>
+
+<g id="cheonha-1-node9" class="node">
+<title>matched</title>
+<polygon fill="none" stroke="#8c948e" points="291.16,-173.6 126.28,-140 291.16,-106.4 456.04,-140 291.16,-173.6"/>
+<text xml:space="preserve" text-anchor="middle" x="291.16" y="-135.2" font-family="Pretendard" font-size="16.00" fill="#303833">선택할 유적이 있나요?</text>
+</g>
+
+<g id="cheonha-1-node10" class="node">
+<title>site</title>
+<path fill="none" stroke="#8c948e" d="M359.08,-40.8C359.08,-40.8 223.24,-40.8 223.24,-40.8 217.24,-40.8 211.24,-34.8 211.24,-28.8 211.24,-28.8 211.24,-12 211.24,-12 211.24,-6 217.24,0 223.24,0 223.24,0 359.08,0 359.08,0 365.08,0 371.08,-6 371.08,-12 371.08,-12 371.08,-28.8 371.08,-28.8 371.08,-34.8 365.08,-40.8 359.08,-40.8"/>
+<text xml:space="preserve" text-anchor="middle" x="291.16" y="-15.6" font-family="Pretendard" font-size="16.00" fill="#303833">해당 유적 상세로</text>
+</g>
+</g>
+</svg>
+</div></article>
+<article class="ux-flow-module" id="flow-cheonha-2"><h5>유적 상세 · 관련 유산 · 전용 AI 대화</h5><div class="ux-flowchart" style="--flow-natural-width:601px"><svg role="img" aria-labelledby="cheonha-flow-2-title" width="601pt" height="858pt"
+ viewBox="0.00 0.00 601.00 858.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="cheonha-2-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 842.52)">
+<title id="cheonha-flow-2-title">유적 상세 · 관련 유산 · 전용 AI 대화</title>
+<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-842.52 584.88,-842.52 584.88,15.84 -15.84,15.84"/>
+
+<g id="cheonha-2-edge1" class="edge">
+<title>start&#45;&gt;summary</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M228.04,-785.74C228.04,-775.65 228.04,-763.13 228.04,-751.92"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="229.97,-752.01 228.04,-746.51 226.12,-752.01 229.97,-752.01"/>
+</g>
+
+<g id="cheonha-2-edge2" class="edge">
+<title>summary&#45;&gt;choose</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M228.04,-698.66C228.04,-688.6 228.04,-676.4 228.04,-664.85"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="229.97,-665.01 228.04,-659.51 226.12,-665.01 229.97,-665.01"/>
+</g>
+
+<g id="cheonha-2-edge3" class="edge">
+<title>choose&#45;&gt;about</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M198.32,-598.67C163.07,-569.59 109.04,-525 109.04,-525 109.04,-525 100.22,-491.19 93.5,-465.46"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="95.44,-465.27 92.19,-460.43 91.71,-466.24 95.44,-465.27"/>
+<text xml:space="preserve" text-anchor="start" x="178.7" y="-552.6" font-family="Pretendard" font-size="13.00" fill="#626d65">설명</text>
+</g>
+
+<g id="cheonha-2-edge4" class="edge">
+<title>choose&#45;&gt;items</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M228.04,-590.34C228.04,-572.05 228.04,-549.49 228.04,-531.87"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="229.97,-532 228.04,-526.5 226.12,-532 229.97,-532"/>
+<text xml:space="preserve" text-anchor="start" x="250.17" y="-552.6" font-family="Pretendard" font-size="13.00" fill="#626d65">관련 문화유산</text>
+</g>
+
+<g id="cheonha-2-edge6" class="edge">
+<title>choose&#45;&gt;chat</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M271.98,-602.56C303.36,-587.83 340.04,-570.6 340.04,-570.6 340.04,-570.6 380.71,-547.87 414.89,-528.76"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="415.7,-530.51 419.56,-526.15 413.82,-527.15 415.7,-530.51"/>
+<text xml:space="preserve" text-anchor="start" x="401.15" y="-552.6" font-family="Pretendard" font-size="13.00" fill="#626d65">AI에게 질문</text>
+</g>
+
+<g id="cheonha-2-edge12" class="edge">
+<title>about&#45;&gt;end</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M86.38,-412.5C86.96,-375.29 88.04,-304.72 88.04,-304.72 88.04,-304.72 88.04,-304.72 88.04,-139 88.04,-139 139.31,-80.46 169.51,-45.99"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="170.73,-47.51 172.9,-42.11 167.83,-44.98 170.73,-47.51"/>
+</g>
+
+<g id="cheonha-2-edge5" class="edge">
+<title>items&#45;&gt;item</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M227.7,-478.45C227.15,-442.66 226.08,-372.84 225.48,-333.48"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="227.41,-333.8 225.4,-328.33 223.56,-333.86 227.41,-333.8"/>
+</g>
+
+<g id="cheonha-2-edge13" class="edge">
+<title>item&#45;&gt;end</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M222.37,-280.65C216.19,-229.47 200.89,-102.9 194.23,-47.77"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="196.16,-47.68 193.58,-42.45 192.33,-48.14 196.16,-47.68"/>
+</g>
+
+<g id="cheonha-2-edge7" class="edge">
+<title>chat&#45;&gt;question</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M461.04,-478.58C461.04,-456.89 461.04,-423.85 461.04,-400.07"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="462.97,-400.18 461.04,-394.68 459.12,-400.18 462.97,-400.18"/>
+</g>
+
+<g id="cheonha-2-edge8" class="edge">
+<title>question&#45;&gt;answer</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M439.9,-346.42C418.86,-324.17 386.55,-289.98 363.98,-266.09"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="365.43,-264.82 360.26,-262.15 362.63,-267.47 365.43,-264.82"/>
+</g>
+
+<g id="cheonha-2-edge9" class="edge">
+<title>answer&#45;&gt;next</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M341.75,-214.46C343.51,-203.94 345.66,-191.06 347.67,-179.05"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="349.54,-179.57 348.55,-173.83 345.74,-178.93 349.54,-179.57"/>
+</g>
+
+<g id="cheonha-2-edge10" class="edge">
+<title>next&#45;&gt;question</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M385.41,-165.3C413.08,-186.74 449.04,-214.6 449.04,-214.6 449.04,-214.6 455.31,-295.13 458.78,-339.8"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="456.84,-339.69 459.19,-345.02 460.68,-339.39 456.84,-339.69"/>
+<text xml:space="preserve" text-anchor="start" x="466.14" y="-232.44" font-family="Pretendard" font-size="13.00" fill="#626d65">예</text>
+</g>
+
+<g id="cheonha-2-edge11" class="edge">
+<title>next&#45;&gt;end</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M321.05,-115.2C292.8,-94.82 252.31,-65.6 224.05,-45.21"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="225.26,-43.71 219.67,-42.05 223,-46.83 225.26,-43.71"/>
+<text xml:space="preserve" text-anchor="start" x="294.3" y="-68.4" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
+</g>
+
+<g id="cheonha-2-node1" class="node">
+<title>start</title>
+<path fill="none" stroke="#8c948e" d="M288.04,-826.68C288.04,-826.68 168.04,-826.68 168.04,-826.68 162.04,-826.68 156.04,-820.68 156.04,-814.68 156.04,-814.68 156.04,-797.88 156.04,-797.88 156.04,-791.88 162.04,-785.88 168.04,-785.88 168.04,-785.88 288.04,-785.88 288.04,-785.88 294.04,-785.88 300.04,-791.88 300.04,-797.88 300.04,-797.88 300.04,-814.68 300.04,-814.68 300.04,-820.68 294.04,-826.68 288.04,-826.68"/>
+<text xml:space="preserve" text-anchor="middle" x="228.04" y="-801.48" font-family="Pretendard" font-size="16.00" fill="#303833">유적 상세 열기</text>
+</g>
+
+<g id="cheonha-2-node2" class="node">
+<title>summary</title>
+<polygon fill="none" stroke="#8c948e" points="342.16,-744.88 113.92,-744.88 113.92,-698.8 342.16,-698.8 342.16,-744.88"/>
+<text xml:space="preserve" text-anchor="middle" x="228.04" y="-717.04" font-family="Pretendard" font-size="16.00" fill="#303833">사진·이름·시대·소개 확인</text>
+</g>
+
+<g id="cheonha-2-node3" class="node">
+<title>choose</title>
+<polygon fill="none" stroke="#8c948e" points="228.04,-657.8 109.24,-624.2 228.04,-590.6 346.84,-624.2 228.04,-657.8"/>
+<text xml:space="preserve" text-anchor="middle" x="228.04" y="-619.4" font-family="Pretendard" font-size="16.00" fill="#303833">더 살펴볼 내용</text>
+</g>
+
+<g id="cheonha-2-node4" class="node">
+<title>about</title>
+<polygon fill="none" stroke="#8c948e" points="172.08,-458.92 0,-458.92 0,-412.84 172.08,-412.84 172.08,-458.92"/>
+<text xml:space="preserve" text-anchor="middle" x="86.04" y="-431.08" font-family="Pretendard" font-size="16.00" fill="#303833">ABOUT 펼치기·접기</text>
+</g>
+
+<g id="cheonha-2-node5" class="node">
+<title>items</title>
+<polygon fill="none" stroke="#8c948e" points="333.88,-525 122.2,-525 122.2,-478.92 333.88,-478.92 333.88,-525"/>
+<text xml:space="preserve" text-anchor="middle" x="228.04" y="-497.16" font-family="Pretendard" font-size="16.00" fill="#303833">유적 안의 문화유산 선택</text>
+</g>
+
+<g id="cheonha-2-node6" class="node">
+<title>item</title>
+<polygon fill="none" stroke="#8c948e" points="333.04,-326.76 117.04,-326.76 117.04,-280.68 333.04,-280.68 333.04,-326.76"/>
+<text xml:space="preserve" text-anchor="middle" x="225.04" y="-298.92" font-family="Pretendard" font-size="16.00" fill="#303833">문화유산 사진·상세 해설</text>
+</g>
+
+<g id="cheonha-2-node7" class="node">
+<title>chat</title>
+<polygon fill="none" stroke="#8c948e" points="561.12,-525 360.96,-525 360.96,-478.92 561.12,-478.92 561.12,-525"/>
+<text xml:space="preserve" text-anchor="middle" x="461.04" y="-497.16" font-family="Pretendard" font-size="16.00" fill="#303833">해당 유적 전용 AI 대화</text>
+</g>
+
+<g id="cheonha-2-node8" class="node">
+<title>question</title>
+<polygon fill="none" stroke="#8c948e" points="569.04,-392.84 353.04,-392.84 353.04,-346.76 569.04,-346.76 569.04,-392.84"/>
+<text xml:space="preserve" text-anchor="middle" x="461.04" y="-365" font-family="Pretendard" font-size="16.00" fill="#303833">추천 질문 또는 직접 입력</text>
+</g>
+
+<g id="cheonha-2-node9" class="node">
+<title>answer</title>
+<polygon fill="none" stroke="#8c948e" points="435.96,-260.68 240.12,-260.68 240.12,-214.6 435.96,-214.6 435.96,-260.68"/>
+<text xml:space="preserve" text-anchor="middle" x="338.04" y="-232.84" font-family="Pretendard" font-size="16.00" fill="#303833">해당 유적에 대한 답변</text>
+</g>
+
+<g id="cheonha-2-node10" class="node">
+<title>next</title>
+<polygon fill="none" stroke="#8c948e" points="354.04,-173.6 232,-140 354.04,-106.4 476.08,-140 354.04,-173.6"/>
+<text xml:space="preserve" text-anchor="middle" x="354.04" y="-135.2" font-family="Pretendard" font-size="16.00" fill="#303833">더 물어볼까요?</text>
+</g>
+
+<g id="cheonha-2-node11" class="node">
+<title>end</title>
+<path fill="none" stroke="#8c948e" d="M283.08,-40.8C283.08,-40.8 99,-40.8 99,-40.8 93,-40.8 87,-34.8 87,-28.8 87,-28.8 87,-12 87,-12 87,-6 93,0 99,0 99,0 283.08,0 283.08,0 289.08,0 295.08,-6 295.08,-12 295.08,-12 295.08,-28.8 295.08,-28.8 295.08,-34.8 289.08,-40.8 283.08,-40.8"/>
+<text xml:space="preserve" text-anchor="middle" x="191.04" y="-15.6" font-family="Pretendard" font-size="16.00" fill="#303833">상세 탐색으로 돌아가기</text>
+</g>
+</g>
+</svg>
+</div></article>
+<article class="ux-flow-module" id="flow-cheonha-3"><h5>AI 가이드 · 음성 질문 · 이어지는 대화</h5><div class="ux-flowchart" style="--flow-natural-width:716px"><svg role="img" aria-labelledby="cheonha-flow-3-title" width="716pt" height="859pt"
+ viewBox="0.00 0.00 716.00 859.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="cheonha-3-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 843.16)">
+<title id="cheonha-flow-3-title">AI 가이드 · 음성 질문 · 이어지는 대화</title>
+<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-843.16 699.84,-843.16 699.84,15.84 -15.84,15.84"/>
+
+<g id="cheonha-3-edge1" class="edge">
+<title>start&#45;&gt;method</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M248,-786.2C248,-776.39 248,-764.18 248,-752.55"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="249.93,-752.65 248,-747.15 246.08,-752.65 249.93,-752.65"/>
+</g>
+
+<g id="cheonha-3-edge2" class="edge">
+<title>method&#45;&gt;suggest</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M199.63,-696.13C148.76,-680.57 76,-658.32 76,-658.32 76,-658.32 74.04,-592.84 72.87,-553.53"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="74.8,-553.78 72.71,-548.34 70.95,-553.9 74.8,-553.78"/>
+<text xml:space="preserve" text-anchor="start" x="94.88" y="-640.32" font-family="Pretendard" font-size="13.00" fill="#626d65">추천 질문</text>
+</g>
+
+<g id="cheonha-3-edge3" class="edge">
+<title>method&#45;&gt;text</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M240.6,-680.66C233.55,-651.8 224,-612.72 224,-612.72 224,-612.72 204,-480.56 204,-480.56 204,-480.56 204,-413.36 204,-413.36 204,-413.36 222.57,-379.45 236.61,-353.82"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="238.28,-354.78 239.23,-349.03 234.9,-352.93 238.28,-354.78"/>
+<text xml:space="preserve" text-anchor="start" x="229.25" y="-518.4" font-family="Pretendard" font-size="13.00" fill="#626d65">입력</text>
+</g>
+
+<g id="cheonha-3-edge4" class="edge">
+<title>method&#45;&gt;voice</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M264.16,-683.94C275.73,-664.61 291.28,-638.64 303.03,-619.01"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="304.68,-620.02 305.85,-614.31 301.37,-618.04 304.68,-620.02"/>
+<text xml:space="preserve" text-anchor="start" x="311.53" y="-640.32" font-family="Pretendard" font-size="13.00" fill="#626d65">말하기</text>
+</g>
+
+<g id="cheonha-3-edge8" class="edge">
+<title>suggest&#45;&gt;answer</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M81.63,-500.2C105.78,-444.04 167,-301.68 167,-301.68 167,-301.68 193.24,-282.22 216.56,-264.92"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="217.43,-266.68 220.7,-261.85 215.13,-263.58 217.43,-266.68"/>
+</g>
+
+<g id="cheonha-3-edge9" class="edge">
+<title>text&#45;&gt;answer</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M252,-301.37C252,-291.09 252,-278.77 252,-267.78"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="253.93,-268 252,-262.5 250.08,-268 253.93,-268"/>
+</g>
+
+<g id="cheonha-3-edge5" class="edge">
+<title>voice&#45;&gt;recognized</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M324.54,-566.44C329.87,-540.34 338,-500.56 338,-500.56 338,-500.56 342.16,-492.75 347.27,-483.15"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="348.84,-484.3 349.72,-478.54 345.44,-482.49 348.84,-484.3"/>
+</g>
+
+<g id="cheonha-3-edge7" class="edge">
+<title>recognized&#45;&gt;text</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M340.42,-418.98C321.78,-399.32 296.62,-372.78 277.91,-353.04"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="279.41,-351.84 274.23,-349.17 276.62,-354.48 279.41,-351.84"/>
+<text xml:space="preserve" text-anchor="start" x="336.33" y="-375.36" font-family="Pretendard" font-size="13.00" fill="#626d65">인식된 문장</text>
+</g>
+
+<g id="cheonha-3-edge6" class="edge">
+<title>recognized&#45;&gt;voice</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M356.36,-478.64C347.26,-507.61 335,-546.64 335,-546.64 335,-546.64 332.92,-552.47 330.31,-559.78"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="328.52,-559.07 328.48,-564.9 332.15,-560.37 328.52,-559.07"/>
+<text xml:space="preserve" text-anchor="start" x="365.52" y="-518.4" font-family="Pretendard" font-size="13.00" fill="#626d65">재시도</text>
+</g>
+
+<g id="cheonha-3-edge10" class="edge">
+<title>answer&#45;&gt;next</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M292.56,-214.22C317.63,-200.36 349.95,-182.49 376.39,-167.87"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="377.21,-169.62 381.09,-165.28 375.34,-166.25 377.21,-169.62"/>
+</g>
+
+<g id="cheonha-3-edge11" class="edge">
+<title>next&#45;&gt;method</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M459.76,-166.38C498.57,-194.71 556,-236.64 556,-236.64 556,-590.68 556,-590.68 556,-590.68 556,-590.68 384.16,-657.76 297.19,-691.72"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="296.52,-689.91 292.09,-693.71 297.92,-693.5 296.52,-689.91"/>
+<text xml:space="preserve" text-anchor="start" x="579.38" y="-375.36" font-family="Pretendard" font-size="13.00" fill="#626d65">예·이전 대화 유지</text>
+</g>
+
+<g id="cheonha-3-edge12" class="edge">
+<title>next&#45;&gt;end</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M425,-105.93C425,-87.46 425,-64.76 425,-47.54"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="426.93,-47.86 425,-42.36 423.08,-47.86 426.93,-47.86"/>
+<text xml:space="preserve" text-anchor="start" x="441.88" y="-68.4" font-family="Pretendard" font-size="13.00" fill="#626d65">아니요</text>
+</g>
+
+<g id="cheonha-3-node1" class="node">
+<title>start</title>
+<path fill="none" stroke="#8c948e" d="M300.08,-827.32C300.08,-827.32 195.92,-827.32 195.92,-827.32 189.92,-827.32 183.92,-821.32 183.92,-815.32 183.92,-815.32 183.92,-798.52 183.92,-798.52 183.92,-792.52 189.92,-786.52 195.92,-786.52 195.92,-786.52 300.08,-786.52 300.08,-786.52 306.08,-786.52 312.08,-792.52 312.08,-798.52 312.08,-798.52 312.08,-815.32 312.08,-815.32 312.08,-821.32 306.08,-827.32 300.08,-827.32"/>
+<text xml:space="preserve" text-anchor="middle" x="248" y="-802.12" font-family="Pretendard" font-size="16.00" fill="#303833">AI 가이드 탭</text>
+</g>
+
+<g id="cheonha-3-node2" class="node">
+<title>method</title>
+<polygon fill="none" stroke="#8c948e" points="248,-745.52 159.08,-711.92 248,-678.32 336.92,-711.92 248,-745.52"/>
+<text xml:space="preserve" text-anchor="middle" x="248" y="-707.12" font-family="Pretendard" font-size="16.00" fill="#303833">질문 방법</text>
+</g>
+
+<g id="cheonha-3-node3" class="node">
+<title>suggest</title>
+<polygon fill="none" stroke="#8c948e" points="144,-546.64 0,-546.64 0,-500.56 144,-500.56 144,-546.64"/>
+<text xml:space="preserve" text-anchor="middle" x="72" y="-518.8" font-family="Pretendard" font-size="16.00" fill="#303833">추천 질문 선택</text>
+</g>
+
+<g id="cheonha-3-node4" class="node">
+<title>text</title>
+<polygon fill="none" stroke="#8c948e" points="324,-347.76 180,-347.76 180,-301.68 324,-301.68 324,-347.76"/>
+<text xml:space="preserve" text-anchor="middle" x="252" y="-319.92" font-family="Pretendard" font-size="16.00" fill="#303833">질문 직접 입력</text>
+</g>
+
+<g id="cheonha-3-node5" class="node">
+<title>voice</title>
+<polygon fill="none" stroke="#8c948e" points="402.08,-612.72 237.92,-612.72 237.92,-566.64 402.08,-566.64 402.08,-612.72"/>
+<text xml:space="preserve" text-anchor="middle" x="320" y="-584.88" font-family="Pretendard" font-size="16.00" fill="#303833">마이크·음성 인식</text>
+</g>
+
+<g id="cheonha-3-node6" class="node">
+<title>recognized</title>
+<polygon fill="none" stroke="#8c948e" points="366,-480.56 217.32,-446.96 366,-413.36 514.68,-446.96 366,-480.56"/>
+<text xml:space="preserve" text-anchor="middle" x="366" y="-442.16" font-family="Pretendard" font-size="16.00" fill="#303833">음성이 인식됐나요?</text>
+</g>
+
+<g id="cheonha-3-node7" class="node">
+<title>answer</title>
+<polygon fill="none" stroke="#8c948e" points="316.08,-260.68 187.92,-260.68 187.92,-214.6 316.08,-214.6 316.08,-260.68"/>
+<text xml:space="preserve" text-anchor="middle" x="252" y="-232.84" font-family="Pretendard" font-size="16.00" fill="#303833">AI 답변 확인</text>
+</g>
+
+<g id="cheonha-3-node8" class="node">
+<title>next</title>
+<polygon fill="none" stroke="#8c948e" points="425,-173.6 273.08,-140 425,-106.4 576.92,-140 425,-173.6"/>
+<text xml:space="preserve" text-anchor="middle" x="425" y="-135.2" font-family="Pretendard" font-size="16.00" fill="#303833">추가 질문이 있나요?</text>
+</g>
+
+<g id="cheonha-3-node9" class="node">
+<title>end</title>
+<path fill="none" stroke="#8c948e" d="M485,-40.8C485,-40.8 365,-40.8 365,-40.8 359,-40.8 353,-34.8 353,-28.8 353,-28.8 353,-12 353,-12 353,-6 359,0 365,0 365,0 485,0 485,0 491,0 497,-6 497,-12 497,-12 497,-28.8 497,-28.8 497,-34.8 491,-40.8 485,-40.8"/>
+<text xml:space="preserve" text-anchor="middle" x="425" y="-15.6" font-family="Pretendard" font-size="16.00" fill="#303833">대화 확인 완료</text>
+</g>
+</g>
+</svg>
+</div></article>
+<article class="ux-flow-module" id="flow-cheonha-4"><h5>컬렉션 · 방문 기록 · 상세 다시 보기</h5><div class="ux-flowchart" style="--flow-natural-width:498px"><svg role="img" aria-labelledby="cheonha-flow-4-title" width="498pt" height="578pt"
+ viewBox="0.00 0.00 498.00 578.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="cheonha-4-graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 562.36)">
+<title id="cheonha-flow-4-title">컬렉션 · 방문 기록 · 상세 다시 보기</title>
+<polygon fill="white" stroke="none" points="-15.84,15.84 -15.84,-562.36 481.72,-562.36 481.72,15.84 -15.84,15.84"/>
+
+<g id="cheonha-4-edge1" class="edge">
+<title>start&#45;&gt;list</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M151.92,-505.58C151.92,-495.49 151.92,-482.97 151.92,-471.76"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="153.85,-471.85 151.92,-466.35 150,-471.85 153.85,-471.85"/>
+</g>
+
+<g id="cheonha-4-edge2" class="edge">
+<title>list&#45;&gt;exists</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M151.92,-418.5C151.92,-408.44 151.92,-396.24 151.92,-384.69"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="153.85,-384.85 151.92,-379.35 150,-384.85 153.85,-384.85"/>
+</g>
+
+<g id="cheonha-4-edge3" class="edge">
+<title>exists&#45;&gt;empty</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M136.51,-313.63C126.47,-294.47 113.46,-269.63 103.58,-250.77"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="105.51,-250.31 101.25,-246.33 102.1,-252.1 105.51,-250.31"/>
+<text xml:space="preserve" text-anchor="start" x="139.44" y="-272.44" font-family="Pretendard" font-size="13.00" fill="#626d65">없음</text>
+</g>
+
+<g id="cheonha-4-edge4" class="edge">
+<title>exists&#45;&gt;choose</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M176.7,-315.45C194.38,-295.77 218.04,-269.42 235.62,-249.86"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="236.79,-251.43 239.04,-246.05 233.93,-248.85 236.79,-251.43"/>
+<text xml:space="preserve" text-anchor="start" x="237.15" y="-272.44" font-family="Pretendard" font-size="13.00" fill="#626d65">있음</text>
+</g>
+
+<g id="cheonha-4-edge5" class="edge">
+<title>choose&#45;&gt;site</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M259.92,-198.45C259.92,-188.17 259.92,-175.85 259.92,-164.86"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="261.85,-165.08 259.92,-159.58 258,-165.08 261.85,-165.08"/>
+</g>
+
+<g id="cheonha-4-edge6" class="edge">
+<title>site&#45;&gt;chat</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M199.45,-111.22C172.58,-101.23 146.92,-91.68 146.92,-91.68 146.92,-91.68 146.92,-66.08 146.92,-66.08 146.92,-66.08 148.44,-60.25 150.36,-52.94"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="152.16,-53.66 151.69,-47.85 148.43,-52.69 152.16,-53.66"/>
+<text xml:space="preserve" text-anchor="start" x="165.79" y="-73.68" font-family="Pretendard" font-size="13.00" fill="#626d65">추가 질문</text>
+</g>
+
+<g id="cheonha-4-edge7" class="edge">
+<title>site&#45;&gt;end</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M295.24,-111.22C310.93,-101.23 325.92,-91.68 325.92,-91.68 325.92,-91.68 341.89,-68.2 355.01,-48.91"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="356.35,-50.36 357.85,-44.73 353.16,-48.2 356.35,-50.36"/>
+<text xml:space="preserve" text-anchor="start" x="357.36" y="-73.68" font-family="Pretendard" font-size="13.00" fill="#626d65">뒤로</text>
+</g>
+
+<g id="cheonha-4-edge8" class="edge">
+<title>chat&#45;&gt;site</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M195.91,-46.54C212.8,-56.53 228.92,-66.08 228.92,-66.08 228.92,-66.08 238.33,-86.62 246.78,-105.06"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="244.99,-105.76 249.03,-109.96 248.49,-104.16 244.99,-105.76"/>
+<text xml:space="preserve" text-anchor="start" x="258.71" y="-73.68" font-family="Pretendard" font-size="13.00" fill="#626d65">대화 닫기</text>
+</g>
+
+<g id="cheonha-4-node1" class="node">
+<title>start</title>
+<path fill="none" stroke="#8c948e" d="M193.92,-546.52C193.92,-546.52 109.92,-546.52 109.92,-546.52 103.92,-546.52 97.92,-540.52 97.92,-534.52 97.92,-534.52 97.92,-517.72 97.92,-517.72 97.92,-511.72 103.92,-505.72 109.92,-505.72 109.92,-505.72 193.92,-505.72 193.92,-505.72 199.92,-505.72 205.92,-511.72 205.92,-517.72 205.92,-517.72 205.92,-534.52 205.92,-534.52 205.92,-540.52 199.92,-546.52 193.92,-546.52"/>
+<text xml:space="preserve" text-anchor="middle" x="151.92" y="-521.32" font-family="Pretendard" font-size="16.00" fill="#303833">컬렉션 탭</text>
+</g>
+
+<g id="cheonha-4-node2" class="node">
+<title>list</title>
+<polygon fill="none" stroke="#8c948e" points="249.84,-464.72 54,-464.72 54,-418.64 249.84,-418.64 249.84,-464.72"/>
+<text xml:space="preserve" text-anchor="middle" x="151.92" y="-436.88" font-family="Pretendard" font-size="16.00" fill="#303833">방문한 유적 목록 확인</text>
+</g>
+
+<g id="cheonha-4-node3" class="node">
+<title>exists</title>
+<polygon fill="none" stroke="#8c948e" points="151.92,-377.64 0,-344.04 151.92,-310.44 303.84,-344.04 151.92,-377.64"/>
+<text xml:space="preserve" text-anchor="middle" x="151.92" y="-339.24" font-family="Pretendard" font-size="16.00" fill="#303833">방문 기록이 있나요?</text>
+</g>
+
+<g id="cheonha-4-node4" class="node">
+<title>empty</title>
+<polygon fill="none" stroke="#8c948e" points="153,-244.84 24.84,-244.84 24.84,-198.76 153,-198.76 153,-244.84"/>
+<text xml:space="preserve" text-anchor="middle" x="88.92" y="-217" font-family="Pretendard" font-size="16.00" fill="#303833">빈 기록 안내</text>
+</g>
+
+<g id="cheonha-4-node5" class="node">
+<title>choose</title>
+<polygon fill="none" stroke="#8c948e" points="339.84,-244.84 180,-244.84 180,-198.76 339.84,-198.76 339.84,-244.84"/>
+<text xml:space="preserve" text-anchor="middle" x="259.92" y="-217" font-family="Pretendard" font-size="16.00" fill="#303833">방문한 유적 선택</text>
+</g>
+
+<g id="cheonha-4-node6" class="node">
+<title>site</title>
+<polygon fill="none" stroke="#8c948e" points="352.08,-157.76 167.76,-157.76 167.76,-111.68 352.08,-111.68 352.08,-157.76"/>
+<text xml:space="preserve" text-anchor="middle" x="259.92" y="-129.92" font-family="Pretendard" font-size="16.00" fill="#303833">유적 상세·관련 유산</text>
+</g>
+
+<g id="cheonha-4-node7" class="node">
+<title>chat</title>
+<polygon fill="none" stroke="#8c948e" points="240,-46.08 75.84,-46.08 75.84,0 240,0 240,-46.08"/>
+<text xml:space="preserve" text-anchor="middle" x="157.92" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">해당 유적 AI 대화</text>
+</g>
+
+<g id="cheonha-4-node8" class="node">
+<title>end</title>
+<path fill="none" stroke="#8c948e" d="M453.88,-43.44C453.88,-43.44 289.96,-43.44 289.96,-43.44 283.96,-43.44 277.96,-37.44 277.96,-31.44 277.96,-31.44 277.96,-14.64 277.96,-14.64 277.96,-8.64 283.96,-2.64 289.96,-2.64 289.96,-2.64 453.88,-2.64 453.88,-2.64 459.88,-2.64 465.88,-8.64 465.88,-14.64 465.88,-14.64 465.88,-31.44 465.88,-31.44 465.88,-37.44 459.88,-43.44 453.88,-43.44"/>
+<text xml:space="preserve" text-anchor="middle" x="371.92" y="-18.24" font-family="Pretendard" font-size="16.00" fill="#303833">컬렉션으로 돌아가기</text>
+</g>
+</g>
+</svg>
+</div></article></div></div>
 <div class="ux-annotations"><div class="ux-block-head"><div><h4>화면별 구성 기준</h4></div><button class="ux-guide-toggle" type="button" aria-pressed="false">정렬 가이드 켜기</button></div><div class="ux-annotation-grid">
 <article class="ux-annotated"><h5>유적 상세</h5><div class="ux-annotated__body"><div class="ux-screen"><button class="screen-definition__open" type="button" data-screen-preview="screen-definitions/cheonha/02.png" data-screen-title="유적 상세" aria-label="유적 상세 크게 보기"><img src="screen-definitions/cheonha/02.png" alt="천하유적 유적 상세" width="390" height="844" loading="lazy"></button><div class="ux-screen__guides" aria-hidden="true"></div>
 <span class="ux-pin" style="left:89.0%;top:32.0%" aria-hidden="true">A</span>
