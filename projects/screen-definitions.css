@@ -132,3 +132,6 @@
 .ux-chart-dialog__head h3{font-family:Pretendard,sans-serif;font-size:17px;font-weight:600;line-height:1.5;letter-spacing:-.02em;margin:0}
 .ux-chart-dialog__head button{font:inherit;font-size:13px;color:inherit;background:#fff;border:1px solid #e0e5e0;padding:6px 10px;cursor:pointer}
 .ux-chart-dialog .ux-unified-chart{flex:1;min-height:0;height:auto;overflow:auto;overscroll-behavior:contain;background:#fff;cursor:zoom-in}
+
+/* The evidence section follows the page background; only chart canvases are white. */
+.screen-definition.ux-evidence{background:transparent}
