@@ -122,3 +122,10 @@ html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::
 .pv-desktop .pv-explanation{grid-column:1;grid-row:2;display:block}
 .pv-desktop .pv-explanation .pv-rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 @media(max-width:650px){.pv-application,.pv-explanation{grid-column:1;grid-row:auto;position:static}.pv-desktop .pv-explanation .pv-rules{grid-template-columns:1fr}}
+
+.pv-application{grid-column:1;grid-row:1}
+.pv-explanation{grid-column:2;grid-row:1}
+.pv-zone[role=button]{cursor:pointer;pointer-events:all}
+.pv-zone[role=button]:focus-visible{outline:3px solid var(--pv-accent);outline-offset:3px}
+.pv-selected .pv-zone.pv-active>rect,.pv-selected .pv-zone.pv-active>circle:not(.pv-marker){stroke:var(--pv-accent);stroke-width:4;fill:color-mix(in srgb,var(--pv-accent) 12%,transparent)}
+@media(max-width:650px){.pv-application,.pv-explanation{grid-column:1;grid-row:auto}}

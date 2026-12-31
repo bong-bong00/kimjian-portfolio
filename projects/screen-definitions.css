@@ -148,7 +148,7 @@
 /* Same numbered regions and plain specification table as the Figma collection. */
 .ux-evidence .ux-annotation-grid{grid-template-columns:1fr;gap:56px}
 .ux-evidence .ux-spec-sheet .ux-annotated__body{grid-template-columns:minmax(200px,280px) minmax(0,1fr);gap:70px;align-items:start;padding:0 24px}
-.ux-evidence .ux-spec-sheet .ux-screen>img{display:block;width:100%;height:auto;box-shadow:0 2px 8px #0000001f;background:white}
+.ux-evidence .ux-spec-sheet .ux-screen>img{display:block;width:100%;height:auto;box-shadow:none;background:white}
 .ux-evidence .ux-spec-sheet .ux-pin{width:28px;height:28px;font-size:16px;font-weight:700;background:#db2938;border:2px solid white;box-shadow:none}
 .ux-spec-description{font-size:14px;line-height:1.55;color:inherit}
 .ux-spec-description table{width:100%;border-collapse:collapse;table-layout:fixed}
