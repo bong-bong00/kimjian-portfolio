@@ -26,3 +26,50 @@
     }
   }
 })();
+
+// Connect the matching changed regions across the three comparison stages.
+(() => {
+  const ns = 'http://www.w3.org/2000/svg';
+  document.querySelectorAll('.revision-stages').forEach((group, index) => {
+    const overlay = group.querySelector('.revision-arrows');
+    const stages = [...group.querySelectorAll('.revision-stage')];
+    if (!overlay || stages.length !== 3) return;
+    const markerId = `revision-arrow-${index}`;
+    const draw = () => {
+      const origin = group.getBoundingClientRect();
+      overlay.setAttribute('viewBox', `0 0 ${origin.width} ${origin.height}`);
+      overlay.innerHTML = `<defs><marker id="${markerId}" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><polygon points="0 0,7 3.5,0 7"/></marker></defs>`;
+      const endpoint = (stage, number, outgoing, vertical) => {
+        const image = stage.querySelector('.revision-polished');
+        const viewport = stage.querySelector('.revision-viewport').getBoundingClientRect();
+        if (!image.complete || !image.naturalWidth) return null;
+        const bounds = image.getBoundingClientRect();
+        const [x,y,w,h] = JSON.parse(stage.dataset.changeBoxes)[number];
+        const left = bounds.left + x*bounds.width;
+        const right = left + w*bounds.width;
+        const top = bounds.top + y*bounds.height;
+        const bottom = top + h*bounds.height;
+        if (top > viewport.bottom || bottom < viewport.top) return null;
+        return vertical ? {x:(left+right)/2-origin.left,y:(outgoing?Math.min(bottom,viewport.bottom):Math.max(top,viewport.top))-origin.top}
+          : {x:(outgoing?right:left)-origin.left,y:(Math.max(top,viewport.top)+Math.min(bottom,viewport.bottom))/2-origin.top};
+      };
+      for (let i=0;i<2;i++) {
+        const vertical = Math.abs(stages[i].getBoundingClientRect().left-stages[i+1].getBoundingClientRect().left)<10;
+        // On stacked layouts one connector is enough to preserve reading order.
+        for (let region=0;region<(vertical?1:2);region++) {
+          const a=endpoint(stages[i],region,true,vertical), b=endpoint(stages[i+1],region,false,vertical);
+          if (!a || !b) continue;
+          const path=document.createElementNS(ns,'path');
+          const middle=vertical?(a.y+b.y)/2:(a.x+b.x)/2;
+          path.setAttribute('d',vertical?`M${a.x},${a.y} C${a.x},${middle} ${b.x},${middle} ${b.x},${b.y}`:`M${a.x},${a.y} C${middle},${a.y} ${middle},${b.y} ${b.x},${b.y}`);
+          path.setAttribute('marker-end',`url(#${markerId})`);
+          overlay.append(path);
+        }
+      }
+    };
+    group.querySelectorAll('img').forEach(image=>image.addEventListener('load',draw));
+    group.querySelectorAll('.revision-viewport').forEach(view=>view.addEventListener('scroll',draw,{passive:true}));
+    new ResizeObserver(draw).observe(group);
+    draw();
+  });
+})();
