@@ -173,3 +173,5 @@
 @media(max-width:700px){.ux-evidence .ux-chart-board{padding:24px 18px}.ux-evidence .ux-spec-sheet .ux-annotated__body{grid-template-columns:1fr;gap:30px;padding:0 20px}.ux-evidence .ux-spec-sheet .ux-screen{max-width:260px;margin:auto}.ux-spec-description table th{width:38px}}
 
 .ux-evidence .ux-spec-sheet .ux-screen-scroll .ux-pin{left:clamp(-8px,var(--pin-left),calc(100% + 8px))!important;box-sizing:border-box}
+
+.ux-scroll-hint{font-family:inherit;font-size:12px;line-height:1.7;color:inherit;opacity:.65;margin:0 0 12px}
