@@ -171,3 +171,8 @@ html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::
 .revision-table div{font-size:7px;padding:8px 2px;border-bottom:1px solid #dde1e6;white-space:nowrap}.revision-table div:first-child{background:#dde2ec}
 @media(max-width:850px){.revision-stages{gap:24px}.revision-stage header h4{font-size:16px}.revision-wire{padding:18px 12px}.revision-wire h5{font-size:18px}.revision-count{width:130px;height:130px}.revision-big-action{width:120px;height:120px}.revision-note p{font-size:13px}}
 @media(max-width:650px){.revision-stages{grid-template-columns:1fr;gap:40px}.revision-stage header{min-height:0}.revision-links{grid-template-columns:1fr;gap:8px}.revision-wire-desktop h5{font-size:14px}}
+.revision-process .revision-disclosure{margin:0 0 36px}
+.revision-polished{display:block;width:100%;height:auto;background:transparent}
+.revision-note .revision-change-note{display:flex;gap:9px;align-items:baseline;font-size:13px;line-height:1.8;margin:0 0 12px}
+.revision-change-note b{flex:none;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--pv-accent);color:#fff;font:600 10px/1 Arial,sans-serif}
+.revision-note>strong{margin-top:22px}
