@@ -106,3 +106,19 @@ html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::
 .pv-desktop .pv-image-scroll{max-width:none;aspect-ratio:1280/780;overflow:auto}
 @media(max-width:850px){.pv-visual .pv-build{gap:32px;padding:32px}.pv-explanation h4{font-size:20px}.pv-journey-screens{gap:30px}}
 @media(max-width:650px){.pv-visual .pv-build{grid-template-columns:1fr}.pv-application{grid-column:auto}.pv-desktop .pv-explanation{display:block}.pv-desktop .pv-detail-note{margin-top:20px}}
+
+.pv-visual .pv-build{border-top:1px solid var(--pv-line);margin-top:24px;align-items:start}
+.pv-application{grid-column:2;grid-row:1;position:sticky;top:100px}
+.pv-explanation{grid-column:1;grid-row:1}
+.pv-explanation h4{font-size:20px}
+.pv-rule{cursor:pointer;padding:24px 0;text-align:left}
+.pv-rule small{margin-bottom:15px}
+.pv-rule .pv-problem-label,.pv-rule .pv-decision-label{font-size:10px;letter-spacing:.03em;opacity:.55;margin:0 0 5px}
+.pv-rule .pv-problem{font-size:14px;line-height:1.7;font-weight:400;margin:0 0 14px;color:var(--pv-ink);word-break:keep-all}
+.pv-rule strong{font-size:18px}
+.pv-rule .pv-result{font-size:12px;line-height:1.8;margin-top:6px}
+.pv-application .pv-key{text-align:left;margin:-12px 0 24px}
+.pv-desktop .pv-application{grid-column:1;grid-row:1;position:static}
+.pv-desktop .pv-explanation{grid-column:1;grid-row:2;display:block}
+.pv-desktop .pv-explanation .pv-rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+@media(max-width:650px){.pv-application,.pv-explanation{grid-column:1;grid-row:auto;position:static}.pv-desktop .pv-explanation .pv-rules{grid-template-columns:1fr}}
