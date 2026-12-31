@@ -611,6 +611,7 @@ h1, h2, h3, h4, h5 { font-family: var(--title); font-weight: 500 !important; let
 <link rel="stylesheet" href="screen-definitions.css?v=b93321c009">
 <script src="screen-definitions.js?v=21dcea050a" defer></script>
 <script src="connected-flowcharts.js?v=19efd8649f" defer></script>
+<link rel="stylesheet" href="portfolio-process.css?v=af9f489516">
 </head>
 <body>
 
@@ -649,6 +650,7 @@ h1, h2, h3, h4, h5 { font-family: var(--title); font-weight: 500 !important; let
   </div>
 </header>
 
+<!-- contribution:start --><section class="portfolio-contribution" aria-label="담당 역할과 기여도"><div><h2>담당 역할과 기여도</h2><p class="portfolio-role">UX/UI · Flutter 개발</p></div><p>모바일 앱의 전체 화면을 Flutter로 구현했습니다. 문화유산 탐색, 사진 인식, 상세 설명, AI 대화와 방문 기록이 이어지도록 화면을 구성하고 연결했습니다</p></section><!-- contribution:end -->
 <section class="section signboard" id="concept">
   <div class="wrap">
     <div class="sec-head">
@@ -844,7 +846,7 @@ h1, h2, h3, h4, h5 { font-family: var(--title); font-weight: 500 !important; let
 
 <section class="section" id="record"><div class="wrap"><div class="sec-head"><h2>다녀온 유적을 나만의 컬렉션으로</h2><p class="body">방문한 유적을 목록에서 다시 찾습니다. 항목을 누르면 유적 상세 화면으로 이어집니다.</p></div><div class="visit-browser"><div class="visit-browser-list"><div class="visit-list-heading"><b>방문한 유적</b><span>6곳</span></div><div class="visit-list-items"><button type="button" class="visit-list-row" data-visit="0" aria-pressed="true"><img src="img/cheonha/hwaseong.jpg" alt=""><span><b>수원 화성</b><small>경기도 수원시</small></span><time> 06. 21</time></button><button type="button" class="visit-list-row" data-visit="1" aria-pressed="false"><img src="img/cheonha/changdeokgung.jpg" alt=""><span><b>창덕궁</b><small>서울특별시 종로구</small></span><time> 06. 14</time></button><button type="button" class="visit-list-row" data-visit="2" aria-pressed="false"><img src="img/cheonha/cheonmachong.jpg" alt=""><span><b>천마총</b><small>경상북도 경주시</small></span><time> 06. 07</time></button><button type="button" class="visit-list-row" data-visit="3" aria-pressed="false"><img src="img/cheonha/wolji.jpg" alt=""><span><b>동궁과 월지</b><small>경상북도 경주시</small></span><time> 06. 06</time></button><button type="button" class="visit-list-row" data-visit="4" aria-pressed="false"><img src="img/cheonha/jongmyo.jpg" alt=""><span><b>종묘</b><small>서울특별시 종로구</small></span><time> 05. 30</time></button><button type="button" class="visit-list-row" data-visit="5" aria-pressed="false"><img src="img/cheonha/magoksa.jpg" alt=""><span><b>마곡사</b><small>충청남도 공주시</small></span><time> 05. 23</time></button></div><p class="visit-example-label">방문 기록 예시</p></div><article class="visit-detail" aria-live="polite"><img id="visitHero" src="img/cheonha/hwaseong.jpg" alt="수원 화성"><div class="visit-detail-copy"><span id="visitRegion">경기도 수원시</span><h3 id="visitName">수원 화성</h3><dl><div><dt>방문일</dt><dd id="visitDate">2026. 06. 21</dd></div><div><dt>위치</dt><dd id="visitAddress">경기도 수원시</dd></div></dl><p id="visitStory">수원 화성은 정조 때인 1794년에 공사를 시작해 1796년에 완성한 성곽입니다. 돌과 벽돌을 함께 사용하고 거중기 등 기계를 활용해 축성했습니다. 장안문·팔달문을 비롯한 성문과 여러 방어 시설이 성벽을 따라 이어지며, 도시와 주변 지형을 함께 고려한 조선 후기 성곽의 모습을 보여줍니다.</p></div></article></div></div></section>
 
-<section class="section design-sec" id="design">
+<section class="section design-sec" id="design"><!-- design-process:start --><div class="portfolio-design-process"><h3>디자인 과정</h3><p class="portfolio-process-intro">이름을 아는 방문자와 사진으로 찾는 방문자가 같은 문화유산 정보를 확인할 수 있도록 진입 경로를 정리했습니다</p><p class="portfolio-process-label">먼저 정한 이용 흐름</p><ol class="portfolio-process-flow"><li>목록·이름 검색 또는 사진 인식</li><li>문화유산 상세</li><li>관련 유물·AI 상담</li><li>방문 기록 확인</li></ol><div class="portfolio-decisions"><article class="portfolio-decision"><h4>찾는 방법이 달라도 상세 정보는 같은 곳으로</h4><div><p class="portfolio-question">문화유산 이름을 알고 검색할 때와 안내판을 찍어서 찾을 때의 시작 화면은 다릅니다</p><p>검색 결과와 사진 인식 결과에서 같은 상세 정보로 이동하도록 연결했습니다. 상세 화면에서 다시 관련 유물을 살펴볼 수 있습니다</p></div></article><article class="portfolio-decision"><h4>사진과 기본 정보 다음에 긴 설명을</h4><div><p class="portfolio-question">현장에서 장소를 확인하는 일과 긴 해설을 읽는 일은 한 번에 끝나지 않습니다</p><p>사진 아래에 이름·지역·분류를 먼저 두고, 본문은 펼쳐 읽도록 구성했습니다. 관련 유물 목록은 설명 다음에 배치했습니다</p></div></article><article class="portfolio-decision"><h4>더 궁금한 내용은 보고 있던 유물을 기준으로</h4><div><p class="portfolio-question">상세 설명을 읽다가 질문할 때 유물 이름을 다시 입력하는 번거로움이 있습니다</p><p>상세에서 여는 상담에는 현재 유물 정보를 함께 전달하도록 구현했습니다. 일반 AI 가이드와 유물별 상담의 진입도 구분했습니다</p></div></article></div></div><!-- design-process:end -->
   <div class="wrap">
     <div class="sec-head">
       <h2>오래된 목재와 돌의 색을 화면에 담았습니다</h2>
