@@ -14,7 +14,7 @@
 .portfolio-design-process .portfolio-decision h4{font-family:inherit;font-size:19px;font-weight:650;line-height:1.65;letter-spacing:-.025em;margin:0;word-break:keep-all}
 .portfolio-design-process .portfolio-decision p{font-family:inherit;font-size:15px;font-weight:400;line-height:1.9;margin:12px 0 0;word-break:keep-all}
 .portfolio-design-process .portfolio-decision .portfolio-question{font-size:14px;opacity:.7;margin:0}
-html,.ux-screen-scroll,.ux-unified-chart{scrollbar-width:none;-ms-overflow-style:none}
+html,.ux-screen-scroll,.ux-unified-chart{scrollbar-width:none!important;-ms-overflow-style:none}
 html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::-webkit-scrollbar{display:none;width:0;height:0}
 @media(max-width:1160px){.portfolio-contribution,.portfolio-design-process{width:calc(100% - 48px)}}
 @media(max-width:700px){.portfolio-contribution,.portfolio-decision{grid-template-columns:1fr;gap:20px}.portfolio-contribution{padding:30px 0 44px}.portfolio-contribution .portfolio-role{font-size:18px}.portfolio-design-process{margin-bottom:48px}.portfolio-process-flow li{font-size:13px}.portfolio-process-flow li+li:before{margin:0 10px}.portfolio-design-process .portfolio-decision h4{font-size:18px}}
