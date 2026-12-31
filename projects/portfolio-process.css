@@ -183,3 +183,10 @@ html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::
 /* Small comparison headings use an actual medium face, without condensed spacing. */
 .revision-process .revision-stage header>span{font-weight:500;letter-spacing:0}
 .revision-process .revision-stage header h4{font-family:inherit;font-weight:500;letter-spacing:0;line-height:1.7;font-synthesis:none;text-wrap:wrap}
+.portfolio-design-label{font-family:inherit;font-size:26px;font-weight:600;line-height:1.5;letter-spacing:-.025em;margin:0 0 28px}
+.portfolio-design-criteria{margin-bottom:64px}
+.portfolio-criteria-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.portfolio-criteria-grid h4{font-family:inherit;font-size:17px;font-weight:500;line-height:1.7;letter-spacing:0;margin:0 0 12px}
+.portfolio-criteria-grid p{font-family:inherit;font-size:14px;font-weight:400;line-height:1.9;word-break:keep-all;margin:0}
+#design .wrap>.portfolio-design-process{width:100%;margin-top:72px;margin-bottom:72px}
+@media(max-width:650px){.portfolio-criteria-grid{grid-template-columns:1fr;gap:24px}}
