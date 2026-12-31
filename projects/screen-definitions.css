@@ -166,7 +166,7 @@
 .ux-spec-changes h6{font-family:inherit;font-weight:700;font-size:17px;line-height:1.5;margin:18px 0}
 .ux-spec-changes>div{margin-top:16px}
 .ux-spec-changes .ux-spec-conditions{margin-top:24px}
-.ux-screen-scroll{width:100%;box-sizing:content-box;padding-inline:24px;margin-left:-24px;aspect-ratio:390/844;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;background:#fff;box-shadow:0 2px 8px #0000001f}
+.ux-screen-scroll{width:100%;box-sizing:content-box;padding-inline:24px;margin-left:-24px;aspect-ratio:390/844;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;background:transparent;box-shadow:none}
 .ux-evidence .ux-spec-sheet .ux-screen-scroll .ux-screen{width:100%;margin:0}
 .ux-evidence .ux-spec-sheet .ux-screen-scroll .ux-screen>img{box-shadow:none}
 .ux-screen-scroll:focus-visible{outline:2px solid var(--ux-accent);outline-offset:4px}
