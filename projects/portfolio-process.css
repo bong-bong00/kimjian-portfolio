@@ -67,5 +67,7 @@ html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::
 .pv-desktop .pv-focus-visual .pv-screen{max-width:none}
 .pv-desktop .pv-detail{width:100%;max-width:100%}
 .pv-desktop .pv-journey img{max-width:none}
-@media(max-width:850px){.pv-build{gap:22px}.pv-rule strong{font-size:18px}.pv-hierarchy{padding:17px 12px}.pv-level-1{font-size:16px}.pv-focus-visual{gap:14px}.pv-inspection{gap:26px}.pv-journey-screens{gap:25px}}
+.pv-visual .pv-build,.pv-visual .pv-inspection,.pv-visual .pv-journey{box-sizing:border-box;padding:40px 36px;background:#fff}
+.pv-visual .pv-inspection{padding-block:44px}
+@media(max-width:850px){.pv-visual .pv-build,.pv-visual .pv-inspection,.pv-visual .pv-journey{padding:32px 26px}.pv-build{gap:22px}.pv-rule strong{font-size:18px}.pv-hierarchy{padding:17px 12px}.pv-level-1{font-size:16px}.pv-focus-visual{gap:14px}.pv-inspection{gap:26px}.pv-journey-screens{gap:25px}}
 @media(max-width:650px){.pv-build,.pv-desktop .pv-build{grid-template-columns:1fr 1fr;gap:25px}.pv-application{grid-column:1/-1}.pv-application .pv-screen{max-width:240px}.pv-inspection{grid-template-columns:1fr;gap:30px}.pv-journey-screens{grid-template-columns:1fr;gap:32px}.pv-journey figure{display:grid;grid-template-columns:130px 1fr;gap:14px 24px}.pv-journey figcaption{grid-column:1/-1;margin:0}.pv-journey p{margin:0}.pv-desktop .pv-journey figure{display:block}.pv-desktop .pv-journey p{margin-top:14px}}
