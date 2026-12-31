@@ -180,3 +180,6 @@ html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::
 .revision-arrows{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:2;color:var(--pv-accent)}
 .revision-arrows path{stroke:currentColor;stroke-width:1.7;fill:none;opacity:.8}
 .revision-arrows polygon{fill:currentColor}
+/* Small comparison headings use an actual medium face, without condensed spacing. */
+.revision-process .revision-stage header>span{font-weight:500;letter-spacing:0}
+.revision-process .revision-stage header h4{font-family:inherit;font-weight:500;letter-spacing:0;line-height:1.7;font-synthesis:none;text-wrap:wrap}
