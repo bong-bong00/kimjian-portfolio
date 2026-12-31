@@ -190,3 +190,18 @@ html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::
 .portfolio-criteria-grid p{font-family:inherit;font-size:14px;font-weight:400;line-height:1.9;word-break:keep-all;margin:0}
 #design .wrap>.portfolio-design-process{width:100%;margin-top:72px;margin-bottom:72px}
 @media(max-width:650px){.portfolio-criteria-grid{grid-template-columns:1fr;gap:24px}}
+/* Large desktop comparison with a preview of the next stage. */
+.revision-desktop{--revision-mark:#cb4b16}
+.revision-desktop .revision-arrows{color:var(--revision-mark)}
+.revision-desktop .revision-arrows>path{stroke-width:2.4;filter:drop-shadow(0 1px 1px #fff) drop-shadow(0 -1px 1px #fff)}
+.revision-slider-controls{display:flex;align-items:center;gap:22px;margin:0 0 22px}
+.revision-slider-controls button{border:0;background:transparent;color:inherit;font-family:inherit;font-size:14px;font-weight:500;padding:7px 0;cursor:pointer}
+.revision-slider-controls button[aria-pressed=true]{color:var(--pv-accent);box-shadow:0 2px 0 currentColor}
+.revision-slider-controls .revision-play{margin-left:auto;font-size:12px;opacity:.7}
+.revision-carousel{overflow:hidden;position:relative}
+.revision-desktop .revision-carousel .revision-stages{display:flex;gap:28px;align-items:start;transition:transform .5s cubic-bezier(.76,0,.16,1);will-change:transform}
+.revision-desktop .revision-carousel .revision-stage{flex:0 0 calc(100% - 92px);min-width:0}
+.revision-desktop .revision-carousel .revision-stage header{min-height:90px}
+.revision-desktop .revision-carousel .revision-viewport{max-width:none;width:100%;max-height:none}
+.revision-desktop .revision-carousel .revision-note{max-width:660px}
+@media(prefers-reduced-motion:reduce){.revision-desktop .revision-carousel .revision-stages{transition:none}}

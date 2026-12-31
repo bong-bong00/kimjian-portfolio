@@ -73,3 +73,44 @@
     draw();
   });
 })();
+
+// Present landscape desktop comparisons at a readable size with a next-slide peek.
+(() => {
+  document.querySelectorAll('.revision-desktop').forEach(section => {
+    const viewport=section.querySelector('.revision-carousel');
+    if (!viewport) return;
+    const track=viewport.querySelector('.revision-stages');
+    const slides=[...track.querySelectorAll('.revision-stage')];
+    const buttons=[...section.querySelectorAll('[data-slide]')];
+    const play=section.querySelector('.revision-play');
+    const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let current=0, timer, visible=false, hover=false, paused=reduced;
+    const position=() => {
+      const step=slides[1].offsetLeft-slides[0].offsetLeft;
+      track.style.transform=`translateX(${-current*step}px)`;
+      buttons.forEach((button,index)=>button.setAttribute('aria-pressed',String(index===current)));
+      slides.forEach((slide,index)=>slide.setAttribute('aria-current',String(index===current)));
+    };
+    const schedule=() => {
+      clearTimeout(timer);
+      if (paused || !visible || hover || document.hidden) return;
+      timer=setTimeout(()=>{ current=(current+1)%slides.length;position();schedule(); },5500);
+    };
+    buttons.forEach(button=>button.addEventListener('click',()=>{current=Number(button.dataset.slide);position();schedule();}));
+    play.textContent=paused?'자동 넘김':'일시정지';
+    play.setAttribute('aria-label',paused?'자동 넘김 재생':'자동 넘김 일시정지');
+    play.addEventListener('click',()=>{paused=!paused;play.textContent=paused?'자동 넘김':'일시정지';play.setAttribute('aria-label',paused?'자동 넘김 재생':'자동 넘김 일시정지');schedule();});
+    viewport.addEventListener('mouseenter',()=>{hover=true;schedule();});
+    viewport.addEventListener('mouseleave',()=>{hover=false;schedule();});
+    viewport.addEventListener('focusin',()=>{hover=true;schedule();});
+    viewport.addEventListener('focusout',()=>{hover=false;schedule();});
+    viewport.addEventListener('keydown',event=>{
+      if(event.key!=='ArrowRight'&&event.key!=='ArrowLeft')return;
+      event.preventDefault();current=Math.max(0,Math.min(2,current+(event.key==='ArrowRight'?1:-1)));position();schedule();
+    });
+    document.addEventListener('visibilitychange',schedule);
+    new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;schedule();},{threshold:.35}).observe(viewport);
+    new ResizeObserver(position).observe(viewport);
+    position();
+  });
+})();
