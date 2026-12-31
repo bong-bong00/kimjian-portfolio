@@ -41,11 +41,11 @@
       if (document.querySelector('.ux-chart-dialog')) return;
       const dialog = document.createElement('dialog');
       dialog.className = 'ux-evidence ux-chart-dialog';
-      dialog.setAttribute('aria-label', '전체 이용 흐름 크게 보기');
+      dialog.setAttribute('aria-label', `${board.closest('.ux-connected-flow').querySelector('h4').textContent} 크게 보기`);
       const header = document.createElement('header');
       header.className = 'ux-chart-dialog__head';
       const title = document.createElement('h3');
-      title.textContent = '전체 이용 흐름';
+      title.textContent = board.closest('.ux-connected-flow').querySelector('h4').textContent;
       const close = document.createElement('button');
       close.type = 'button';
       close.textContent = '닫기';

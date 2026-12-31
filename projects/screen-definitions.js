@@ -1,18 +1,5 @@
 (() => {
-  function initGuides() {
-    document.querySelectorAll('.ux-evidence').forEach(section => {
-      const toggle = section.querySelector('.ux-guide-toggle');
-      if (!toggle) return;
-      toggle.addEventListener('click', () => {
-        const enabled = toggle.getAttribute('aria-pressed') !== 'true';
-        toggle.setAttribute('aria-pressed', String(enabled));
-        toggle.textContent = enabled ? '정렬 가이드 끄기' : '정렬 가이드 켜기';
-        section.classList.toggle('has-guides', enabled);
-      });
-    });
-  }
   function init() {
-    initGuides();
     const buttons = Array.from(document.querySelectorAll('[data-screen-preview]'));
     if (!buttons.length) return;
     const viewer = document.createElement('dialog');
