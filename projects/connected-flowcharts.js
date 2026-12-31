@@ -1,6 +1,13 @@
 (() => {
-  function enableZoom(stage, initialScale = 1, popup = false) {
+  const stages = [...document.querySelectorAll('[data-connected-chart] .ux-unified-chart')];
+  const widest = Math.max(1, ...stages.map(stage => stage.querySelector('svg').viewBox.baseVal.width));
+  const tallest = Math.max(1, ...stages.map(stage => stage.querySelector('svg').viewBox.baseVal.height));
+  function enableZoom(stage) {
     const svg = stage.querySelector('svg');
+    const viewBox = svg.viewBox.baseVal;
+    // Use one drawing scale per app; narrow charts must not be enlarged alone.
+    const baseScale = () => Math.min(1, stage.clientWidth / widest, 420 / tallest) * viewBox.width / stage.clientWidth;
+    let initialScale = baseScale();
     let scale = initialScale;
     stage.style.setProperty('--chart-width', `${scale * 100}%`);
     const zoom = (next, point) => {
@@ -15,8 +22,7 @@
       const after = svg.getBoundingClientRect();
       stage.scrollLeft += after.left + x * after.width - anchor.x;
       const deltaY = after.top + y * after.height - anchor.y;
-      if (popup) stage.scrollTop += deltaY;
-      else window.scrollBy({ top: deltaY, left: 0, behavior: 'instant' });
+      window.scrollBy({ top: deltaY, left: 0, behavior: 'instant' });
     };
     stage.addEventListener('wheel', event => {
       if (!event.target.closest('svg') || !event.deltaY) return;
@@ -32,9 +38,17 @@
       stage.style.cursor = event.altKey || event.shiftKey ? 'zoom-out' : 'zoom-in';
     });
     stage.title = '휠로 원하는 위치 확대·축소 · 클릭으로 확대';
+    let previousWidth = stage.clientWidth;
+    new ResizeObserver(() => {
+      if (stage.clientWidth === previousWidth) return;
+      const zoomRatio = scale / initialScale;
+      previousWidth = stage.clientWidth;
+      initialScale = baseScale();
+      scale = Math.min(6, initialScale * zoomRatio);
+      stage.style.setProperty('--chart-width', `${scale * 100}%`);
+    }).observe(stage);
   }
-  for (const board of document.querySelectorAll('[data-connected-chart]')) {
-    const stage = board.querySelector('.ux-unified-chart');
+  for (const stage of stages) {
     enableZoom(stage);
   }
 })();
