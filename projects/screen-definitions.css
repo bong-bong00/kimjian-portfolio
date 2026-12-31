@@ -162,8 +162,12 @@
 .ux-spec-checks>div{border:1px solid #858585;border-top:0;padding:12px;background:#fff;color:#171717}
 .ux-spec-checks p+p,.ux-spec-conditions p+p{margin-top:8px}
 .ux-spec-changes{font-size:14px;line-height:1.65}
-.ux-spec-base{font-size:13px;text-underline-offset:4px;color:inherit}
+.ux-spec-base{font-size:13px;color:inherit;text-decoration:none;cursor:default}
 .ux-spec-changes h6{font-family:inherit;font-weight:700;font-size:17px;line-height:1.5;margin:18px 0}
 .ux-spec-changes>div{margin-top:16px}
 .ux-spec-changes .ux-spec-conditions{margin-top:24px}
+.ux-screen-scroll{width:100%;box-sizing:content-box;padding-inline:24px;margin-left:-24px;aspect-ratio:390/844;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;background:#fff;box-shadow:0 2px 8px #0000001f}
+.ux-evidence .ux-spec-sheet .ux-screen-scroll .ux-screen{width:100%;margin:0}
+.ux-evidence .ux-spec-sheet .ux-screen-scroll .ux-screen>img{box-shadow:none}
+.ux-screen-scroll:focus-visible{outline:2px solid var(--ux-accent);outline-offset:4px}
 @media(max-width:700px){.ux-evidence .ux-chart-board{padding:24px 18px}.ux-evidence .ux-spec-sheet .ux-annotated__body{grid-template-columns:1fr;gap:30px;padding:0 20px}.ux-evidence .ux-spec-sheet .ux-screen{max-width:260px;margin:auto}.ux-spec-description table th{width:38px}}
