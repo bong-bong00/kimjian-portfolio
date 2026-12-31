@@ -154,12 +154,12 @@
 .ux-spec-description table{width:100%;border-collapse:collapse;table-layout:fixed}
 .ux-spec-description caption,.ux-spec-checks h6{border:1px solid #858585;background:#e8e8e8;color:#171717;padding:10px;font-family:inherit;font-weight:700;font-size:16px;line-height:1.4;text-align:center;margin:0}
 .ux-spec-description table th{width:42px;font-size:18px;font-weight:700;text-align:center;vertical-align:middle}
-.ux-spec-description table th,.ux-spec-description table td{border:1px solid #858585;padding:10px;box-sizing:border-box}
+.ux-spec-description table th,.ux-spec-description table td{border:1px solid #858585;padding:10px;box-sizing:border-box;background:#fff;color:#171717}
 .ux-spec-description table td{vertical-align:top}
 .ux-spec-description strong,.ux-spec-changes strong{font-size:15px;font-weight:700}
 .ux-spec-description p,.ux-spec-changes p{margin:3px 0 0;font-size:14px;line-height:1.65;word-break:keep-all}
 .ux-spec-checks h6{border-top:0}
-.ux-spec-checks>div{border:1px solid #858585;border-top:0;padding:12px}
+.ux-spec-checks>div{border:1px solid #858585;border-top:0;padding:12px;background:#fff;color:#171717}
 .ux-spec-checks p+p,.ux-spec-conditions p+p{margin-top:8px}
 .ux-spec-changes{font-size:14px;line-height:1.65}
 .ux-spec-base{font-size:13px;text-underline-offset:4px;color:inherit}
