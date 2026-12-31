@@ -1528,1136 +1528,389 @@ input[type=range] { width: 100%; margin-top: 20px; accent-color: var(--point); h
 </div><div class="design-principles"><article><h3>한 화면에 한 가지 행동</h3><p>복용 여부를 기록하는 큰 버튼을 중심에 두고, 현재 복약 시간과 약 정보를 가까이 배치합니다.</p></article><article><h3>약은 모양과 정보로 구분</h3><p>약 사진과 이름, 용량을 함께 보여 주어 비슷한 이름이나 색 때문에 생길 수 있는 혼동을 줄입니다.</p></article><article><h3>분명한 대비와 넉넉한 크기</h3><p>흰 바탕에 짙은 글씨를 쓰고 버튼은 파란색으로 강조합니다. 복용 완료도 글자와 체크 표시로 확인합니다.</p></article></div>
 <!-- screen-definition:start -->
 <section class="screen-definition ux-evidence" id="screen-definition" data-project="alkong" style="--ux-accent:#3155D9;--ux-soft:#EEF2FF" aria-labelledby="ux-evidence-title"><header class="screen-definition__head"><div><h3 class="screen-definition__title" id="ux-evidence-title">화면 구조와 UX 흐름</h3></div><a class="screen-definition__link" data-figma-evidence href="https://www.figma.com/design/rO02BnaHhuB8o3yuYjDYmd?node-id=21-3780" target="_blank" rel="noopener noreferrer"><svg class="figma-link-icon" width="16" height="24" viewBox="0 0 16 24" fill="none" aria-hidden="true"><path d="M4 24a4 4 0 0 0 4-4v-4H4a4 4 0 0 0 0 8Z" fill="#0ACF83"/><path d="M0 12a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#A259FF"/><path d="M0 4a4 4 0 0 1 4-4h4v8H4a4 4 0 0 1-4-4Z" fill="#F24E1E"/><path d="M8 0h4a4 4 0 1 1 0 8H8V0Z" fill="#FF7262"/><circle cx="12" cy="12" r="4" fill="#1ABCFE"/></svg><span>Figma 설계 자료 보기</span></a></header>
-<div class="ux-flows"><div class="ux-flow ux-connected-flow"><div class="ux-block-head"><div><h4>가입·처방전 등록</h4></div><button class="ux-chart-fit" type="button" data-chart-action="fit">전체 보기</button></div><div class="ux-chart-board" data-connected-chart><div class="ux-unified-chart" tabindex="0" aria-label="alkong 전체 연결 흐름." data-chart-width="907" data-chart-height="1629" style="--chart-width:100%"><svg role="img" aria-labelledby="alkong-0-unified-title" width="907pt" height="1629pt"
- viewBox="0.00 0.00 907.00 1629.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="alkong-0-unified-graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 1599.95)">
+<div class="ux-flows"><div class="ux-flow ux-connected-flow"><div class="ux-block-head"><div><h4>가입·처방전 등록</h4></div><button class="ux-chart-fit" type="button" data-chart-action="fit">전체 보기</button></div><div class="ux-chart-board" data-connected-chart><div class="ux-unified-chart" tabindex="0" aria-label="alkong 전체 연결 흐름." data-chart-width="1798" data-chart-height="294" style="--chart-width:100%"><svg role="img" aria-labelledby="alkong-0-unified-title" width="1798pt" height="294pt"
+ viewBox="0.00 0.00 1798.00 294.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="alkong-0-unified-graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 265.36)">
 <title id="alkong-0-unified-title">가입·처방전 등록</title>
-<polygon fill="white" stroke="none" points="-28.8,28.8 -28.8,-1599.95 877.81,-1599.95 877.81,28.8 -28.8,28.8"/>
+<polygon fill="white" stroke="none" points="-28.8,28.8 -28.8,-265.36 1768.7,-265.36 1768.7,28.8 -28.8,28.8"/>
 
 <g id="alkong-0-unified-edge1" class="edge">
-<title>m0_start&#45;&gt;m0_login</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M269.1,-598.83C262.41,-569.07 250.53,-516.17 250.53,-516.17 250.53,-516.17 245.52,-507.43 239.81,-497.49"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="241.48,-496.54 237.08,-492.73 238.15,-498.46 241.48,-496.54"/>
+<title>start&#45;&gt;role</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M224.05,-158C233.54,-158 243.17,-158 252.72,-158"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="252.46,-159.93 257.96,-158 252.46,-156.08 252.46,-159.93"/>
 </g>
 
 <g id="alkong-0-unified-edge2" class="edge">
-<title>m0_login&#45;&gt;signup</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M203.04,-444.72C191.96,-432.6 180.53,-420.09 180.53,-420.09 180.53,-420.09 171.17,-398.12 161.74,-375.99"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="163.55,-375.32 159.62,-371.01 160.01,-376.83 163.55,-375.32"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="199.03" y="-402.09" font-family="Pretendard" font-size="13.00" fill="#47534a">회원가입</text>
-</g>
-
-<g id="alkong-0-unified-edge4" class="edge">
-<title>m0_login&#45;&gt;m0_shell</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M241.64,-444.72C251.43,-432.6 261.53,-420.09 261.53,-420.09 261.53,-420.09 261.53,-394.49 261.53,-394.49 261.53,-394.49 245.34,-299.47 235.99,-244.61"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="237.94,-244.57 235.12,-239.47 234.14,-245.21 237.94,-244.57"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="277.71" y="-324.69" font-family="Pretendard" font-size="13.00" fill="#47534a">로그인 성공</text>
+<title>role&#45;&gt;guardian</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M454.57,-167.71C506.44,-173.98 574.73,-182.23 632.22,-189.18"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="631.78,-191.07 637.47,-189.81 632.24,-187.24 631.78,-191.07"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="541.93" y="-193.45" font-family="Pretendard" font-size="13.00" fill="#47534a">보호자</text>
 </g>
 
 <g id="alkong-0-unified-edge3" class="edge">
-<title>signup&#45;&gt;m0_shell</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M170.3,-289.89C181.81,-273.72 195.03,-255.16 206.05,-239.67"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="207.59,-240.83 209.22,-235.23 204.46,-238.59 207.59,-240.83"/>
+<title>role&#45;&gt;method</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M454.57,-148.29C516.14,-140.85 600.83,-130.61 663.16,-123.08"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="663.3,-125 668.53,-122.43 662.83,-121.18 663.3,-125"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="524.06" y="-149.76" font-family="Pretendard" font-size="13.00" fill="#47534a">환자 · 약 등록</text>
+</g>
+
+<g id="alkong-0-unified-edge4" class="edge">
+<title>method&#45;&gt;photo</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M808.27,-127.74C848.97,-137.79 904.46,-151.5 955.05,-163.99"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="954.39,-165.81 960.19,-165.26 955.31,-162.07 954.39,-165.81"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="900.82" y="-164.59" font-family="Pretendard" font-size="13.00" fill="#47534a">사진</text>
 </g>
 
 <g id="alkong-0-unified-edge5" class="edge">
-<title>m0_shell&#45;&gt;out_1</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M257.89,-180.06C285.03,-156.5 326.53,-120.46 359.11,-92.17"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="360.33,-93.65 363.23,-88.59 357.81,-90.74 360.33,-93.65"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="346.27" y="-129.09" font-family="Pretendard" font-size="13.00" fill="#47534a">환자·최초 이용</text>
+<title>method&#45;&gt;manual</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M854.46,-113C890.84,-113 931.74,-113 968.87,-113"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="968.41,-114.93 973.91,-113 968.41,-111.08 968.41,-114.93"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="900.82" y="-120.6" font-family="Pretendard" font-size="13.00" fill="#47534a">직접</text>
 </g>
 
 <g id="alkong-0-unified-edge6" class="edge">
-<title>m0_shell&#45;&gt;out_1</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M232.99,-172.76C235.52,-149.3 238.53,-121.49 238.53,-121.49 238.53,-121.49 276.24,-105.47 316.14,-88.51"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="316.48,-90.46 320.78,-86.54 314.97,-86.92 316.48,-90.46"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="253.78" y="-129.09" font-family="Pretendard" font-size="13.00" fill="#47534a">환자</text>
+<title>method&#45;&gt;family</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M808.27,-98.26C856.04,-86.46 924.18,-69.63 980.85,-55.64"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="981.15,-57.55 986.03,-54.36 980.23,-53.81 981.15,-57.55"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="900.82" y="-86.53" font-family="Pretendard" font-size="13.00" fill="#47534a">가족</text>
 </g>
 
 <g id="alkong-0-unified-edge7" class="edge">
-<title>m0_shell&#45;&gt;out_2</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M189.62,-183.41C158.86,-167 121.53,-147.09 121.53,-147.09 121.53,-147.09 121.53,-121.49 121.53,-121.49 121.53,-121.49 122.66,-101.2 123.71,-82.13"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="125.61,-82.7 123.99,-77.1 121.76,-82.48 125.61,-82.7"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="138.41" y="-129.09" font-family="Pretendard" font-size="13.00" fill="#47534a">보호자</text>
+<title>photo&#45;&gt;check</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1188.36,-165.57C1207.75,-159.76 1228.18,-153.65 1247.97,-147.72"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1248.35,-149.62 1253.07,-146.2 1247.25,-145.93 1248.35,-149.62"/>
 </g>
 
 <g id="alkong-0-unified-edge8" class="edge">
-<title>m1_start&#45;&gt;m1_method</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M588.53,-1352.61C588.53,-1339.9 588.53,-1323.62 588.53,-1308.84"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="590.46,-1309.04 588.53,-1303.54 586.61,-1309.04 590.46,-1309.04"/>
+<title>manual&#45;&gt;check</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1196.28,-113C1213.25,-113 1230.83,-113 1247.94,-113"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1247.86,-114.93 1253.36,-113 1247.86,-111.08 1247.86,-114.93"/>
 </g>
 
 <g id="alkong-0-unified-edge9" class="edge">
-<title>m1_method&#45;&gt;photo</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M609.53,-1242.41C630.15,-1217.9 658.53,-1184.17 658.53,-1184.17 658.53,-1184.17 676.3,-1174.18 696.55,-1162.79"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="697.28,-1164.59 701.13,-1160.21 695.39,-1161.23 697.28,-1164.59"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="679.03" y="-1191.77" font-family="Pretendard" font-size="13.00" fill="#47534a">처방전 사진</text>
-</g>
-
-<g id="alkong-0-unified-edge14" class="edge">
-<title>m1_method&#45;&gt;m1_manual</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M543.17,-1251.63C494.02,-1234.58 422.53,-1209.77 422.53,-1209.77 422.53,-1209.77 405.5,-1129.66 395.2,-1081.21"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="397.1,-1080.91 394.07,-1075.93 393.33,-1081.71 397.1,-1080.91"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="441.41" y="-1191.77" font-family="Pretendard" font-size="13.00" fill="#47534a">직접 작성</text>
-</g>
-
-<g id="alkong-0-unified-edge16" class="edge">
-<title>m1_method&#45;&gt;m1_family</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M559.42,-1245.6C537.62,-1229.29 511.53,-1209.77 511.53,-1209.77 511.53,-1209.77 511.53,-1184.17 511.53,-1184.17 511.53,-1184.17 513.04,-1176.06 514.88,-1166.11"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="516.77,-1166.48 515.87,-1160.73 512.98,-1165.78 516.77,-1166.48"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="533.66" y="-1191.77" font-family="Pretendard" font-size="13.00" fill="#47534a">가족에게 부탁</text>
-</g>
-
-<g id="alkong-0-unified-edge13" class="edge">
-<title>photo&#45;&gt;m1_method</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M755.61,-1159.39C756.08,-1172.11 756.53,-1184.17 756.53,-1184.17 756.53,-1184.17 756.53,-1209.77 756.53,-1209.77 756.53,-1209.77 689.99,-1232.59 640.67,-1249.5"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="640.31,-1247.59 635.73,-1251.19 641.55,-1251.23 640.31,-1247.59"/>
+<title>family&#45;&gt;check</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1184.06,-59.15C1204.7,-65.33 1226.7,-71.91 1247.96,-78.27"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1247.4,-80.12 1253.22,-79.85 1248.51,-76.43 1247.4,-80.12"/>
 </g>
 
 <g id="alkong-0-unified-edge10" class="edge">
-<title>photo&#45;&gt;m1_read</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M742.09,-1098.96C736.67,-1086.24 731.53,-1074.17 731.53,-1074.17 731.53,-1074.17 731.53,-1014.17 731.53,-1014.17 731.53,-1014.17 733.02,-1004.62 734.96,-992.26"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="736.84,-992.65 735.79,-986.92 733.04,-992.06 736.84,-992.65"/>
-</g>
-
-<g id="alkong-0-unified-edge12" class="edge">
-<title>m1_read&#45;&gt;photo</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M746.45,-987.98C748.34,-1020.71 750.75,-1062.54 752.44,-1091.95"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="750.52,-1092.04 752.76,-1097.42 754.36,-1091.82 750.52,-1092.04"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="768.16" y="-1038.97" font-family="Pretendard" font-size="13.00" fill="#47534a">아니요</text>
-</g>
-
-<g id="alkong-0-unified-edge11" class="edge">
-<title>m1_read&#45;&gt;m1_check</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M700.4,-904.85C662.8,-878.24 608.39,-839.73 569.66,-812.32"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="570.78,-810.76 565.17,-809.15 568.55,-813.9 570.78,-810.76"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="646.66" y="-840.57" font-family="Pretendard" font-size="13.00" fill="#47534a">예</text>
-</g>
-
-<g id="alkong-0-unified-edge15" class="edge">
-<title>m1_manual&#45;&gt;m1_check</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M394.32,-1013.9C405,-967.82 424.53,-883.57 424.53,-883.57 424.53,-883.57 461.88,-843.71 490.47,-813.2"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="491.69,-814.71 494.04,-809.38 488.88,-812.08 491.69,-814.71"/>
-</g>
-
-<g id="alkong-0-unified-edge17" class="edge">
-<title>m1_family&#45;&gt;m1_received</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M521.69,-1098.78C521.86,-1065.02 522.15,-1009.65 522.34,-973.35"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="524.27,-973.67 522.37,-968.16 520.42,-973.65 524.27,-973.67"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="541" y="-1038.97" font-family="Pretendard" font-size="13.00" fill="#47534a">등록 도착</text>
-</g>
-
-<g id="alkong-0-unified-edge18" class="edge">
-<title>m1_received&#45;&gt;m1_check</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M522.53,-905.96C522.53,-880.18 522.53,-842.63 522.53,-815.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="524.46,-815.12 522.53,-809.62 520.61,-815.12 524.46,-815.12"/>
-</g>
-
-<g id="alkong-0-unified-edge20" class="edge">
-<title>m1_check&#45;&gt;m1_conflict</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M522.53,-747.56C522.53,-728.39 522.53,-702.71 522.53,-679.46"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="524.46,-679.52 522.53,-674.02 520.61,-679.52 524.46,-679.52"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="541.41" y="-704.97" font-family="Pretendard" font-size="13.00" fill="#47534a">등록 검사</text>
-</g>
-
-<g id="alkong-0-unified-edge19" class="edge">
-<title>m1_time&#45;&gt;m1_end</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M510.53,-299.62C510.53,-282.52 510.53,-260.8 510.53,-242.65"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="512.46,-243.01 510.53,-237.51 508.61,-243.01 512.46,-243.01"/>
-</g>
-
-<g id="alkong-0-unified-edge27" class="edge">
-<title>m1_end&#45;&gt;out_1</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M547.89,-175.22C565.85,-161.05 583.53,-147.09 583.53,-147.09 583.53,-147.09 583.53,-121.49 583.53,-121.49 583.53,-121.49 543.32,-104.89 501.45,-87.61"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="502.34,-85.89 496.52,-85.57 500.87,-89.45 502.34,-85.89"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="602.41" y="-129.09" font-family="Pretendard" font-size="13.00" fill="#47534a">등록 반영</text>
-</g>
-
-<g id="alkong-0-unified-edge28" class="edge">
-<title>m1_end&#45;&gt;out_1</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M487.5,-175.22C476.43,-161.05 465.53,-147.09 465.53,-147.09 465.53,-147.09 449.4,-119.4 434.3,-93.48"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="436.01,-92.6 431.58,-88.81 432.69,-94.54 436.01,-92.6"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="487.53" y="-129.09" font-family="Pretendard" font-size="13.00" fill="#47534a">복약 시각 알림</text>
-</g>
-
-<g id="alkong-0-unified-edge23" class="edge">
-<title>m1_conflict&#45;&gt;m1_time</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M501.71,-575.09C484.04,-538.18 461.53,-491.17 461.53,-491.17 461.53,-491.17 461.53,-445.09 461.53,-445.09 461.53,-445.09 480.91,-399.94 495.29,-366.41"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="496.98,-367.37 497.38,-361.55 493.44,-365.85 496.98,-367.37"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="476.78" y="-462.93" font-family="Pretendard" font-size="13.00" fill="#47534a">없음</text>
-</g>
-
-<g id="alkong-0-unified-edge21" class="edge">
-<title>m1_conflict&#45;&gt;m1_warning</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M545.17,-575.75C558.42,-550.68 574.79,-519.71 586.47,-497.62"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="588.13,-498.61 589,-492.85 584.72,-496.81 588.13,-498.61"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="591.23" y="-523.77" font-family="Pretendard" font-size="13.00" fill="#47534a">있음</text>
-</g>
-
-<g id="alkong-0-unified-edge22" class="edge">
-<title>m1_warning&#45;&gt;m1_time</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M586.5,-444.64C572.14,-423.14 550.29,-390.41 533.7,-365.58"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="535.44,-364.72 530.79,-361.22 532.24,-366.86 535.44,-364.72"/>
-</g>
-
-<g id="alkong-0-unified-edge24" class="edge">
-<title>in_2&#45;&gt;m0_login</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M98.06,-586.17C100.41,-556.17 103.53,-516.17 103.53,-516.17 103.53,-516.17 140.29,-501.76 173.11,-488.9"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="173.5,-490.81 177.92,-487.01 172.1,-487.23 173.5,-490.81"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="128.66" y="-523.77" font-family="Pretendard" font-size="13.00" fill="#47534a">로그아웃·탈퇴 확인</text>
-</g>
-
-<g id="alkong-0-unified-edge29" class="edge">
-<title>in_2&#45;&gt;m0_shell</title>
-<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M142.89,-597.06C174.21,-582.82 209.53,-566.77 209.53,-566.77 209.53,-566.77 634.53,-541.77 634.53,-541.77 634.53,-541.77 691.53,-491.17 691.53,-491.17 691.53,-491.17 691.53,-445.09 691.53,-445.09 691.53,-445.09 608.53,-290.29 608.53,-290.29 608.53,-290.29 410.47,-246.6 300.71,-222.39"/>
-<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="301.37,-220.57 295.58,-221.26 300.54,-224.33 301.37,-220.57"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="701.22" y="-402.09" font-family="Pretendard" font-size="13.00" fill="#47534a">메뉴로 돌아가기</text>
-</g>
-
-<g id="alkong-0-unified-edge30" class="edge">
-<title>in_2&#45;&gt;m1_received</title>
-<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M153.87,-647.08C181.92,-659.82 209.53,-672.37 209.53,-672.37 209.53,-672.37 611.53,-697.37 611.53,-697.37 611.53,-697.37 679.53,-832.97 679.53,-832.97 679.53,-832.97 679.53,-858.57 679.53,-858.57 679.53,-858.57 620.53,-883.57 620.53,-883.57 620.53,-883.57 603.72,-892.46 584.02,-902.87"/>
-<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="583.28,-901.08 579.32,-905.36 585.08,-904.49 583.28,-901.08"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="688.83" y="-772.77" font-family="Pretendard" font-size="13.00" fill="#47534a">환자에게 도착</text>
-</g>
-
-<g id="alkong-0-unified-edge25" class="edge">
-<title>in_1&#45;&gt;m1_start</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M554.7,-1487.47C536.41,-1468.86 517.53,-1449.65 517.53,-1449.65 517.53,-1449.65 517.53,-1424.05 517.53,-1424.05 517.53,-1424.05 532.77,-1413.96 549.13,-1403.12"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="550.04,-1404.83 553.56,-1400.18 547.91,-1401.62 550.04,-1404.83"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="538.03" y="-1431.65" font-family="Pretendard" font-size="13.00" fill="#47534a">처방전 등록</text>
-</g>
-
-<g id="alkong-0-unified-edge26" class="edge">
-<title>in_1&#45;&gt;m1_start</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M604.08,-1480.29C610.08,-1464.23 615.53,-1449.65 615.53,-1449.65 615.53,-1449.65 615.53,-1424.05 615.53,-1424.05 615.53,-1424.05 610.52,-1415.31 604.81,-1405.37"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="606.48,-1404.42 602.08,-1400.61 603.15,-1406.34 606.48,-1404.42"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="639.03" y="-1431.65" font-family="Pretendard" font-size="13.00" fill="#47534a">약이 없을 때 등록</text>
+<title>check&#45;&gt;finish</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1475.45,-113C1485.21,-113 1495.13,-113 1504.97,-113"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1504.91,-114.93 1510.41,-113 1504.91,-111.08 1504.91,-114.93"/>
 </g>
 
 <g id="alkong-0-unified-node1" class="node">
-<title>m0_start</title>
-<path fill="none" stroke="#89928b" d="M307.61,-639.97C307.61,-639.97 239.45,-639.97 239.45,-639.97 233.45,-639.97 227.45,-633.97 227.45,-627.97 227.45,-627.97 227.45,-611.17 227.45,-611.17 227.45,-605.17 233.45,-599.17 239.45,-599.17 239.45,-599.17 307.61,-599.17 307.61,-599.17 313.61,-599.17 319.61,-605.17 319.61,-611.17 319.61,-611.17 319.61,-627.97 319.61,-627.97 319.61,-633.97 313.61,-639.97 307.61,-639.97"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="273.53" y="-614.77" font-family="Pretendard" font-size="16.00" fill="#202621">앱 실행</text>
+<title>start</title>
+<path fill="none" stroke="#89928b" d="M211.92,-188C211.92,-188 12,-188 12,-188 6,-188 0,-182 0,-176 0,-176 0,-140 0,-140 0,-134 6,-128 12,-128 12,-128 211.92,-128 211.92,-128 217.92,-128 223.92,-134 223.92,-140 223.92,-140 223.92,-176 223.92,-176 223.92,-182 217.92,-188 211.92,-188"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="111.96" y="-162.8" font-family="Pretendard" font-size="16.00" fill="#202621">앱 실행·로그인·회원가입</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="111.96" y="-143.6" font-family="Pretendard" font-size="16.00" fill="#202621">역할·기본·건강정보·동의</text>
 </g>
 
 <g id="alkong-0-unified-node2" class="node">
-<title>m0_login</title>
-<polygon fill="none" stroke="#89928b" points="267.45,-491.17 179.61,-491.17 179.61,-445.09 267.45,-445.09 267.45,-491.17"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="223.53" y="-463.33" font-family="Pretendard" font-size="16.00" fill="#202621">로그인</text>
+<title>role</title>
+<polygon fill="none" stroke="#89928b" points="373.24,-191.6 260.92,-158 373.24,-124.4 485.56,-158 373.24,-191.6"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="373.24" y="-153.2" font-family="Pretendard" font-size="16.00" fill="#202621">환자 / 보호자</text>
 </g>
 
 <g id="alkong-0-unified-node3" class="node">
-<title>signup</title>
-<polygon fill="none" stroke="#89928b" points="212.37,-369.49 72.69,-369.49 72.69,-290.29 212.37,-290.29 212.37,-369.49"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="142.53" y="-344.29" font-family="Pretendard" font-size="16.00" fill="#202621">회원가입</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="142.53" y="-325.09" font-family="Pretendard" font-size="16.00" fill="#202621">역할 기본</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="142.53" y="-305.89" font-family="Pretendard" font-size="16.00" fill="#202621">건강정보 동의</text>
+<title>guardian</title>
+<polygon fill="none" stroke="#89928b" points="627.56,-192.63 747.56,-169.44 867.57,-192.63 867.46,-230.15 627.67,-230.15 627.56,-192.63"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="747.56" y="-198.8" font-family="Pretendard" font-size="14.00" fill="#202621">보호자·가족·설정으로</text>
 </g>
 
 <g id="alkong-0-unified-node4" class="node">
-<title>m0_shell</title>
-<polygon fill="none" stroke="#89928b" points="229.53,-239.29 113.97,-205.69 229.53,-172.09 345.09,-205.69 229.53,-239.29"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="229.53" y="-200.89" font-family="Pretendard" font-size="16.00" fill="#202621">로그인한 역할</text>
+<title>method</title>
+<polygon fill="none" stroke="#89928b" points="747.56,-146.6 642.08,-113 747.56,-79.4 853.04,-113 747.56,-146.6"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="747.56" y="-108.2" font-family="Pretendard" font-size="16.00" fill="#202621">약 등록 방법</text>
 </g>
 
 <g id="alkong-0-unified-node5" class="node">
-<title>m1_start</title>
-<polygon fill="none" stroke="#89928b" points="652.61,-1399.05 524.45,-1399.05 524.45,-1352.97 652.61,-1352.97 652.61,-1399.05"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="588.53" y="-1371.21" font-family="Pretendard" font-size="16.00" fill="#202621">약 등록 시작</text>
+<title>photo</title>
+<polygon fill="none" stroke="#89928b" points="1217.81,-226 953.57,-226 953.57,-166 1217.81,-166 1217.81,-226"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1085.69" y="-200.8" font-family="Pretendard" font-size="16.00" fill="#202621">처방전 촬영·앨범</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1085.69" y="-181.6" font-family="Pretendard" font-size="16.00" fill="#202621">인식 결과 확인 · 실패 시 재시도</text>
 </g>
 
 <g id="alkong-0-unified-node6" class="node">
-<title>m1_method</title>
-<polygon fill="none" stroke="#89928b" points="588.53,-1301.97 499.61,-1268.37 588.53,-1234.77 677.45,-1268.37 588.53,-1301.97"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="588.53" y="-1263.57" font-family="Pretendard" font-size="16.00" fill="#202621">등록 방법</text>
+<title>manual</title>
+<polygon fill="none" stroke="#89928b" points="1195.85,-143 975.53,-143 975.53,-83 1195.85,-83 1195.85,-143"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1085.69" y="-117.8" font-family="Pretendard" font-size="16.00" fill="#202621">직접 입력</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1085.69" y="-98.6" font-family="Pretendard" font-size="16.00" fill="#202621">약 검색 · 용량·횟수·일수</text>
 </g>
 
 <g id="alkong-0-unified-node7" class="node">
-<title>photo</title>
-<polygon fill="none" stroke="#89928b" points="834.45,-1159.17 674.61,-1159.17 674.61,-1099.17 834.45,-1099.17 834.45,-1159.17"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="754.53" y="-1133.97" font-family="Pretendard" font-size="16.00" fill="#202621">처방전 사진</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="754.53" y="-1114.77" font-family="Pretendard" font-size="16.00" fill="#202621">촬영 앨범 재시도</text>
+<title>family</title>
+<polygon fill="none" stroke="#89928b" points="1183.61,-60 987.77,-60 987.77,0 1183.61,0 1183.61,-60"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1085.69" y="-34.8" font-family="Pretendard" font-size="16.00" fill="#202621">가족에게 등록 요청</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1085.69" y="-15.6" font-family="Pretendard" font-size="16.00" fill="#202621">보호자가 보낸 약 받기</text>
 </g>
 
 <g id="alkong-0-unified-node8" class="node">
-<title>m1_read</title>
-<polygon fill="none" stroke="#89928b" points="743.53,-989.17 638.05,-936.37 743.53,-883.57 849.01,-936.37 743.53,-989.17"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="743.53" y="-941.17" font-family="Pretendard" font-size="16.00" fill="#202621">인식에</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="743.53" y="-921.97" font-family="Pretendard" font-size="16.00" fill="#202621">성공했나요?</text>
+<title>check</title>
+<polygon fill="none" stroke="#89928b" points="1475.13,-152.6 1254.81,-152.6 1254.81,-73.4 1475.13,-73.4 1475.13,-152.6"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1364.97" y="-127.4" font-family="Pretendard" font-size="16.00" fill="#202621">등록 정보 확인·일정 설정</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1364.97" y="-108.2" font-family="Pretendard" font-size="16.00" fill="#202621">약 이름·투약 정보 수정</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1364.97" y="-89" font-family="Pretendard" font-size="16.00" fill="#202621">함께먹기 검사·주의 확인</text>
 </g>
 
 <g id="alkong-0-unified-node9" class="node">
-<title>m1_manual</title>
-<polygon fill="none" stroke="#89928b" points="469.61,-1074.17 305.45,-1074.17 305.45,-1014.17 469.61,-1014.17 469.61,-1074.17"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="387.53" y="-1048.97" font-family="Pretendard" font-size="16.00" fill="#202621">약 검색 용량 횟수</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="387.53" y="-1029.77" font-family="Pretendard" font-size="16.00" fill="#202621">일수 입력</text>
-</g>
-
-<g id="alkong-0-unified-node10" class="node">
-<title>m1_family</title>
-<polygon fill="none" stroke="#89928b" points="599.65,-1159.17 443.41,-1159.17 443.41,-1099.17 599.65,-1099.17 599.65,-1159.17"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="521.53" y="-1133.97" font-family="Pretendard" font-size="16.00" fill="#202621">가족에게 처방전</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="521.53" y="-1114.77" font-family="Pretendard" font-size="16.00" fill="#202621">등록 요청</text>
-</g>
-
-<g id="alkong-0-unified-node11" class="node">
-<title>m1_received</title>
-<polygon fill="none" stroke="#89928b" points="602.45,-966.37 442.61,-966.37 442.61,-906.37 602.45,-906.37 602.45,-966.37"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="522.53" y="-941.17" font-family="Pretendard" font-size="16.00" fill="#202621">보호자가 보낸 약</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="522.53" y="-921.97" font-family="Pretendard" font-size="16.00" fill="#202621">도착</text>
-</g>
-
-<g id="alkong-0-unified-node12" class="node">
-<title>m1_check</title>
-<polygon fill="none" stroke="#89928b" points="604.61,-807.97 440.45,-807.97 440.45,-747.97 604.61,-747.97 604.61,-807.97"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="522.53" y="-782.77" font-family="Pretendard" font-size="16.00" fill="#202621">약 이름 투약 정보</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="522.53" y="-763.57" font-family="Pretendard" font-size="16.00" fill="#202621">확인 수정</text>
-</g>
-
-<g id="alkong-0-unified-node13" class="node">
-<title>m1_time</title>
-<polygon fill="none" stroke="#89928b" points="590.45,-359.89 430.61,-359.89 430.61,-299.89 590.45,-299.89 590.45,-359.89"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="510.53" y="-334.69" font-family="Pretendard" font-size="16.00" fill="#202621">복용 시간대 일정</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="510.53" y="-315.49" font-family="Pretendard" font-size="16.00" fill="#202621">설정</text>
-</g>
-
-<g id="alkong-0-unified-node14" class="node">
-<title>m1_end</title>
-<polygon fill="none" stroke="#89928b" points="592.61,-235.69 428.45,-235.69 428.45,-175.69 592.61,-175.69 592.61,-235.69"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="510.53" y="-210.49" font-family="Pretendard" font-size="16.00" fill="#202621">내 약 오늘 일정에</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="510.53" y="-191.29" font-family="Pretendard" font-size="16.00" fill="#202621">반영</text>
-</g>
-
-<g id="alkong-0-unified-node15" class="node">
-<title>m1_conflict</title>
-<polygon fill="none" stroke="#89928b" points="522.53,-672.37 394.01,-619.57 522.53,-566.77 651.05,-619.57 522.53,-672.37"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="522.53" y="-624.37" font-family="Pretendard" font-size="16.00" fill="#202621">함께먹기 주의가</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="522.53" y="-605.17" font-family="Pretendard" font-size="16.00" fill="#202621">있나요?</text>
-</g>
-
-<g id="alkong-0-unified-node16" class="node">
-<title>m1_warning</title>
-<polygon fill="none" stroke="#89928b" points="673.53,-491.17 529.53,-491.17 529.53,-445.09 673.53,-445.09 673.53,-491.17"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="601.53" y="-463.33" font-family="Pretendard" font-size="16.00" fill="#202621">주의 항목 확인</text>
-</g>
-
-<g id="alkong-0-unified-node17" class="node">
-<title>out_1</title>
-<polygon fill="none" stroke="#89928b" points="322.18,-33.34 408.53,0 494.89,-33.34 494.81,-87.28 322.26,-87.28 322.18,-33.34"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="408.53" y="-52.45" font-family="Pretendard" font-size="14.00" fill="#202621">환자 복약 기록</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="408.53" y="-35.65" font-family="Pretendard" font-size="14.00" fill="#202621">상담</text>
-</g>
-
-<g id="alkong-0-unified-node18" class="node">
-<title>out_2</title>
-<polygon fill="none" stroke="#89928b" points="30,-37.88 125.53,-14.68 221.06,-37.88 220.97,-75.4 30.09,-75.4 30,-37.88"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="125.53" y="-44.05" font-family="Pretendard" font-size="14.00" fill="#202621">보호자 가족 설정</text>
-</g>
-
-<g id="alkong-0-unified-node19" class="node">
-<title>in_2</title>
-<polygon fill="none" stroke="#89928b" points="0,-609.2 95.53,-586.01 191.06,-609.2 190.97,-646.73 0.09,-646.73 0,-609.2"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="95.53" y="-615.37" font-family="Pretendard" font-size="14.00" fill="#202621">보호자 가족 설정</text>
-</g>
-
-<g id="alkong-0-unified-node20" class="node">
-<title>in_1</title>
-<polygon fill="none" stroke="#89928b" points="502.18,-1507.99 588.53,-1474.65 674.89,-1507.99 674.81,-1561.93 502.26,-1561.93 502.18,-1507.99"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="588.53" y="-1527.1" font-family="Pretendard" font-size="14.00" fill="#202621">환자 복약 기록</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="588.53" y="-1510.3" font-family="Pretendard" font-size="14.00" fill="#202621">상담</text>
+<title>finish</title>
+<polygon fill="none" stroke="#89928b" points="1512.13,-98.09 1626.02,-64.75 1739.9,-98.09 1739.8,-152.03 1512.24,-152.03 1512.13,-98.09"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1626.02" y="-117.2" font-family="Pretendard" font-size="14.00" fill="#202621">내 약·오늘 일정 반영</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1626.02" y="-100.4" font-family="Pretendard" font-size="14.00" fill="#202621">환자 화면으로</text>
 </g>
 </g>
 </svg>
 </div></div></div>
 
-<div class="ux-flow ux-connected-flow"><div class="ux-block-head"><div><h4>환자·복약·기록·상담</h4></div><button class="ux-chart-fit" type="button" data-chart-action="fit">전체 보기</button></div><div class="ux-chart-board" data-connected-chart><div class="ux-unified-chart" tabindex="0" aria-label="alkong 전체 연결 흐름." data-chart-width="2104" data-chart-height="1695" style="--chart-width:100%"><svg role="img" aria-labelledby="alkong-1-unified-title" width="2104pt" height="1695pt"
- viewBox="0.00 0.00 2104.00 1695.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="alkong-1-unified-graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 1666.65)">
+<div class="ux-flow ux-connected-flow"><div class="ux-block-head"><div><h4>환자·복약·기록·상담</h4></div><button class="ux-chart-fit" type="button" data-chart-action="fit">전체 보기</button></div><div class="ux-chart-board" data-connected-chart><div class="ux-unified-chart" tabindex="0" aria-label="alkong 전체 연결 흐름." data-chart-width="1152" data-chart-height="533" style="--chart-width:100%"><svg role="img" aria-labelledby="alkong-1-unified-title" width="1152pt" height="533pt"
+ viewBox="0.00 0.00 1152.00 533.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="alkong-1-unified-graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 503.96)">
 <title id="alkong-1-unified-title">환자·복약·기록·상담</title>
-<polygon fill="white" stroke="none" points="-28.8,28.8 -28.8,-1666.65 2074.81,-1666.65 2074.81,28.8 -28.8,28.8"/>
+<polygon fill="white" stroke="none" points="-28.8,28.8 -28.8,-503.96 1123.43,-503.96 1123.43,28.8 -28.8,28.8"/>
+
+<g id="alkong-1-unified-edge1" class="edge">
+<title>home&#45;&gt;dose</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M199.07,-261.97C275.23,-306.59 408.32,-384.56 408.32,-384.56 408.32,-384.56 419.59,-388.18 436.13,-393.48"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="435.33,-395.24 441.16,-395.09 436.51,-391.58 435.33,-395.24"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="340.57" y="-379.08" font-family="Pretendard" font-size="13.00" fill="#47534a">복용</text>
+</g>
 
 <g id="alkong-1-unified-edge3" class="edge">
-<title>patientHome&#45;&gt;doseState</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M670.19,-1411.69C943.47,-1386.83 1610.53,-1326.13 1610.53,-1326.13 1610.53,-1326.13 1698.05,-1275.21 1759.82,-1239.27"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1760.75,-1240.96 1764.53,-1236.53 1758.81,-1237.63 1760.75,-1240.96"/>
-</g>
-
-<g id="alkong-1-unified-edge29" class="edge">
-<title>patientHome&#45;&gt;medicines</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M568.93,-1357.83C572.57,-1340.34 575.53,-1326.13 575.53,-1326.13 575.53,-1326.13 575.53,-1300.53 575.53,-1300.53 575.53,-1300.53 573.17,-1289.2 570.07,-1274.32"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="571.99,-1274.08 568.98,-1269.09 568.22,-1274.87 571.99,-1274.08"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="591.16" y="-1308.13" font-family="Pretendard" font-size="13.00" fill="#47534a">내 약</text>
-</g>
-
-
-<g id="alkong-1-unified-edge30" class="edge">
-<title>patientHome&#45;&gt;records</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M501.82,-1379.33C447.51,-1336.06 371.53,-1275.53 371.53,-1275.53 371.53,-1275.53 371.53,-1131.53 371.53,-1131.53 371.53,-1131.53 386.53,-1080.93 386.53,-1080.93 386.53,-1080.93 432.97,-1059.82 477.15,-1039.74"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="477.92,-1041.51 482.13,-1037.48 476.33,-1038.01 477.92,-1041.51"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="386.78" y="-1198.33" font-family="Pretendard" font-size="13.00" fill="#47534a">기록</text>
-</g>
-
-<g id="alkong-1-unified-edge31" class="edge">
-<title>patientHome&#45;&gt;out_2</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M474.96,-1393.58C395.07,-1365.28 284.53,-1326.13 284.53,-1326.13 284.53,-1326.13 65.53,-1204.53 65.53,-1204.53 65.53,-1204.53 65.53,-1204.53 65.53,-175.33 65.53,-175.33 79.59,-109.36 88.46,-67.75"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="90.34,-68.15 89.6,-62.37 86.58,-67.35 90.34,-68.15"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="82.78" y="-636.73" font-family="Pretendard" font-size="13.00" fill="#47534a">내 정보</text>
-</g>
-
-<g id="alkong-1-unified-edge35" class="edge">
-<title>patientHome&#45;&gt;out_0</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M483.77,-1389.04C389.98,-1345.8 237.53,-1275.53 237.53,-1275.53 237.53,-1275.53 237.53,-1131.53 237.53,-1131.53 237.53,-1131.53 258.53,-1074.61 272.45,-1036.87"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="274.22,-1037.63 274.32,-1031.8 270.61,-1036.29 274.22,-1037.63"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="261.03" y="-1198.33" font-family="Pretendard" font-size="13.00" fill="#47534a">약이 없을 때 등록</text>
+<title>home&#45;&gt;medicines</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M272.69,-262.03C316.93,-272.76 367.17,-284.96 413.48,-296.2"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="412.87,-298.03 418.67,-297.46 413.78,-294.29 412.87,-298.03"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="334.07" y="-296.27" font-family="Pretendard" font-size="13.00" fill="#47534a">약 확인</text>
 </g>
 
 <g id="alkong-1-unified-edge5" class="edge">
-<title>doseState&#45;&gt;m2_undo</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1786.18,-1163.48C1763.48,-1136.9 1737.53,-1106.53 1737.53,-1106.53 1737.53,-1106.53 1737.53,-1080.93 1737.53,-1080.93 1737.53,-1080.93 1739.15,-1060.21 1740.71,-1040.29"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1742.61,-1040.59 1741.12,-1034.96 1738.78,-1040.29 1742.61,-1040.59"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1751.16" y="-1088.53" font-family="Pretendard" font-size="13.00" fill="#47534a">예</text>
-</g>
-
-<g id="alkong-1-unified-edge7" class="edge">
-<title>doseState&#45;&gt;m2_sensor</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1845.19,-1160.45C1865,-1127.98 1892.36,-1083.12 1912.69,-1049.78"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1914.22,-1050.97 1915.44,-1045.27 1910.93,-1048.97 1914.22,-1050.97"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1907.74" y="-1088.53" font-family="Pretendard" font-size="13.00" fill="#47534a">아니요</text>
+<title>home&#45;&gt;records</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M292.68,-231.56C335,-231.56 381.2,-231.56 423.43,-231.56"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="423.31,-233.49 428.81,-231.56 423.31,-229.64 423.31,-233.49"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="329.2" y="-239.16" font-family="Pretendard" font-size="13.00" fill="#47534a">기록 확인</text>
 </g>
 
 <g id="alkong-1-unified-edge6" class="edge">
-<title>m2_undo&#45;&gt;doseState</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1757.35,-1033.6C1767.5,-1055.26 1779.53,-1080.93 1779.53,-1080.93 1779.53,-1080.93 1791.36,-1116.89 1802.15,-1149.7"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1800.32,-1150.29 1803.87,-1154.91 1803.98,-1149.09 1800.32,-1150.29"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1806.06" y="-1088.53" font-family="Pretendard" font-size="13.00" fill="#47534a">취소 반영</text>
+<title>home&#45;&gt;chat</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M272.69,-201.1C324.06,-188.63 383.54,-174.19 435.56,-161.57"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="435.98,-163.45 440.87,-160.28 435.07,-159.71 435.98,-163.45"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="340.57" y="-197.3" font-family="Pretendard" font-size="13.00" fill="#47534a">상담</text>
 </g>
 
 <g id="alkong-1-unified-edge8" class="edge">
-<title>m2_sensor&#45;&gt;m2_before</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1918.56,-961.02C1899.76,-925.86 1873.2,-876.16 1856.69,-845.27"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1858.46,-844.5 1854.16,-840.56 1855.06,-846.32 1858.46,-844.5"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1910.58" y="-907.33" font-family="Pretendard" font-size="13.00" fill="#47534a">예</text>
-</g>
-
-<g id="alkong-1-unified-edge10" class="edge">
-<title>m2_sensor&#45;&gt;m2_record</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1946.18,-952.92C1955.12,-875.04 1971.53,-732.13 1971.53,-732.13 1971.53,-732.13 1971.53,-706.53 1971.53,-706.53 1971.53,-706.53 1946.24,-691.35 1920.37,-675.83"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1921.37,-674.19 1915.67,-673.01 1919.39,-677.49 1921.37,-674.19"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1985.51" y="-810.73" font-family="Pretendard" font-size="13.00" fill="#47534a">아니요</text>
-</g>
-
-<g id="alkong-1-unified-edge9" class="edge">
-<title>m2_before&#45;&gt;m2_record</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1838.05,-792.74C1834.2,-768.21 1828.53,-732.13 1828.53,-732.13 1828.53,-732.13 1828.53,-706.53 1828.53,-706.53 1828.53,-706.53 1836.55,-692.74 1845.12,-678.01"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1846.76,-679.02 1847.86,-673.3 1843.43,-677.08 1846.76,-679.02"/>
-</g>
-
-<g id="alkong-1-unified-edge14" class="edge">
-<title>m2_before&#45;&gt;m2_record</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1844.67,-792.44C1848.7,-763.59 1855.73,-713.18 1860.51,-678.95"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1862.39,-679.39 1861.24,-673.68 1858.57,-678.86 1862.39,-679.39"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1878.51" y="-714.13" font-family="Pretendard" font-size="13.00" fill="#47534a">측정 건너뛰기</text>
-</g>
-
-<g id="alkong-1-unified-edge11" class="edge">
-<title>m2_record&#45;&gt;m2_after</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1823.03,-611.55C1798.93,-594.88 1773.53,-577.33 1773.53,-577.33 1773.53,-577.33 1756.9,-548.54 1743.63,-525.59"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1745.45,-524.88 1741.03,-521.08 1742.11,-526.8 1745.45,-524.88"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1792.41" y="-559.33" font-family="Pretendard" font-size="13.00" fill="#47534a">센서 사용</text>
-</g>
-
-<g id="alkong-1-unified-edge13" class="edge">
-<title>m2_record&#45;&gt;m2_save</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1863.24,-611.72C1861.2,-585.7 1858.53,-551.73 1858.53,-551.73 1858.53,-551.73 1836.53,-416.13 1836.53,-416.13 1836.53,-416.13 1798.29,-393 1763.77,-372.13"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1765.14,-370.7 1759.44,-369.5 1763.15,-374 1765.14,-370.7"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1876.38" y="-491.53" font-family="Pretendard" font-size="13.00" fill="#47534a">측정 없이 기록</text>
-</g>
-
-<g id="alkong-1-unified-edge12" class="edge">
-<title>m2_after&#45;&gt;m2_save</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1717.22,-473.45C1710.33,-458.58 1702.53,-441.73 1702.53,-441.73 1702.53,-441.73 1702.53,-416.13 1702.53,-416.13 1702.53,-416.13 1704.42,-395.41 1706.24,-375.49"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1708.14,-375.81 1706.72,-370.16 1704.31,-375.46 1708.14,-375.81"/>
-</g>
-
-<g id="alkong-1-unified-edge15" class="edge">
-<title>m2_after&#45;&gt;m2_save</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1724.95,-473.32C1722.01,-447.72 1717.14,-405.47 1713.67,-375.26"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1715.6,-375.22 1713.06,-369.98 1711.78,-375.66 1715.6,-375.22"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1743.32" y="-423.73" font-family="Pretendard" font-size="13.00" fill="#47534a">측정 건너뛰기</text>
-</g>
-
-<g id="alkong-1-unified-edge38" class="edge">
-<title>m2_save&#45;&gt;patientHome</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1687.15,-368.74C1652.68,-414.05 1590.53,-495.73 1590.53,-495.73 1590.53,-1204.53 1590.53,-1204.53 1590.53,-1204.53 1590.53,-1204.53 919.37,-1345.63 657.99,-1400.59"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="657.83,-1398.65 652.84,-1401.67 658.62,-1402.42 657.83,-1398.65"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1605.78" y="-810.73" font-family="Pretendard" font-size="13.00" fill="#47534a">확인</text>
-</g>
-
-<g id="alkong-1-unified-edge4" class="edge">
-<title>m2_alarm&#45;&gt;doseState</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1636.12,-1392.78C1672.69,-1355.25 1736.28,-1289.98 1778.14,-1247.01"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1779.47,-1248.41 1781.93,-1243.12 1776.71,-1245.72 1779.47,-1248.41"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1737.14" y="-1308.13" font-family="Pretendard" font-size="13.00" fill="#47534a">앱 열기</text>
-</g>
-
-<g id="alkong-1-unified-edge40" class="edge">
-<title>medicines&#45;&gt;patientHome</title>
-<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M595.57,-1250.84C616.8,-1275.39 638.53,-1300.53 638.53,-1300.53 638.53,-1300.53 638.53,-1326.13 638.53,-1326.13 638.53,-1326.13 621.01,-1346.39 602.08,-1368.29"/>
-<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="600.79,-1366.83 598.65,-1372.25 603.71,-1369.35 600.79,-1366.83"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="657.41" y="-1308.13" font-family="Pretendard" font-size="13.00" fill="#47534a">메뉴 이동</text>
-</g>
-
-<g id="alkong-1-unified-edge16" class="edge">
-<title>medicines&#45;&gt;m3_detail</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M638.41,-1182.63C755.57,-1154.52 955.53,-1106.53 955.53,-1106.53 955.53,-1106.53 1016.12,-1067.01 1062.02,-1037.07"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1062.85,-1038.83 1066.4,-1034.21 1060.74,-1035.61 1062.85,-1038.83"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1012.35" y="-1088.53" font-family="Pretendard" font-size="13.00" fill="#47534a">약 자세히</text>
-</g>
-
-<g id="alkong-1-unified-edge34" class="edge">
-<title>medicines&#45;&gt;pharmacist</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M621.42,-1172.15C714.57,-1129.21 873.53,-1055.93 873.53,-1055.93 873.53,-1055.93 873.53,-950.33 873.53,-950.33 873.53,-950.33 738.07,-893.5 643.97,-854.03"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="644.91,-852.33 639.09,-851.98 643.42,-855.88 644.91,-852.33"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="888.8" y="-997.93" font-family="Pretendard" font-size="13.00" fill="#47534a">AI 약사</text>
-</g>
-
-<g id="alkong-1-unified-edge18" class="edge">
-<title>medicines&#45;&gt;dur</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M649.92,-1189.98C845.63,-1163.95 1277.53,-1106.53 1277.53,-1106.53 1277.53,-1106.53 1277.53,-950.33 1277.53,-950.33 1277.53,-950.33 1230.53,-899.73 1230.53,-899.73 1230.53,-899.73 1212.36,-886.98 1190.29,-871.49"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1191.63,-870.08 1186.02,-868.5 1189.42,-873.23 1191.63,-870.08"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1299.66" y="-997.93" font-family="Pretendard" font-size="13.00" fill="#47534a">함께먹기 주의</text>
-</g>
-
-<g id="alkong-1-unified-edge19" class="edge">
-<title>medicines&#45;&gt;remaining</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M650.52,-1190.37C852.33,-1164.53 1305.53,-1106.53 1305.53,-1106.53 1305.53,-1106.53 1392.53,-1055.93 1392.53,-1055.93 1392.53,-1055.93 1392.53,-950.33 1392.53,-950.33 1392.53,-950.33 1229.88,-771.76 1152.51,-686.82"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1154.04,-685.63 1148.91,-682.87 1151.19,-688.23 1154.04,-685.63"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1388.21" y="-907.33" font-family="Pretendard" font-size="13.00" fill="#47534a">일정 확인</text>
-</g>
-
-
-<g id="alkong-1-unified-edge33" class="edge">
-<title>medicines&#45;&gt;out_0</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M502.96,-1164.04C451.38,-1126.28 373.76,-1069.45 326.27,-1034.68"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="327.59,-1033.27 322.02,-1031.57 325.32,-1036.37 327.59,-1033.27"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="440.53" y="-1088.53" font-family="Pretendard" font-size="13.00" fill="#47534a">처방전 등록</text>
-</g>
-
-<g id="alkong-1-unified-edge17" class="edge">
-<title>m3_detail&#45;&gt;pharmacist</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1067.54,-972.78C1021.15,-942.52 955.53,-899.73 955.53,-899.73 955.53,-899.73 762.39,-859.75 644.53,-835.35"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="645.04,-833.49 639.26,-834.26 644.26,-837.26 645.04,-833.49"/>
-</g>
-
-
-<g id="alkong-1-unified-edge23" class="edge">
-<title>pharmacist&#45;&gt;m5_reply</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M561.79,-776.03C571.75,-714.07 591.08,-593.82 600.74,-533.72"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="602.63,-534.13 601.6,-528.4 598.83,-533.52 602.63,-534.13"/>
-</g>
-
-<g id="alkong-1-unified-edge27" class="edge">
-<title>pharmacist&#45;&gt;chatHistory</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M580.27,-775.9C596.92,-749.62 618.92,-714.9 636.27,-687.52"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="637.85,-688.63 639.17,-682.95 634.6,-686.57 637.85,-688.63"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="641.88" y="-714.13" font-family="Pretendard" font-size="13.00" fill="#47534a">지난 상담</text>
-</g>
-
-
-<g id="alkong-1-unified-edge39" class="edge">
-<title>records&#45;&gt;patientHome</title>
-<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M627.75,-1045.69C638.21,-1051.71 645.53,-1055.93 645.53,-1055.93 645.53,-1055.93 1962.53,-1080.93 1962.53,-1080.93 1962.53,-1080.93 1972.53,-1131.53 1972.53,-1131.53 1972.53,-1131.53 1972.53,-1275.53 1972.53,-1275.53 1972.53,-1275.53 1015.8,-1374.51 674.62,-1409.81"/>
-<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="674.53,-1407.88 669.26,-1410.36 674.93,-1411.71 674.53,-1407.88"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1989.41" y="-1198.33" font-family="Pretendard" font-size="13.00" fill="#47534a">오늘로</text>
-</g>
-
-
-<g id="alkong-1-unified-edge20" class="edge">
-<title>records&#45;&gt;heartRecords</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M483.46,-978.35C442.19,-964.73 398.53,-950.33 398.53,-950.33 398.53,-950.33 313.53,-925.33 313.53,-925.33 313.53,-925.33 313.53,-899.73 313.53,-899.73 313.53,-899.73 313.9,-892.09 314.41,-881.46"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="316.32,-881.83 314.67,-876.24 312.48,-881.64 316.32,-881.83"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="334.03" y="-907.33" font-family="Pretendard" font-size="13.00" fill="#47534a">연결된 심박</text>
-</g>
-
-<g id="alkong-1-unified-edge21" class="edge">
-<title>records&#45;&gt;heartRecords</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M493,-953.47C462.93,-930.07 426.6,-901.8 394.82,-877.07"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="396.36,-875.82 390.83,-873.96 393.99,-878.86 396.36,-875.82"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="469.66" y="-907.33" font-family="Pretendard" font-size="13.00" fill="#47534a">심박 기록</text>
-</g>
-
-<g id="alkong-1-unified-edge22" class="edge">
-<title>heartRecords&#45;&gt;records</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M308.43,-874.88C306.25,-888.8 304.53,-899.73 304.53,-899.73 304.53,-899.73 304.53,-925.33 304.53,-925.33 304.53,-925.33 398.53,-950.33 398.53,-950.33 398.53,-950.33 437.87,-963.3 477.16,-976.27"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="476.34,-978.03 482.17,-977.92 477.55,-974.37 476.34,-978.03"/>
-</g>
-
-<g id="alkong-1-unified-edge24" class="edge">
-<title>m5_reply&#45;&gt;m5_next</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M590.92,-466.31C578.96,-443.77 562.22,-412.22 548.42,-386.21"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="550.25,-385.57 545.98,-381.62 546.85,-387.38 550.25,-385.57"/>
-</g>
-
-<g id="alkong-1-unified-edge25" class="edge">
-<title>m5_next&#45;&gt;pharmacist</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M521.53,-390.41C520.14,-425.85 518.53,-466.73 518.53,-466.73 518.53,-466.73 518.53,-526.73 518.53,-526.73 518.53,-526.73 539.26,-688.19 549.69,-769.4"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="547.76,-769.5 550.37,-774.71 551.58,-769.01 547.76,-769.5"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="538.43" y="-559.33" font-family="Pretendard" font-size="13.00" fill="#47534a">예</text>
-</g>
-
-<g id="alkong-1-unified-edge26" class="edge">
-<title>m5_next&#45;&gt;chatReturn</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M523.53,-285.38C523.53,-263.24 523.53,-237.83 523.53,-217.21"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="525.46,-217.27 523.53,-211.77 521.61,-217.27 525.46,-217.27"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="540.41" y="-242.53" font-family="Pretendard" font-size="13.00" fill="#47534a">아니요</text>
-</g>
-
-<g id="alkong-1-unified-edge28" class="edge">
-<title>chatHistory&#45;&gt;m5_reply</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M648.84,-602.17C640.14,-580.71 629.41,-554.21 620.93,-533.27"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="622.73,-532.6 618.89,-528.23 619.17,-534.05 622.73,-532.6"/>
-</g>
-
-<g id="alkong-1-unified-edge41" class="edge">
-<title>chatReturn&#45;&gt;medicines</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M576.43,-197.43C689.5,-240.4 944.53,-337.33 944.53,-337.33 944.53,-565.53 944.53,-565.53 944.53,-565.53 944.53,-565.53 962.53,-681.53 962.53,-681.53 962.53,-681.53 1022.53,-874.73 1022.53,-874.73 1022.53,-874.73 1212.53,-950.33 1212.53,-950.33 1212.53,-950.33 1212.53,-1055.93 1212.53,-1055.93 1212.53,-1055.93 1082.53,-1106.53 1082.53,-1106.53 1082.53,-1106.53 802.9,-1157.46 651.02,-1185.13"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="650.74,-1183.23 645.67,-1186.1 651.43,-1187.01 650.74,-1183.23"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="977.78" y="-636.73" font-family="Pretendard" font-size="13.00" fill="#47534a">환자</text>
-</g>
-
-<g id="alkong-1-unified-edge42" class="edge">
-<title>chatReturn&#45;&gt;out_2</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M465.81,-156.34C393.02,-132.4 267.18,-91.02 182.67,-63.22"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="183.52,-61.47 177.69,-61.59 182.32,-65.13 183.52,-61.47"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="364.74" y="-99.73" font-family="Pretendard" font-size="13.00" fill="#47534a">보호자</text>
-</g>
-
-<g id="alkong-1-unified-edge1" class="edge">
-<title>in_0&#45;&gt;patientHome</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M671.52,-1573.16C676.6,-1559.23 681.53,-1545.73 681.53,-1545.73 681.53,-1545.73 681.53,-1520.13 681.53,-1520.13 681.53,-1520.13 648.3,-1494.81 615.97,-1470.18"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="617.42,-1468.86 611.88,-1467.06 615.09,-1471.92 617.42,-1468.86"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="703.41" y="-1527.73" font-family="Pretendard" font-size="13.00" fill="#47534a">환자·최초 이용</text>
+<title>home&#45;&gt;other</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M199.07,-201.15C275.23,-156.53 408.32,-78.56 408.32,-78.56 408.32,-78.56 433.23,-71.52 463.34,-63"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="463.76,-64.88 468.53,-61.54 462.71,-61.18 463.76,-64.88"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="329.2" y="-140.02" font-family="Pretendard" font-size="13.00" fill="#47534a">다른 기능</text>
 </g>
 
 <g id="alkong-1-unified-edge2" class="edge">
-<title>in_0&#45;&gt;patientHome</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M606.76,-1583.32C561.99,-1566.69 505.53,-1545.73 505.53,-1545.73 505.53,-1545.73 505.53,-1520.13 505.53,-1520.13 505.53,-1520.13 513.67,-1504.49 523.39,-1485.84"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="524.98,-1486.94 525.82,-1481.18 521.57,-1485.17 524.98,-1486.94"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="520.78" y="-1527.73" font-family="Pretendard" font-size="13.00" fill="#47534a">환자</text>
+<title>dose&#45;&gt;sensor</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M718.78,-435.56C755.39,-435.56 794.19,-435.56 829.47,-435.56"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="829.15,-437.49 834.65,-435.56 829.15,-433.64 829.15,-437.49"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="761.8" y="-443.16" font-family="Pretendard" font-size="13.00" fill="#47534a">선택</text>
 </g>
 
-<g id="alkong-1-unified-edge36" class="edge">
-<title>in_0&#45;&gt;patientHome</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M630.51,-1577.87C612.29,-1562.45 592.53,-1545.73 592.53,-1545.73 592.53,-1545.73 584.66,-1519.86 576.18,-1491.99"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="578.09,-1491.64 574.65,-1486.94 574.4,-1492.76 578.09,-1491.64"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="611.41" y="-1527.73" font-family="Pretendard" font-size="13.00" fill="#47534a">등록 반영</text>
+<g id="alkong-1-unified-edge4" class="edge">
+<title>medicines&#45;&gt;dur</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M716.86,-333.56C755.3,-333.56 796.27,-333.56 833.14,-333.56"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="833.11,-335.49 838.61,-333.56 833.11,-331.64 833.11,-335.49"/>
 </g>
 
-<g id="alkong-1-unified-edge37" class="edge">
-<title>in_0&#45;&gt;m2_alarm</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M736.83,-1588.85C913.57,-1555.42 1349.6,-1472.92 1528.75,-1439.03"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1528.88,-1440.96 1533.93,-1438.05 1528.17,-1437.18 1528.88,-1440.96"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1099.33" y="-1527.73" font-family="Pretendard" font-size="13.00" fill="#47534a">복약 시각 알림</text>
-</g>
-
-<g id="alkong-1-unified-edge32" class="edge">
-<title>in_2&#45;&gt;pharmacist</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M731.17,-976.37C698.13,-946.38 643.04,-896.37 603.35,-860.34"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="604.97,-859.21 599.6,-856.93 602.38,-862.06 604.97,-859.21"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="685.01" y="-907.33" font-family="Pretendard" font-size="13.00" fill="#47534a">AI 약사</text>
+<g id="alkong-1-unified-edge7" class="edge">
+<title>chat&#45;&gt;reply</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M694.69,-129.56C730.81,-129.56 770.52,-129.56 807.78,-129.56"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="807.35,-131.49 812.85,-129.56 807.35,-127.64 807.35,-131.49"/>
 </g>
 
 <g id="alkong-1-unified-node1" class="node">
-<title>patientHome</title>
-<polygon fill="none" stroke="#89928b" points="555.53,-1495.13 420.17,-1423.13 555.53,-1351.13 690.89,-1423.13 555.53,-1495.13"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-1437.53" font-family="Pretendard" font-size="16.00" fill="#202621">환자 오늘</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-1418.33" font-family="Pretendard" font-size="16.00" fill="#202621">첫 사용 안내 메뉴</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-1399.13" font-family="Pretendard" font-size="16.00" fill="#202621">선택</text>
+<title>home</title>
+<path fill="none" stroke="#89928b" d="M280.32,-261.56C280.32,-261.56 12,-261.56 12,-261.56 6,-261.56 0,-255.56 0,-249.56 0,-249.56 0,-213.56 0,-213.56 0,-207.56 6,-201.56 12,-201.56 12,-201.56 280.32,-201.56 280.32,-201.56 286.32,-201.56 292.32,-207.56 292.32,-213.56 292.32,-213.56 292.32,-249.56 292.32,-249.56 292.32,-255.56 286.32,-261.56 280.32,-261.56"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="146.16" y="-236.36" font-family="Pretendard" font-size="16.00" fill="#202621">환자 · 오늘</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="146.16" y="-217.16" font-family="Pretendard" font-size="16.00" fill="#202621">첫 사용 안내 · 아침·점심·저녁 상태</text>
 </g>
 
 <g id="alkong-1-unified-node2" class="node">
-<title>doseState</title>
-<polygon fill="none" stroke="#89928b" points="1819.53,-1256.33 1684.17,-1203.53 1819.53,-1150.73 1954.89,-1203.53 1819.53,-1256.33"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1819.53" y="-1208.33" font-family="Pretendard" font-size="16.00" fill="#202621">아침 점심 저녁</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1819.53" y="-1189.13" font-family="Pretendard" font-size="16.00" fill="#202621">이미 복용했나요?</text>
+<title>dose</title>
+<polygon fill="none" stroke="#89928b" points="718.55,-475.16 418.31,-475.16 418.31,-395.96 718.55,-395.96 718.55,-475.16"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-449.96" font-family="Pretendard" font-size="16.00" fill="#202621">복약 기록</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-430.76" font-family="Pretendard" font-size="16.00" fill="#202621">복용 완료·시각 저장 · 기록 되돌리기</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-411.56" font-family="Pretendard" font-size="16.00" fill="#202621">복약 알림·잠금 화면 안내</text>
 </g>
 
 <g id="alkong-1-unified-node3" class="node">
-<title>m2_undo</title>
-<polygon fill="none" stroke="#89928b" points="1797.53,-1033.13 1689.53,-1033.13 1689.53,-973.13 1797.53,-973.13 1797.53,-1033.13"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1743.53" y="-1007.93" font-family="Pretendard" font-size="16.00" fill="#202621">복용 기록</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1743.53" y="-988.73" font-family="Pretendard" font-size="16.00" fill="#202621">되돌리기</text>
+<title>sensor</title>
+<polygon fill="none" stroke="#89928b" points="1072.67,-458.6 836.51,-458.6 836.51,-412.52 1072.67,-412.52 1072.67,-458.6"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="954.59" y="-430.76" font-family="Pretendard" font-size="16.00" fill="#202621">센서 사용 시 전후 심박 측정</text>
 </g>
 
 <g id="alkong-1-unified-node4" class="node">
-<title>m2_sensor</title>
-<polygon fill="none" stroke="#89928b" points="1940.53,-1055.93 1835.05,-1003.13 1940.53,-950.33 2046.01,-1003.13 1940.53,-1055.93"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1940.53" y="-1007.93" font-family="Pretendard" font-size="16.00" fill="#202621">센서를</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1940.53" y="-988.73" font-family="Pretendard" font-size="16.00" fill="#202621">사용하나요?</text>
+<title>medicines</title>
+<polygon fill="none" stroke="#89928b" points="716.39,-373.16 420.47,-373.16 420.47,-293.96 716.39,-293.96 716.39,-373.16"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-347.96" font-family="Pretendard" font-size="16.00" fill="#202621">내 약·상세 정보</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-328.76" font-family="Pretendard" font-size="16.00" fill="#202621">효능·용법·주의 · 복용 일정·남은 약</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-309.56" font-family="Pretendard" font-size="16.00" fill="#202621">재처방·약 등록 안내</text>
 </g>
 
 <g id="alkong-1-unified-node5" class="node">
-<title>m2_before</title>
-<polygon fill="none" stroke="#89928b" points="1923.61,-838.97 1759.45,-838.97 1759.45,-792.89 1923.61,-792.89 1923.61,-838.97"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1841.53" y="-811.13" font-family="Pretendard" font-size="16.00" fill="#202621">먹기 전 심박 측정</text>
+<title>dur</title>
+<polygon fill="none" stroke="#89928b" points="1068.71,-373.16 840.47,-373.16 840.47,-293.96 1068.71,-293.96 1068.71,-373.16"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="954.59" y="-347.96" font-family="Pretendard" font-size="16.00" fill="#202621">함께먹기 확인</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="954.59" y="-328.76" font-family="Pretendard" font-size="16.00" fill="#202621">병용·연령·임부·중복 주의</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="954.59" y="-309.56" font-family="Pretendard" font-size="16.00" fill="#202621">정상·주의·자료부족 결과</text>
 </g>
 
 <g id="alkong-1-unified-node6" class="node">
-<title>m2_record</title>
-<polygon fill="none" stroke="#89928b" points="1937.53,-671.93 1793.53,-671.93 1793.53,-611.93 1937.53,-611.93 1937.53,-671.93"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1865.53" y="-646.73" font-family="Pretendard" font-size="16.00" fill="#202621">복용 완료 실제</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1865.53" y="-627.53" font-family="Pretendard" font-size="16.00" fill="#202621">시각 기록</text>
+<title>records</title>
+<polygon fill="none" stroke="#89928b" points="706.31,-271.16 430.55,-271.16 430.55,-191.96 706.31,-191.96 706.31,-271.16"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-245.96" font-family="Pretendard" font-size="16.00" fill="#202621">복약·심박 기록</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-226.76" font-family="Pretendard" font-size="16.00" fill="#202621">날짜·월간 달력 · 복용/미복용</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-207.56" font-family="Pretendard" font-size="16.00" fill="#202621">전후 심박·월간 그래프·측정 결과</text>
 </g>
 
 <g id="alkong-1-unified-node7" class="node">
-<title>m2_after</title>
-<polygon fill="none" stroke="#89928b" points="1809.61,-519.77 1645.45,-519.77 1645.45,-473.69 1809.61,-473.69 1809.61,-519.77"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1727.53" y="-491.93" font-family="Pretendard" font-size="16.00" fill="#202621">먹은 뒤 심박 측정</text>
+<title>chat</title>
+<polygon fill="none" stroke="#89928b" points="694.43,-169.16 442.43,-169.16 442.43,-89.96 694.43,-89.96 694.43,-169.16"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-143.96" font-family="Pretendard" font-size="16.00" fill="#202621">AI 약사 상담</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-124.76" font-family="Pretendard" font-size="16.00" fill="#202621">약 선택 · 추천 질문·직접 입력</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-105.56" font-family="Pretendard" font-size="16.00" fill="#202621">이전 상담 불러오기</text>
 </g>
 
 <g id="alkong-1-unified-node8" class="node">
-<title>m2_save</title>
-<polygon fill="none" stroke="#89928b" points="1781.53,-368.33 1637.53,-368.33 1637.53,-308.33 1781.53,-308.33 1781.53,-368.33"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1709.53" y="-343.13" font-family="Pretendard" font-size="16.00" fill="#202621">복약 심박 기록</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1709.53" y="-323.93" font-family="Pretendard" font-size="16.00" fill="#202621">저장</text>
+<title>reply</title>
+<polygon fill="none" stroke="#89928b" points="1094.63,-159.56 814.55,-159.56 814.55,-99.56 1094.63,-99.56 1094.63,-159.56"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="954.59" y="-134.36" font-family="Pretendard" font-size="16.00" fill="#202621">답변·주의사항 확인</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="954.59" y="-115.16" font-family="Pretendard" font-size="16.00" fill="#202621">추가 질문 · 상담 전 화면으로 복귀</text>
 </g>
 
 <g id="alkong-1-unified-node9" class="node">
-<title>m2_alarm</title>
-<polygon fill="none" stroke="#89928b" points="1679.53,-1453.13 1535.53,-1453.13 1535.53,-1393.13 1679.53,-1393.13 1679.53,-1453.13"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1607.53" y="-1427.93" font-family="Pretendard" font-size="16.00" fill="#202621">복약 알림 잠금</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1607.53" y="-1408.73" font-family="Pretendard" font-size="16.00" fill="#202621">화면 안내</text>
-</g>
-
-<g id="alkong-1-unified-node10" class="node">
-<title>medicines</title>
-<polygon fill="none" stroke="#89928b" points="555.53,-1275.53 439.97,-1203.53 555.53,-1131.53 671.09,-1203.53 555.53,-1275.53"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-1217.93" font-family="Pretendard" font-size="16.00" fill="#202621">내 약</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-1198.73" font-family="Pretendard" font-size="16.00" fill="#202621">목록 복약정보</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-1179.53" font-family="Pretendard" font-size="16.00" fill="#202621">항목 선택</text>
-</g>
-
-<g id="alkong-1-unified-node11" class="node">
-<title>m3_detail</title>
-<polygon fill="none" stroke="#89928b" points="1194.61,-1033.13 1030.45,-1033.13 1030.45,-973.13 1194.61,-973.13 1194.61,-1033.13"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1112.53" y="-1007.93" font-family="Pretendard" font-size="16.00" fill="#202621">약 상세 효능 용법</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1112.53" y="-988.73" font-family="Pretendard" font-size="16.00" fill="#202621">주의사항</text>
-</g>
-
-<g id="alkong-1-unified-node12" class="node">
-<title>pharmacist</title>
-<polygon fill="none" stroke="#89928b" points="637.61,-855.53 473.45,-855.53 473.45,-776.33 637.61,-776.33 637.61,-855.53"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-830.33" font-family="Pretendard" font-size="16.00" fill="#202621">AI 약사 상담</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-811.13" font-family="Pretendard" font-size="16.00" fill="#202621">약 선택 추천 질문</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-791.93" font-family="Pretendard" font-size="16.00" fill="#202621">직접 입력</text>
-</g>
-
-<g id="alkong-1-unified-node13" class="node">
-<title>dur</title>
-<polygon fill="none" stroke="#89928b" points="1184.53,-874.73 1040.53,-874.73 1040.53,-757.13 1184.53,-757.13 1184.53,-874.73"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1112.53" y="-849.53" font-family="Pretendard" font-size="16.00" fill="#202621">함께먹기 확인</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1112.53" y="-830.33" font-family="Pretendard" font-size="16.00" fill="#202621">병용 연령 임부</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1112.53" y="-811.13" font-family="Pretendard" font-size="16.00" fill="#202621">중복 주의</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1112.53" y="-791.93" font-family="Pretendard" font-size="16.00" fill="#202621">정상 주의</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1112.53" y="-772.73" font-family="Pretendard" font-size="16.00" fill="#202621">자료부족 결과</text>
-</g>
-
-<g id="alkong-1-unified-node14" class="node">
-<title>remaining</title>
-<polygon fill="none" stroke="#89928b" points="1194.61,-681.53 1030.45,-681.53 1030.45,-602.33 1194.61,-602.33 1194.61,-681.53"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1112.53" y="-656.33" font-family="Pretendard" font-size="16.00" fill="#202621">복용 일정 남은 약</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1112.53" y="-637.13" font-family="Pretendard" font-size="16.00" fill="#202621">재처방 약 등록</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1112.53" y="-617.93" font-family="Pretendard" font-size="16.00" fill="#202621">안내</text>
-</g>
-
-<g id="alkong-1-unified-node15" class="node">
-<title>records</title>
-<polygon fill="none" stroke="#89928b" points="627.53,-1052.33 483.53,-1052.33 483.53,-953.93 627.53,-953.93 627.53,-1052.33"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-1027.13" font-family="Pretendard" font-size="16.00" fill="#202621">복약 기록</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-1007.93" font-family="Pretendard" font-size="16.00" fill="#202621">날짜 월간 달력</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-988.73" font-family="Pretendard" font-size="16.00" fill="#202621">시간대별 복용</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="555.53" y="-969.53" font-family="Pretendard" font-size="16.00" fill="#202621">미복용</text>
-</g>
-
-<g id="alkong-1-unified-node16" class="node">
-<title>heartRecords</title>
-<polygon fill="none" stroke="#89928b" points="389.53,-874.73 245.53,-874.73 245.53,-757.13 389.53,-757.13 389.53,-874.73"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="317.53" y="-849.53" font-family="Pretendard" font-size="16.00" fill="#202621">심박 기록</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="317.53" y="-830.33" font-family="Pretendard" font-size="16.00" fill="#202621">복약 전후 월간</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="317.53" y="-811.13" font-family="Pretendard" font-size="16.00" fill="#202621">그래프</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="317.53" y="-791.93" font-family="Pretendard" font-size="16.00" fill="#202621">측정 내역 개별</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="317.53" y="-772.73" font-family="Pretendard" font-size="16.00" fill="#202621">결과</text>
-</g>
-
-<g id="alkong-1-unified-node17" class="node">
-<title>m5_reply</title>
-<polygon fill="none" stroke="#89928b" points="676.37,-526.73 536.69,-526.73 536.69,-466.73 676.37,-466.73 676.37,-526.73"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="606.53" y="-501.53" font-family="Pretendard" font-size="16.00" fill="#202621">답변 주의사항</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="606.53" y="-482.33" font-family="Pretendard" font-size="16.00" fill="#202621">확인</text>
-</g>
-
-<g id="alkong-1-unified-node18" class="node">
-<title>m5_next</title>
-<polygon fill="none" stroke="#89928b" points="523.53,-391.13 421.29,-338.33 523.53,-285.53 625.77,-338.33 523.53,-391.13"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="523.53" y="-343.13" font-family="Pretendard" font-size="16.00" fill="#202621">추가 질문이</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="523.53" y="-323.93" font-family="Pretendard" font-size="16.00" fill="#202621">있나요?</text>
-</g>
-
-<g id="alkong-1-unified-node19" class="node">
-<title>chatHistory</title>
-<polygon fill="none" stroke="#89928b" points="718.53,-681.53 610.53,-681.53 610.53,-602.33 718.53,-602.33 718.53,-681.53"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="664.53" y="-656.33" font-family="Pretendard" font-size="16.00" fill="#202621">상담 내역</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="664.53" y="-637.13" font-family="Pretendard" font-size="16.00" fill="#202621">이전 대화</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="664.53" y="-617.93" font-family="Pretendard" font-size="16.00" fill="#202621">불러오기</text>
-</g>
-
-<g id="alkong-1-unified-node20" class="node">
-<title>chatReturn</title>
-<polygon fill="none" stroke="#89928b" points="523.53,-209.93 384.93,-176.33 523.53,-142.73 662.13,-176.33 523.53,-209.93"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="523.53" y="-171.53" font-family="Pretendard" font-size="16.00" fill="#202621">상담을 연 화면은?</text>
-</g>
-
-<g id="alkong-1-unified-node21" class="node">
-<title>in_0</title>
-<polygon fill="none" stroke="#89928b" points="565,-1593.92 660.53,-1570.73 756.06,-1593.92 755.97,-1631.44 565.09,-1631.44 565,-1593.92"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="660.53" y="-1600.09" font-family="Pretendard" font-size="14.00" fill="#202621">가입 처방전 등록</text>
-</g>
-
-<g id="alkong-1-unified-node22" class="node">
-<title>out_2</title>
-<polygon fill="none" stroke="#89928b" points="0,-23.19 95.53,0 191.06,-23.19 190.97,-60.72 0.09,-60.72 0,-23.19"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="95.53" y="-29.36" font-family="Pretendard" font-size="14.00" fill="#202621">보호자 가족 설정</text>
-</g>
-
-<g id="alkong-1-unified-node23" class="node">
-<title>in_2</title>
-<polygon fill="none" stroke="#89928b" points="664,-992.75 759.53,-969.56 855.06,-992.75 854.97,-1030.28 664.09,-1030.28 664,-992.75"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="759.53" y="-998.93" font-family="Pretendard" font-size="14.00" fill="#202621">보호자 가족 설정</text>
-</g>
-
-<g id="alkong-1-unified-node24" class="node">
-<title>out_0</title>
-<polygon fill="none" stroke="#89928b" points="189,-992.75 284.53,-969.56 380.06,-992.75 379.97,-1030.28 189.09,-1030.28 189,-992.75"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="284.53" y="-998.93" font-family="Pretendard" font-size="14.00" fill="#202621">가입 처방전 등록</text>
+<title>other</title>
+<polygon fill="none" stroke="#89928b" points="408.32,-23.19 568.43,0 728.55,-23.19 728.4,-60.72 408.47,-60.72 408.32,-23.19"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="568.43" y="-29.36" font-family="Pretendard" font-size="14.00" fill="#202621">약 등록 / 보호자·가족·설정으로</text>
 </g>
 </g>
 </svg>
 </div></div></div>
 
-<div class="ux-flow ux-connected-flow"><div class="ux-block-head"><div><h4>보호자·가족·설정</h4></div><button class="ux-chart-fit" type="button" data-chart-action="fit">전체 보기</button></div><div class="ux-chart-board" data-connected-chart><div class="ux-unified-chart" tabindex="0" aria-label="alkong 전체 연결 흐름." data-chart-width="1929" data-chart-height="1704" style="--chart-width:100%"><svg role="img" aria-labelledby="alkong-2-unified-title" width="1929pt" height="1704pt"
- viewBox="0.00 0.00 1929.00 1704.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<g id="alkong-2-unified-graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 1675.38)">
+<div class="ux-flow ux-connected-flow"><div class="ux-block-head"><div><h4>보호자·가족·설정</h4></div><button class="ux-chart-fit" type="button" data-chart-action="fit">전체 보기</button></div><div class="ux-chart-board" data-connected-chart><div class="ux-unified-chart" tabindex="0" aria-label="alkong 전체 연결 흐름." data-chart-width="830" data-chart-height="610" style="--chart-width:100%"><svg role="img" aria-labelledby="alkong-2-unified-title" width="830pt" height="610pt"
+ viewBox="0.00 0.00 830.00 610.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="alkong-2-unified-graph0" class="graph" transform="scale(1 1) rotate(0) translate(28.8 581.4)">
 <title id="alkong-2-unified-title">보호자·가족·설정</title>
-<polygon fill="white" stroke="none" points="-28.8,28.8 -28.8,-1675.38 1899.8,-1675.38 1899.8,28.8 -28.8,28.8"/>
+<polygon fill="white" stroke="none" points="-28.8,28.8 -28.8,-581.4 801.28,-581.4 801.28,28.8 -28.8,28.8"/>
 
-
-<g id="alkong-2-unified-edge3" class="edge">
-<title>guardianHome&#45;&gt;monitor</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M831.21,-1393.72C883.07,-1371.59 948,-1343.89 948,-1343.89 948,-1343.89 1000.66,-1314.82 1048.86,-1288.22"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1049.63,-1289.99 1053.52,-1285.64 1047.77,-1286.62 1049.63,-1289.99"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1006.51" y="-1325.89" font-family="Pretendard" font-size="13.00" fill="#47534a">현황</text>
+<g id="alkong-2-unified-edge1" class="edge">
+<title>entry&#45;&gt;guardian</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M122.23,-236.79C166.38,-260.22 238.79,-298.67 291.01,-326.39"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="289.99,-328.03 295.75,-328.9 291.79,-324.62 289.99,-328.03"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="199.03" y="-308.5" font-family="Pretendard" font-size="13.00" fill="#47534a">보호자</text>
 </g>
 
 <g id="alkong-2-unified-edge5" class="edge">
-<title>guardianHome&#45;&gt;m6_alert</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M845.8,-1399.5C929.27,-1376.76 1050,-1343.89 1050,-1343.89 1050,-1343.89 1217,-1293.29 1217,-1293.29 1217,-1293.29 1217,-1194.89 1217,-1194.89 1217,-1194.89 1175.11,-1126.65 1148.48,-1083.28"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1150.23,-1082.44 1145.71,-1078.76 1146.95,-1084.46 1150.23,-1082.44"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1232.25" y="-1238.89" font-family="Pretendard" font-size="13.00" fill="#47534a">알림</text>
-</g>
-
-<g id="alkong-2-unified-edge8" class="edge">
-<title>guardianHome&#45;&gt;onBehalf</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M871.92,-1409.89C1075.47,-1388.73 1507,-1343.89 1507,-1343.89 1507,-1343.89 1621,-1293.29 1621,-1293.29 1621,-1293.29 1621,-1194.89 1621,-1194.89 1621,-1194.89 1404,-924.69 1404,-924.69 1404,-924.69 1294.7,-895.8 1213.41,-874.32"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1214.25,-872.55 1208.44,-873.01 1213.26,-876.27 1214.25,-872.55"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1618.89" y="-1151.89" font-family="Pretendard" font-size="13.00" fill="#47534a">대신 등록</text>
-</g>
-
-<g id="alkong-2-unified-edge9" class="edge">
-<title>guardianHome&#45;&gt;careManage</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M873.29,-1410.53C1089.63,-1389.65 1564,-1343.89 1564,-1343.89 1564,-1343.89 1762,-1245.09 1762,-1245.09 1762,-1245.09 1762,-1245.09 1762,-849.49 1762,-849.49 1375.66,-750.68 1205.67,-707.21"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1206.35,-705.39 1200.54,-705.89 1205.4,-709.12 1206.35,-705.39"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1784" y="-1042.09" font-family="Pretendard" font-size="13.00" fill="#47534a">돌보는 분 관리</text>
-</g>
-
-<g id="alkong-2-unified-edge19" class="edge">
-<title>guardianHome&#45;&gt;info</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M798.74,-1380.73C827.48,-1343.36 866,-1293.29 866,-1293.29 866,-1293.29 866,-1194.89 866,-1194.89 866,-1194.89 847,-1144.29 847,-1144.29 847,-1144.29 829.8,-1123.38 811.44,-1101.08"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="813.12,-1100.08 808.13,-1097.06 810.14,-1102.53 813.12,-1100.08"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="881.25" y="-1238.89" font-family="Pretendard" font-size="13.00" fill="#47534a">설정</text>
-</g>
-
-<g id="alkong-2-unified-edge18" class="edge">
-<title>guardianHome&#45;&gt;out_1</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M868.43,-1408.56C1047.65,-1386.92 1404,-1343.89 1404,-1343.89 1404,-1343.89 1437.57,-1314.53 1468.12,-1287.83"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1469.09,-1289.53 1471.96,-1284.46 1466.55,-1286.63 1469.09,-1289.53"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1446.57" y="-1325.89" font-family="Pretendard" font-size="13.00" fill="#47534a">AI 약사</text>
+<title>entry&#45;&gt;info</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M164.46,-202.2C193.45,-197.28 226.4,-191.69 256.62,-186.57"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="256.58,-188.53 261.68,-185.71 255.94,-184.73 256.58,-188.53"/>
+<text font-weight="500" xml:space="preserve" text-anchor="start" x="203.91" y="-206.07" font-family="Pretendard" font-size="13.00" fill="#47534a">공통</text>
 </g>
 
 <g id="alkong-2-unified-edge2" class="edge">
-<title>family&#45;&gt;guardianHome</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M687.91,-1287.88C657.93,-1303.9 631,-1318.29 631,-1318.29 631,-1318.29 631,-1343.89 631,-1343.89 631,-1343.89 671.15,-1366.39 707.98,-1387.04"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="706.93,-1388.66 712.67,-1389.67 708.81,-1385.3 706.93,-1388.66"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="653" y="-1325.89" font-family="Pretendard" font-size="13.00" fill="#47534a">보호자 연결 후</text>
+<title>guardian&#45;&gt;family</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M394.43,-390.33C432.2,-420.39 484.48,-462 484.48,-462 484.48,-462 494.26,-465.49 508.7,-470.64"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="508.05,-472.45 513.87,-472.48 509.34,-468.82 508.05,-472.45"/>
 </g>
 
-
+<g id="alkong-2-unified-edge3" class="edge">
+<title>guardian&#45;&gt;monitor</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M441.74,-376.07C453.38,-378.25 465.58,-380.55 477.95,-382.88"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="477.32,-384.72 483.09,-383.84 478.04,-380.93 477.32,-384.72"/>
+</g>
 
 <g id="alkong-2-unified-edge4" class="edge">
-<title>monitor&#45;&gt;m6_call</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1068.93,-1194.51C1027.47,-1159.83 979,-1119.29 979,-1119.29 979,-1119.29 965.1,-950.04 959.4,-880.64"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="961.32,-880.54 958.95,-875.22 957.48,-880.85 961.32,-880.54"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="994.25" y="-1042.09" font-family="Pretendard" font-size="13.00" fill="#47534a">연락</text>
+<title>guardian&#45;&gt;proxy</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M441.74,-343.93C458.89,-340.71 477.28,-337.25 495.58,-333.81"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="495.93,-335.7 500.98,-332.79 495.21,-331.92 495.93,-335.7"/>
 </g>
 
 <g id="alkong-2-unified-edge6" class="edge">
-<title>m6_alert&#45;&gt;m6_call</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1101.55,-1017.12C1068.84,-979.64 1012.48,-915.06 980.66,-878.6"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="982.49,-877.77 977.43,-874.89 979.59,-880.3 982.49,-877.77"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1057.25" y="-932.29" font-family="Pretendard" font-size="13.00" fill="#47534a">전화</text>
+<title>info&#45;&gt;profile</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M447.74,-185.51C473.97,-189.96 502.66,-194.83 529.27,-199.34"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="528.9,-201.23 534.65,-200.25 529.55,-197.43 528.9,-201.23"/>
 </g>
 
 <g id="alkong-2-unified-edge7" class="edge">
-<title>m6_alert&#45;&gt;onBehalf</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1133.11,-1016.96C1138.99,-988.73 1147,-950.29 1147,-950.29 1147,-950.29 1147,-924.69 1147,-924.69 1147,-924.69 1144.87,-916.88 1142,-906.37"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="1143.89,-906.02 1140.59,-901.22 1140.18,-907.03 1143.89,-906.02"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1165.88" y="-932.29" font-family="Pretendard" font-size="13.00" fill="#47534a">등록 요청</text>
+<title>info&#45;&gt;settings</title>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M447.74,-154.15C465.14,-151.14 483.61,-147.94 501.85,-144.78"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="502.12,-146.68 507.21,-143.85 501.47,-142.89 502.12,-146.68"/>
 </g>
 
-
-<g id="alkong-2-unified-edge22" class="edge">
-<title>onBehalf&#45;&gt;guardianHome</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M1199.4,-900.11C1219.53,-913.63 1236,-924.69 1236,-924.69 1236,-924.69 1276,-1194.89 1276,-1194.89 1276,-1194.89 1276,-1293.29 1276,-1293.29 1276,-1293.29 1120,-1343.89 1120,-1343.89 1120,-1343.89 963.09,-1378.12 858.79,-1400.88"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="858.61,-1398.95 853.64,-1402 859.43,-1402.71 858.61,-1398.95"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="1291.01" y="-1151.89" font-family="Pretendard" font-size="13.00" fill="#47534a">등록 완료</text>
-</g>
-
-
-<g id="alkong-2-unified-edge23" class="edge">
-<title>onBehalf&#45;&gt;out_0</title>
-<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M1046.97,-810.13C1036.33,-804.89 1029,-801.29 1029,-801.29 1029,-801.29 736,-776.29 736,-776.29 736,-776.29 96,-621.49 96,-621.49 96,-621.49 32,-570.89 32,-570.89 32,-570.89 11,-485.89 11,-485.89 11,-485.89 0,-435.29 0,-435.29 0,-435.29 0,-389.21 0,-389.21 0,-389.21 228,-142.73 228,-142.73 228,-142.73 414.24,-93.59 535.68,-61.56"/>
-<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="535.99,-63.47 540.81,-60.2 535.01,-59.74 535.99,-63.47"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="22.12" y="-407.05" font-family="Pretendard" font-size="13.00" fill="#47534a">환자에게 도착</text>
-</g>
-
-<g id="alkong-2-unified-edge20" class="edge">
-<title>info&#45;&gt;family</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M781.23,-1111.78C784.95,-1129.64 788,-1144.29 788,-1144.29 788,-1144.29 788,-1169.89 788,-1169.89 788,-1169.89 785.87,-1177.69 783,-1188.2"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="781.18,-1187.54 781.59,-1193.35 784.89,-1188.56 781.18,-1187.54"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="803.25" y="-1151.89" font-family="Pretendard" font-size="13.00" fill="#47534a">가족</text>
-</g>
-
-<g id="alkong-2-unified-edge10" class="edge">
-<title>info&#45;&gt;m7_profile</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M725.16,-1001.1C701.56,-976.2 677,-950.29 677,-950.29 677,-950.29 663.25,-915.45 652.08,-887.15"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="653.91,-886.54 650.1,-882.13 650.32,-887.95 653.91,-886.54"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="693.88" y="-932.29" font-family="Pretendard" font-size="13.00" fill="#47534a">프로필</text>
-</g>
-
-<g id="alkong-2-unified-edge11" class="edge">
-<title>info&#45;&gt;m7_alarm</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M702.63,-1014.66C613.55,-971.56 465,-899.69 465,-899.69 465,-899.69 465,-801.29 465,-801.29 465,-801.29 536.86,-753.85 587.95,-720.12"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="588.78,-721.88 592.31,-717.25 586.66,-718.67 588.78,-721.88"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="483.75" y="-845.29" font-family="Pretendard" font-size="13.00" fill="#47534a">알람·알림</text>
-</g>
-
-<g id="alkong-2-unified-edge12" class="edge">
-<title>info&#45;&gt;m7_sensor</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M762.57,-978.47C753.44,-864.4 736,-646.49 736,-646.49 736,-646.49 698.65,-606.62 670.06,-576.11"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="671.66,-574.99 666.49,-572.3 668.85,-577.62 671.66,-574.99"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="765.09" y="-758.29" font-family="Pretendard" font-size="13.00" fill="#47534a">환자 센서</text>
-</g>
-
-<g id="alkong-2-unified-edge13" class="edge">
-<title>info&#45;&gt;m7_history</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M783.37,-984.34C803.15,-904.63 835,-776.29 835,-776.29 835,-776.29 835,-750.69 835,-750.69 835,-750.69 732,-510.89 732,-510.89 732,-510.89 691.84,-469.18 664.02,-440.28"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="665.48,-439.01 660.27,-436.38 662.7,-441.68 665.48,-439.01"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="847.32" y="-680.89" font-family="Pretendard" font-size="13.00" fill="#47534a">환자 처방전 기록</text>
-</g>
-
-<g id="alkong-2-unified-edge14" class="edge">
-<title>info&#45;&gt;m7_help</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M694.82,-1019.16C618.23,-990.77 509,-950.29 509,-950.29 509,-950.29 356,-851.49 356,-851.49 356,-851.49 356,-851.49 356,-411.25 356,-411.25 481.17,-369.04 564.73,-340.87"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="565.28,-342.71 569.88,-339.13 564.05,-339.07 565.28,-342.71"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="372.88" y="-603.49" font-family="Pretendard" font-size="13.00" fill="#47534a">도움말</text>
-</g>
-
-<g id="alkong-2-unified-edge15" class="edge">
+<g id="alkong-2-unified-edge8" class="edge">
 <title>info&#45;&gt;account</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M690.64,-1021.94C600.28,-993.5 463,-950.29 463,-950.29 463,-950.29 208,-851.49 208,-851.49 208,-851.49 208,-851.49 208,-314.17 208,-314.17 437.81,-249.37 561.42,-214.52"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="561.87,-216.39 566.64,-213.04 560.83,-212.68 561.87,-216.39"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="223.25" y="-535.69" font-family="Pretendard" font-size="13.00" fill="#47534a">계정</text>
-</g>
-
-<g id="alkong-2-unified-edge21" class="edge">
-<title>info&#45;&gt;out_0</title>
-<path fill="none" stroke="#a9b0ab" stroke-width="0.9" stroke-dasharray="5,2" d="M738.86,-992.6C721.18,-960.02 702,-924.69 702,-924.69 702,-924.69 456,-899.69 456,-899.69 456,-899.69 180,-621.49 180,-621.49 180,-621.49 61,-485.89 61,-485.89 61,-485.89 61,-460.29 61,-460.29 61,-460.29 111,-435.29 111,-435.29 111,-435.29 180,-292.13 180,-292.13 180,-292.13 464.02,-132.4 584.74,-64.51"/>
-<polygon fill="#a9b0ab" stroke="#a9b0ab" stroke-width="0.9" points="585.67,-66.2 589.52,-61.82 583.79,-62.84 585.67,-66.2"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="84.75" y="-467.89" font-family="Pretendard" font-size="13.00" fill="#47534a">메뉴로 돌아가기</text>
-</g>
-
-
-
-
-
-
-<g id="alkong-2-unified-edge16" class="edge">
-<title>account&#45;&gt;out_0</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M638,-142.31C638,-118.04 638,-89.31 638,-67.63"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="639.93,-67.71 638,-62.21 636.08,-67.71 639.93,-67.71"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="663.12" y="-99.73" font-family="Pretendard" font-size="13.00" fill="#47534a">로그아웃·탈퇴 확인</text>
-</g>
-
-<g id="alkong-2-unified-edge1" class="edge">
-<title>in_0&#45;&gt;guardianHome</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M768,-1564.48C768,-1541.16 768,-1509.19 768,-1481.52"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="769.93,-1481.82 768,-1476.32 766.08,-1481.82 769.93,-1481.82"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="784.88" y="-1507.09" font-family="Pretendard" font-size="13.00" fill="#47534a">보호자</text>
-</g>
-
-<g id="alkong-2-unified-edge24" class="edge">
-<title>in_1&#45;&gt;guardianHome</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M580.47,-1565.71C619.08,-1536.26 676.7,-1492.31 717.87,-1460.91"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="719.03,-1462.46 722.23,-1457.59 716.69,-1459.39 719.03,-1462.46"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="684.09" y="-1507.09" font-family="Pretendard" font-size="13.00" fill="#47534a">보호자</text>
-</g>
-
-<g id="alkong-2-unified-edge17" class="edge">
-<title>in_1&#45;&gt;info</title>
-<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M541.68,-1550.63C546.23,-1471.19 555,-1318.29 555,-1318.29 555,-1318.29 663.82,-1180.34 725.9,-1101.65"/>
-<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="727.18,-1103.14 729.08,-1097.63 724.16,-1100.75 727.18,-1103.14"/>
-<text font-weight="500" xml:space="preserve" text-anchor="start" x="572.25" y="-1325.89" font-family="Pretendard" font-size="13.00" fill="#47534a">내 정보</text>
+<path fill="none" stroke="#7e8981" stroke-width="0.9" d="M387.02,-146.53C424.93,-117.53 484.48,-72 484.48,-72 484.48,-72 498.52,-67.88 517.79,-62.22"/>
+<polygon fill="#7e8981" stroke="#7e8981" stroke-width="0.9" points="517.89,-64.19 522.63,-60.8 516.81,-60.5 517.89,-64.19"/>
 </g>
 
 <g id="alkong-2-unified-node1" class="node">
-<title>guardianHome</title>
-<polygon fill="none" stroke="#89928b" points="768,-1474.49 635.88,-1421.69 768,-1368.89 900.12,-1421.69 768,-1474.49"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="768" y="-1426.49" font-family="Pretendard" font-size="16.00" fill="#202621">보호자 돌보는 분</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="768" y="-1407.29" font-family="Pretendard" font-size="16.00" fill="#202621">환자 기능 선택</text>
+<title>entry</title>
+<path fill="none" stroke="#89928b" d="M152.16,-236.4C152.16,-236.4 12,-236.4 12,-236.4 6,-236.4 0,-230.4 0,-224.4 0,-224.4 0,-207.6 0,-207.6 0,-201.6 6,-195.6 12,-195.6 12,-195.6 152.16,-195.6 152.16,-195.6 158.16,-195.6 164.16,-201.6 164.16,-207.6 164.16,-207.6 164.16,-224.4 164.16,-224.4 164.16,-230.4 158.16,-236.4 152.16,-236.4"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="82.08" y="-211.2" font-family="Pretendard" font-size="16.00" fill="#202621">환자·보호자 화면</text>
 </g>
 
 <g id="alkong-2-unified-node2" class="node">
-<title>family</title>
-<polygon fill="none" stroke="#89928b" points="847.92,-1293.29 688.08,-1293.29 688.08,-1194.89 847.92,-1194.89 847.92,-1293.29"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="768" y="-1268.09" font-family="Pretendard" font-size="16.00" fill="#202621">가족 연결</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="768" y="-1248.89" font-family="Pretendard" font-size="16.00" fill="#202621">이메일 초대 수락</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="768" y="-1229.69" font-family="Pretendard" font-size="16.00" fill="#202621">거절</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="768" y="-1210.49" font-family="Pretendard" font-size="16.00" fill="#202621">요청 대기 취소</text>
+<title>guardian</title>
+<polygon fill="none" stroke="#89928b" points="441.36,-390 269.28,-390 269.28,-330 441.36,-330 441.36,-390"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="355.32" y="-364.8" font-family="Pretendard" font-size="16.00" fill="#202621">보호자 · 돌보는 분</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="355.32" y="-345.6" font-family="Pretendard" font-size="16.00" fill="#202621">환자·기능 선택</text>
 </g>
 
 <g id="alkong-2-unified-node3" class="node">
-<title>monitor</title>
-<polygon fill="none" stroke="#89928b" points="1199,-1293.29 1055,-1293.29 1055,-1194.89 1199,-1194.89 1199,-1293.29"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-1268.09" font-family="Pretendard" font-size="16.00" fill="#202621">복약 최근 심박</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-1248.89" font-family="Pretendard" font-size="16.00" fill="#202621">현황</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-1229.69" font-family="Pretendard" font-size="16.00" fill="#202621">복약 달력 심박</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-1210.49" font-family="Pretendard" font-size="16.00" fill="#202621">추이</text>
+<title>family</title>
+<polygon fill="none" stroke="#89928b" points="770.32,-552.6 486.64,-552.6 486.64,-473.4 770.32,-473.4 770.32,-552.6"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-527.4" font-family="Pretendard" font-size="16.00" fill="#202621">가족 연결·관리</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-508.2" font-family="Pretendard" font-size="16.00" fill="#202621">이메일 초대·수락·거절·대기·취소</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-489" font-family="Pretendard" font-size="16.00" fill="#202621">건강 정보 · 연결 해제</text>
 </g>
 
 <g id="alkong-2-unified-node4" class="node">
-<title>m6_alert</title>
-<polygon fill="none" stroke="#89928b" points="1206.92,-1077.29 1047.08,-1077.29 1047.08,-1017.29 1206.92,-1017.29 1206.92,-1077.29"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-1052.09" font-family="Pretendard" font-size="16.00" fill="#202621">미복용 이상 심박</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-1032.89" font-family="Pretendard" font-size="16.00" fill="#202621">등록 요청 알림</text>
+<title>monitor</title>
+<polygon fill="none" stroke="#89928b" points="772.48,-450.6 484.48,-450.6 484.48,-371.4 772.48,-371.4 772.48,-450.6"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-425.4" font-family="Pretendard" font-size="16.00" fill="#202621">복약·최근 심박 현황</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-406.2" font-family="Pretendard" font-size="16.00" fill="#202621">달력·심박 추이 · 미복용/이상 알림</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-387" font-family="Pretendard" font-size="16.00" fill="#202621">등록 요청 알림 · 전화 연결</text>
 </g>
 
 <g id="alkong-2-unified-node5" class="node">
-<title>m6_call</title>
-<polygon fill="none" stroke="#89928b" points="1011,-873.53 903,-873.53 903,-827.45 1011,-827.45 1011,-873.53"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="957" y="-845.69" font-family="Pretendard" font-size="16.00" fill="#202621">전화 연결</text>
+<title>proxy</title>
+<polygon fill="none" stroke="#89928b" points="754.48,-348.6 502.48,-348.6 502.48,-269.4 754.48,-269.4 754.48,-348.6"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-323.4" font-family="Pretendard" font-size="16.00" fill="#202621">처방전 대신 등록</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-304.2" font-family="Pretendard" font-size="16.00" fill="#202621">대상 선택 · 촬영·직접 입력</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-285" font-family="Pretendard" font-size="16.00" fill="#202621">환자에게 전달 → 약 등록 흐름</text>
 </g>
 
 <g id="alkong-2-unified-node6" class="node">
-<title>onBehalf</title>
-<polygon fill="none" stroke="#89928b" points="1206.92,-899.69 1047.08,-899.69 1047.08,-801.29 1206.92,-801.29 1206.92,-899.69"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-874.49" font-family="Pretendard" font-size="16.00" fill="#202621">처방전 대신 등록</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-855.29" font-family="Pretendard" font-size="16.00" fill="#202621">대상 선택 촬영</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-836.09" font-family="Pretendard" font-size="16.00" fill="#202621">직접 입력</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-816.89" font-family="Pretendard" font-size="16.00" fill="#202621">환자에게 전달</text>
+<title>info</title>
+<polygon fill="none" stroke="#89928b" points="447.48,-193.04 263.16,-193.04 263.16,-146.96 447.48,-146.96 447.48,-193.04"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="355.32" y="-165.2" font-family="Pretendard" font-size="16.00" fill="#202621">내 정보·보호자 설정</text>
 </g>
 
 <g id="alkong-2-unified-node7" class="node">
-<title>careManage</title>
-<polygon fill="none" stroke="#89928b" points="1199,-725.69 1055,-725.69 1055,-646.49 1199,-646.49 1199,-725.69"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-700.49" font-family="Pretendard" font-size="16.00" fill="#202621">돌보는 분 관리</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-681.29" font-family="Pretendard" font-size="16.00" fill="#202621">건강 정보 연결</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1127" y="-662.09" font-family="Pretendard" font-size="16.00" fill="#202621">해제</text>
+<title>profile</title>
+<polygon fill="none" stroke="#89928b" points="720.64,-246 536.32,-246 536.32,-186 720.64,-186 720.64,-246"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-220.8" font-family="Pretendard" font-size="16.00" fill="#202621">기본·건강 정보 수정</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-201.6" font-family="Pretendard" font-size="16.00" fill="#202621">처방전 기록·상세</text>
 </g>
 
 <g id="alkong-2-unified-node8" class="node">
-<title>info</title>
-<polygon fill="none" stroke="#89928b" points="768,-1119.29 649.2,-1047.29 768,-975.29 886.8,-1047.29 768,-1119.29"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="768" y="-1061.69" font-family="Pretendard" font-size="16.00" fill="#202621">내 정보 보호자</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="768" y="-1042.49" font-family="Pretendard" font-size="16.00" fill="#202621">설정</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="768" y="-1023.29" font-family="Pretendard" font-size="16.00" fill="#202621">변경할 항목</text>
+<title>settings</title>
+<polygon fill="none" stroke="#89928b" points="748.36,-162.6 508.6,-162.6 508.6,-83.4 748.36,-83.4 748.36,-162.6"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-137.4" font-family="Pretendard" font-size="16.00" fill="#202621">알람·센서 설정</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-118.2" font-family="Pretendard" font-size="16.00" fill="#202621">복약 알람·보호자 알림</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-99" font-family="Pretendard" font-size="16.00" fill="#202621">센서 검색 · Polar 연결·해제</text>
 </g>
 
 <g id="alkong-2-unified-node9" class="node">
-<title>m7_profile</title>
-<polygon fill="none" stroke="#89928b" points="710,-880.49 566,-880.49 566,-820.49 710,-820.49 710,-880.49"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-855.29" font-family="Pretendard" font-size="16.00" fill="#202621">기본 정보 건강</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-836.09" font-family="Pretendard" font-size="16.00" fill="#202621">정보 수정</text>
-</g>
-
-<g id="alkong-2-unified-node10" class="node">
-<title>m7_alarm</title>
-<polygon fill="none" stroke="#89928b" points="717.92,-716.09 558.08,-716.09 558.08,-656.09 717.92,-656.09 717.92,-716.09"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-690.89" font-family="Pretendard" font-size="16.00" fill="#202621">복약 알람 보호자</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-671.69" font-family="Pretendard" font-size="16.00" fill="#202621">알림 설정</text>
-</g>
-
-<g id="alkong-2-unified-node11" class="node">
-<title>m7_sensor</title>
-<polygon fill="none" stroke="#89928b" points="713.96,-570.89 562.04,-570.89 562.04,-510.89 713.96,-510.89 713.96,-570.89"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-545.69" font-family="Pretendard" font-size="16.00" fill="#202621">센서 검색 Polar</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-526.49" font-family="Pretendard" font-size="16.00" fill="#202621">연결 해제</text>
-</g>
-
-<g id="alkong-2-unified-node12" class="node">
-<title>m7_history</title>
-<polygon fill="none" stroke="#89928b" points="717.92,-435.29 558.08,-435.29 558.08,-389.21 717.92,-389.21 717.92,-435.29"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-407.45" font-family="Pretendard" font-size="16.00" fill="#202621">처방전 기록 상세</text>
-</g>
-
-<g id="alkong-2-unified-node13" class="node">
-<title>m7_help</title>
-<polygon fill="none" stroke="#89928b" points="717.92,-338.21 558.08,-338.21 558.08,-292.13 717.92,-292.13 717.92,-338.21"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-310.37" font-family="Pretendard" font-size="16.00" fill="#202621">도움말 정책 확인</text>
-</g>
-
-<g id="alkong-2-unified-node14" class="node">
 <title>account</title>
-<polygon fill="none" stroke="#89928b" points="707.84,-241.13 568.16,-241.13 568.16,-142.73 707.84,-142.73 707.84,-241.13"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-215.93" font-family="Pretendard" font-size="16.00" fill="#202621">계정 관리</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-196.73" font-family="Pretendard" font-size="16.00" fill="#202621">비밀번호 변경</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-177.53" font-family="Pretendard" font-size="16.00" fill="#202621">로그아웃 회원</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-158.33" font-family="Pretendard" font-size="16.00" fill="#202621">탈퇴</text>
-</g>
-
-<g id="alkong-2-unified-node15" class="node">
-<title>in_0</title>
-<polygon fill="none" stroke="#89928b" points="672.47,-1587.96 768,-1564.77 863.53,-1587.96 863.44,-1625.49 672.56,-1625.49 672.47,-1587.96"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="768" y="-1594.13" font-family="Pretendard" font-size="14.00" fill="#202621">가입 처방전 등록</text>
-</g>
-
-<g id="alkong-2-unified-node16" class="node">
-<title>out_0</title>
-<polygon fill="none" stroke="#89928b" points="542.47,-23.19 638,0 733.53,-23.19 733.44,-60.72 542.56,-60.72 542.47,-23.19"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="638" y="-29.36" font-family="Pretendard" font-size="14.00" fill="#202621">가입 처방전 등록</text>
-</g>
-
-<g id="alkong-2-unified-node17" class="node">
-<title>in_1</title>
-<polygon fill="none" stroke="#89928b" points="452.65,-1583.42 539,-1550.09 625.35,-1583.42 625.27,-1637.36 452.73,-1637.36 452.65,-1583.42"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="539" y="-1602.53" font-family="Pretendard" font-size="14.00" fill="#202621">환자 복약 기록</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="539" y="-1585.73" font-family="Pretendard" font-size="14.00" fill="#202621">상담</text>
-</g>
-
-<g id="alkong-2-unified-node18" class="node">
-<title>out_1</title>
-<polygon fill="none" stroke="#89928b" points="1430.65,-1229.18 1517,-1195.84 1603.35,-1229.18 1603.27,-1283.12 1430.73,-1283.12 1430.65,-1229.18"/>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1517" y="-1248.29" font-family="Pretendard" font-size="14.00" fill="#202621">환자 복약 기록</text>
-<text font-weight="500" xml:space="preserve" text-anchor="middle" x="1517" y="-1231.49" font-family="Pretendard" font-size="14.00" fill="#202621">상담</text>
+<polygon fill="none" stroke="#89928b" points="758.44,-60 498.52,-60 498.52,0 758.44,0 758.44,-60"/>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-34.8" font-family="Pretendard" font-size="16.00" fill="#202621">도움말·정책·계정 관리</text>
+<text font-weight="500" xml:space="preserve" text-anchor="middle" x="628.48" y="-15.6" font-family="Pretendard" font-size="16.00" fill="#202621">비밀번호 변경 · 로그아웃·탈퇴</text>
 </g>
 </g>
 </svg>
