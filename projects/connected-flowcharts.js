@@ -6,7 +6,7 @@
     const svg = stage.querySelector('svg');
     const viewBox = svg.viewBox.baseVal;
     // Use one drawing scale per app; narrow charts must not be enlarged alone.
-    const baseScale = () => Math.min(1, stage.clientWidth / widest, 420 / tallest) * viewBox.width / stage.clientWidth;
+    const baseScale = () => Math.min(1, stage.clientWidth / widest, 320 / tallest) * viewBox.width / stage.clientWidth;
     let initialScale = baseScale();
     let scale = initialScale;
     stage.style.setProperty('--chart-width', `${scale * 100}%`);

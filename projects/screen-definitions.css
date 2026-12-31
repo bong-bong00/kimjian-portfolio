@@ -137,3 +137,33 @@
 
 /* The evidence section follows the page background; only chart canvases are white. */
 .screen-definition.ux-evidence{background:transparent}
+
+/* A chart has its own breathing room; the surrounding page stays transparent. */
+.screen-definition.ux-evidence{background:transparent!important;padding-inline:0}
+.ux-evidence .ux-chart-board{border:0;border-radius:12px;padding:36px 32px;background:#fff;box-sizing:border-box}
+.ux-evidence .ux-unified-chart{overflow-y:visible;background:transparent}
+.ux-evidence .ux-connected-flow{margin-top:32px;padding-bottom:32px}
+.ux-evidence .ux-connected-flow>.ux-block-head{margin-bottom:18px}
+
+/* Same numbered regions and plain specification table as the Figma collection. */
+.ux-evidence .ux-annotation-grid{grid-template-columns:1fr;gap:56px}
+.ux-evidence .ux-spec-sheet .ux-annotated__body{grid-template-columns:minmax(200px,280px) minmax(0,1fr);gap:70px;align-items:start;padding:0 24px}
+.ux-evidence .ux-spec-sheet .ux-screen>img{display:block;width:100%;height:auto;box-shadow:0 2px 8px #0000001f;background:white}
+.ux-evidence .ux-spec-sheet .ux-pin{width:28px;height:28px;font-size:16px;font-weight:700;background:#db2938;border:2px solid white;box-shadow:none}
+.ux-spec-description{font-size:14px;line-height:1.55;color:inherit}
+.ux-spec-description table{width:100%;border-collapse:collapse;table-layout:fixed}
+.ux-spec-description caption,.ux-spec-checks h6{border:1px solid #858585;background:#e8e8e8;color:#171717;padding:10px;font-family:inherit;font-weight:700;font-size:16px;line-height:1.4;text-align:center;margin:0}
+.ux-spec-description table th{width:42px;font-size:18px;font-weight:700;text-align:center;vertical-align:middle}
+.ux-spec-description table th,.ux-spec-description table td{border:1px solid #858585;padding:10px;box-sizing:border-box}
+.ux-spec-description table td{vertical-align:top}
+.ux-spec-description strong,.ux-spec-changes strong{font-size:15px;font-weight:700}
+.ux-spec-description p,.ux-spec-changes p{margin:3px 0 0;font-size:14px;line-height:1.65;word-break:keep-all}
+.ux-spec-checks h6{border-top:0}
+.ux-spec-checks>div{border:1px solid #858585;border-top:0;padding:12px}
+.ux-spec-checks p+p,.ux-spec-conditions p+p{margin-top:8px}
+.ux-spec-changes{font-size:14px;line-height:1.65}
+.ux-spec-base{font-size:13px;text-underline-offset:4px;color:inherit}
+.ux-spec-changes h6{font-family:inherit;font-weight:700;font-size:17px;line-height:1.5;margin:18px 0}
+.ux-spec-changes>div{margin-top:16px}
+.ux-spec-changes .ux-spec-conditions{margin-top:24px}
+@media(max-width:700px){.ux-evidence .ux-chart-board{padding:24px 18px}.ux-evidence .ux-spec-sheet .ux-annotated__body{grid-template-columns:1fr;gap:30px;padding:0 20px}.ux-evidence .ux-spec-sheet .ux-screen{max-width:260px;margin:auto}.ux-spec-description table th{width:38px}}
