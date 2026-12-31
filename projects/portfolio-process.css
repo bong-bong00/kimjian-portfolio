@@ -129,3 +129,5 @@ html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::
 .pv-zone[role=button]:focus-visible{outline:3px solid var(--pv-accent);outline-offset:3px}
 .pv-selected .pv-zone.pv-active>rect,.pv-selected .pv-zone.pv-active>circle:not(.pv-marker){stroke:var(--pv-accent);stroke-width:4;fill:color-mix(in srgb,var(--pv-accent) 12%,transparent)}
 @media(max-width:650px){.pv-application,.pv-explanation{grid-column:1;grid-row:auto}}
+
+.pv-zone{pointer-events:none}.pv-number{pointer-events:all;cursor:pointer}.pv-number:focus-visible{outline:3px solid var(--pv-accent)}

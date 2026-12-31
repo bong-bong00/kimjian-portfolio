@@ -8,7 +8,7 @@
       for (const zone of section.querySelectorAll('[data-zone]')) {
         const selected = zone.dataset.zone === current;
         zone.classList.toggle('pv-active', selected);
-        zone.setAttribute('aria-pressed', String(selected));
+        zone.querySelector('[data-marker]')?.setAttribute('aria-pressed', String(selected));
         if (selected) {
           const container = zone.closest('.pv-applied-scroll');
           const bounds = zone.getBoundingClientRect();
@@ -18,10 +18,10 @@
       }
     };
     for (const button of section.querySelectorAll('[data-rule]')) button.addEventListener('click', () => select(button.dataset.rule));
-    for (const zone of section.querySelectorAll('[data-zone]')) {
-      zone.addEventListener('click', () => select(zone.dataset.zone));
+    for (const zone of section.querySelectorAll('[data-marker]')) {
+      zone.addEventListener('click', () => select(zone.dataset.marker));
       zone.addEventListener('keydown', event => {
-        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); select(zone.dataset.zone); }
+        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); select(zone.dataset.marker); }
       });
     }
   }
