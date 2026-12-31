@@ -36,6 +36,8 @@
 .ux-evidence .ux-guide-toggle[aria-pressed=true]{border-color:var(--ux-accent);color:var(--ux-accent);background:var(--ux-soft)}
 .ux-evidence .ux-annotations{padding:48px 0;border-bottom:1px solid var(--line,#dfe4df)}
 .ux-evidence .ux-annotation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px}
+.ux-evidence .ux-annotations>.ux-block-head{align-items:center;flex-wrap:wrap;gap:14px 24px}
+.ux-evidence .ux-annotations>.ux-block-head h4{margin:0}
 .ux-evidence .ux-annotated{margin:0;min-width:0}
 .ux-evidence .ux-annotated h5{margin:0 0 22px;font-family:inherit;font-size:17px;font-weight:600;line-height:1.5;letter-spacing:-.025em;color:inherit}
 .ux-evidence .ux-annotated__body{display:grid;grid-template-columns:minmax(150px,.85fr) minmax(0,1fr);gap:26px;align-items:center}
