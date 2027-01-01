@@ -191,7 +191,7 @@ html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::
 #design .wrap>.portfolio-design-process{width:100%;margin-top:72px;margin-bottom:72px}
 @media(max-width:650px){.portfolio-criteria-grid{grid-template-columns:1fr;gap:24px}}
 /* Large desktop comparison with a preview of the next stage. */
-.revision-desktop{--revision-mark:#cb4b16}
+.revision-desktop{--revision-mark:#42566d}
 .revision-desktop .revision-arrows{color:var(--revision-mark)}
 .revision-desktop .revision-arrows>path{stroke-width:2.4;filter:drop-shadow(0 1px 1px #fff) drop-shadow(0 -1px 1px #fff)}
 .revision-slider-controls{display:flex;align-items:center;gap:22px;margin:0 0 22px}
