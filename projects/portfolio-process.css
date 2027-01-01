@@ -205,3 +205,9 @@ html::-webkit-scrollbar,.ux-screen-scroll::-webkit-scrollbar,.ux-unified-chart::
 .revision-desktop .revision-carousel .revision-viewport{max-width:none;width:100%;max-height:none}
 .revision-desktop .revision-carousel .revision-note{max-width:660px}
 @media(prefers-reduced-motion:reduce){.revision-desktop .revision-carousel .revision-stages{transition:none}}
+/* Compact editorial stage labels instead of three floating ruled headings. */
+.revision-process .revision-stage>header,
+.revision-desktop .revision-carousel .revision-stage>header{display:flex;align-items:center;gap:16px;min-height:76px;box-sizing:border-box;padding:0 0 22px;border-top:0}
+.revision-process .revision-stage>header>span{flex:none;font-family:inherit;font-size:20px;font-weight:500;line-height:1.4;letter-spacing:0;color:inherit;padding-right:16px;border-right:1px solid color-mix(in srgb,currentColor 18%,transparent)}
+.revision-process .revision-stage>header h4{font-family:inherit;font-size:14px;font-weight:400;line-height:1.65;letter-spacing:0;margin:0;word-break:keep-all;color:inherit;opacity:.75;text-wrap:wrap}
+@media(max-width:850px){.revision-process .revision-stage>header{gap:12px;min-height:80px}.revision-process .revision-stage>header>span{font-size:18px;padding-right:12px}.revision-process .revision-stage>header h4{font-size:13px}}
