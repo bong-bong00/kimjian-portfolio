@@ -97,9 +97,9 @@
       timer=setTimeout(()=>{ current=(current+1)%slides.length;position();schedule(); },4200);
     };
     buttons.forEach(button=>button.addEventListener('click',()=>{current=Number(button.dataset.slide);position();schedule();}));
-    play.textContent=paused?'자동 넘김':'일시정지';
-    play.setAttribute('aria-label',paused?'자동 넘김 재생':'자동 넘김 일시정지');
-    play.addEventListener('click',()=>{paused=!paused;play.textContent=paused?'자동 넘김':'일시정지';play.setAttribute('aria-label',paused?'자동 넘김 재생':'자동 넘김 일시정지');schedule();});
+    if(play) play.textContent=paused?'자동 넘김':'일시정지';
+    if(play) play.setAttribute('aria-label',paused?'자동 넘김 재생':'자동 넘김 일시정지');
+    play?.addEventListener('click',()=>{paused=!paused;play.textContent=paused?'자동 넘김':'일시정지';play.setAttribute('aria-label',paused?'자동 넘김 재생':'자동 넘김 일시정지');schedule();});
     viewport.addEventListener('keydown',event=>{
       if(event.key!=='ArrowRight'&&event.key!=='ArrowLeft')return;
       event.preventDefault();current=Math.max(0,Math.min(2,current+(event.key==='ArrowRight'?1:-1)));position();schedule();
